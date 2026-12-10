@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 24.6, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 26.0, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -71,6 +71,20 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
+      "link": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html",
+      "pub_date": "Thu, 10 Dec 2026 19:01:16 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
+      "link": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
+      "pub_date": "Thu, 10 Dec 2026 18:15:30 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
       "title": "Anthropic gets two more Wall Street endorsements: ‘Multi-year upside’",
       "link": "https://www.cnbc.com/2026/12/10/anthropic-gets-two-more-wall-street-endorsements-multi-year-upside.html",
       "pub_date": "Thu, 10 Dec 2026 17:00:54 GMT",
@@ -94,7 +108,7 @@
       "source": "CNBC Markets",
       "title": "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more",
       "link": "https://www.cnbc.com/2026/12/10/big-thursday-analyst-calls-like-anthropic-nvidia.html",
-      "pub_date": "Thu, 10 Dec 2026 13:09:42 GMT",
+      "pub_date": "Thu, 10 Dec 2026 18:23:13 GMT",
       "sentiment": 0
     },
     {
@@ -140,18 +154,11 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Nvidia and this beaten-down neocloud stock are buys, Canaccord says",
-      "link": "https://www.cnbc.com/2026/12/09/nvidia-and-this-beaten-down-neocloud-stock-are-buys-canaccord-says.html",
-      "pub_date": "Wed, 09 Dec 2026 15:01:04 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Here are Wednesday's biggest analyst calls: Nvidia, SpaceX, Oracle, Citigroup, GE Aerospace & more",
-      "link": "https://www.cnbc.com/2026/12/09/biggest-street-analyst-calls-wednesday-like-nvidia.html",
-      "pub_date": "Wed, 09 Dec 2026 13:47:54 GMT",
-      "sentiment": 0
+      "source": "CNBC Tech",
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "link": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+      "pub_date": "Thu, 10 Dec 2026 18:22:39 GMT",
+      "sentiment": -1
     },
     {
       "source": "CNBC Tech",
@@ -185,7 +192,7 @@
       "source": "CNBC Tech",
       "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
       "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-      "pub_date": "Thu, 10 Dec 2026 15:41:20 GMT",
+      "pub_date": "Thu, 10 Dec 2026 18:25:01 GMT",
       "sentiment": 0
     },
     {
@@ -227,14 +234,7 @@
       "source": "CNBC Tech",
       "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
       "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-      "pub_date": "Thu, 10 Dec 2026 03:13:46 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-      "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-      "pub_date": "Thu, 10 Dec 2026 15:54:28 GMT",
+      "pub_date": "Thu, 10 Dec 2026 18:28:17 GMT",
       "sentiment": 0
     },
     {
