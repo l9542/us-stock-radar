@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 23.6, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 24.6, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -69,6 +69,13 @@
     }
   ],
   "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "Anthropic gets two more Wall Street endorsements: ‘Multi-year upside’",
+      "link": "https://www.cnbc.com/2026/12/10/anthropic-gets-two-more-wall-street-endorsements-multi-year-upside.html",
+      "pub_date": "Thu, 10 Dec 2026 17:00:54 GMT",
+      "sentiment": 0
+    },
     {
       "source": "CNBC Markets",
       "title": "Market volatility is surging, and rates are rising. This stock on Josh Brown's list benefits from both",
@@ -147,17 +154,17 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Robinhood has plunged 40% in three months. Why Piper Sandler thinks the sell-off is overdone",
-      "link": "https://www.cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
-      "pub_date": "Wed, 09 Dec 2026 12:48:12 GMT",
-      "sentiment": -1
+      "source": "CNBC Tech",
+      "title": "Congress tries to squeeze chip export controls through year-end logjam",
+      "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "pub_date": "Thu, 10 Dec 2026 16:53:07 GMT",
+      "sentiment": 0
     },
     {
       "source": "CNBC Tech",
       "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
       "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-      "pub_date": "Thu, 10 Dec 2026 15:52:37 GMT",
+      "pub_date": "Thu, 10 Dec 2026 17:01:28 GMT",
       "sentiment": 0
     },
     {
@@ -228,13 +235,6 @@
       "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
       "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
       "pub_date": "Thu, 10 Dec 2026 15:54:28 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-      "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-      "pub_date": "Wed, 09 Dec 2026 21:40:03 GMT",
       "sentiment": 0
     },
     {
