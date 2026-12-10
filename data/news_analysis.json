@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 26.0, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 25.7, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -155,6 +155,13 @@
     },
     {
       "source": "CNBC Tech",
+      "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+      "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+      "pub_date": "Thu, 10 Dec 2026 19:09:39 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
       "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
       "link": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
       "pub_date": "Thu, 10 Dec 2026 18:22:39 GMT",
@@ -162,23 +169,23 @@
     },
     {
       "source": "CNBC Tech",
-      "title": "Congress tries to squeeze chip export controls through year-end logjam",
+      "title": "Defense act containing chip export controls fails to advance in House vote",
       "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-      "pub_date": "Thu, 10 Dec 2026 16:53:07 GMT",
+      "pub_date": "Thu, 10 Dec 2026 20:42:26 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
       "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
       "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-      "pub_date": "Thu, 10 Dec 2026 17:01:28 GMT",
+      "pub_date": "Thu, 10 Dec 2026 20:37:02 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
       "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
       "link": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
-      "pub_date": "Thu, 10 Dec 2026 15:00:01 GMT",
+      "pub_date": "Thu, 10 Dec 2026 19:45:39 GMT",
       "sentiment": 0
     },
     {
@@ -228,13 +235,6 @@
       "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
       "link": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
       "pub_date": "Thu, 10 Dec 2026 13:26:08 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-      "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-      "pub_date": "Thu, 10 Dec 2026 18:28:17 GMT",
       "sentiment": 0
     },
     {
