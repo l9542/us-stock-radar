@@ -1,0 +1,39 @@
+name: US Stock Radar - HK$10,000 Cloud Paper Trading
+
+on:
+  schedule:
+    # Runs every 30 minutes during US market hours (Mon-Fri, 13:00 - 21:30 UTC)
+    - cron: '*/30 13-21 * * 1-5'
+    # Daily post-close wrap-up (Mon-Fri, 22:15 UTC)
+    - cron: '15 22 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Cloud Market Radar & HK$10,000 Paper Trading Engine
+        run: python3 cloud/run_cloud_radar.py
+
+      - name: Commit and push updated portfolio & GitHub Pages dashboard
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/ docs/index.html reports/dashboard.html
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(radar): auto update HK\$10,000 paper portfolio & live dashboard"
+            git push
+          fi
