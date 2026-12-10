@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-10",
+  "market_regime": "鷹派升息・資金防禦輪動 (Risk-Off Rotation)",
+  "macro_bullets": [
+    "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
+    "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
+    "半導體 (SMH 1M -12.11%, 3M RS -18.74%) 正式跌入熊市區間，而醫療生技 (IBB 1M RS +6.48%)、通訊 (XLC +7.42%)、公用事業 (XLU +3.88%) 與必需消費 (XLP +3.72%) 成為資金避風港。"
+  ],
+  "opportunities": [
+    {
+      "symbol": "IBB",
+      "name": "iShares Biotechnology ETF",
+      "side": "LONG",
+      "theme": "生技醫療防禦輪動",
+      "allocated_hkd": 2000,
+      "stop_loss": 208.00,
+      "take_profit": 245.00,
+      "catalyst": "高利率與總經放緩壓力下，機構資金明顯撤出高資本支出 AI 硬體，轉進具備防禦與創新催化題材的生技與醫療板塊。",
+      "thesis": "在 SPY 近 1 個月下跌 4.71% 的弱勢盤中，IBB 逆勢上漲 +1.77%（1M RS +6.48%，3M RS +15.41%），維持完整 Bullish 多頭排列，是少數同時具備絕對正報酬與強相對強度的主流 ETF。",
+      "invalidation": "若收盤跌破 20 日均線與 $208 支撐位，或 10Y 殖利率失控衝破 5.2% 壓抑生技估值，則停損出場。"
+    },
+    {
+      "symbol": "GE",
+      "name": "GE Aerospace",
+      "side": "LONG",
+      "theme": "工業藍籌・高現金流護城河",
+      "allocated_hkd": 2000,
+      "stop_loss": 315.00,
+      "take_profit": 380.00,
+      "catalyst": "華爾街年末輪動明確偏向「高自由現金流、低資本支出依賴」的工業藍籌龍頭，受高利率估值壓縮影響遠低於高倍數科技股。",
+      "thesis": "技術面維持 Bullish 多頭排列，1M 相對 SPY 強弱 +5.26%，量化動能分 +11.26、RSI14 處於健康 56.98 區間，距 20 日高點 $346.82 僅一步之遙。",
+      "invalidation": "若大盤系統性崩跌導致股價有效跌破 $315（近 20 日低點 $306 上方緩衝），即刻執行停損。"
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco Wholesale",
+      "side": "LONG",
+      "theme": "必需消費防禦・支撐位回測",
+      "allocated_hkd": 1500,
+      "stop_loss": 1020.00,
+      "take_profit": 1165.00,
+      "catalyst": "Fed 升息壓抑通膨與經濟增速，必需消費板塊 (XLP 3M RS +14.59%) 成為典型避險去處，Costco 會員費現金流具高度抗景氣循環特性。",
+      "thesis": "1M 相對 SPY 強弱高達 +5.31%（量化分 +10.03），近期隨大盤溫和回測至 20 日支撐 $1,067.92 附近且 RSI14 降至 39.86，屬「強勢趨勢回測支撐」的高盈虧比買點。",
+      "invalidation": "若跌破 $1,020 顯示防禦資金亦開始撤離必需消費，則無條件停損。"
+    },
+    {
+      "symbol": "SMH",
+      "name": "VanEck Semiconductor ETF",
+      "side": "SHORT",
+      "theme": "AI 硬體熊市・空頭避險部位",
+      "allocated_hkd": 2000,
+      "stop_loss": 460.00,
+      "take_profit": 375.00,
+      "catalyst": "AI 商業化變現進度受質疑、高利率環境壓縮高倍數晶片股估值，Nvidia、AMD、Broadcom 等主要半導體權值股自年內高點回撤逾 20% 進入熊市。",
+      "thesis": "SMH 近 1 週重挫 -9.40%、近 1 月大跌 -12.11%，3M 相對 SPY 弱勢達 -18.74%，呈現標準 Bearish 空頭排列。以 ETF 放空可避開單一晶片股財報或回購造成的劇烈軋空風險，同時對沖帳戶多頭曝險。",
+      "invalidation": "若半導體板塊出現強力空頭回補並重新站回 $460（突破 20 日均線壓力），則回補停損。"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "side": "SHORT",
+      "theme": "觀察名單（AI 領頭羊破底監控）",
+      "allocated_hkd": 0,
+      "stop_loss": 145.00,
+      "take_profit": 105.00,
+      "catalyst": "AI 基礎設施資本支出放緩疑慮與估值壓縮，加上 10Y 殖利率逼近 5%，成為本波科技修正最主要的權值賣壓來源。",
+      "thesis": "近 1 週 -15.0%、近 1 月 -24.22%（1M RS -19.51%，量化分 -28.00 為候選股最低），因已透過 SMH 建立 20% 半導體空頭避險，NVDA 先列觀察名單避免過度集中單一標的。",
+      "invalidation": "若放量站回 $145 以上則空方結構破壞。"
+    }
+  ]
+}
