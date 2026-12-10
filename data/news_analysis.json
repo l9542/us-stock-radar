@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "market_regime": "鷹派升息・資金防禦輪動 (Risk-Off Rotation)",
+  "date": "2026-12-11",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 23.6, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -13,8 +13,8 @@
       "side": "LONG",
       "theme": "生技醫療防禦輪動",
       "allocated_hkd": 2000,
-      "stop_loss": 208.00,
-      "take_profit": 245.00,
+      "stop_loss": 208.0,
+      "take_profit": 245.0,
       "catalyst": "高利率與總經放緩壓力下，機構資金明顯撤出高資本支出 AI 硬體，轉進具備防禦與創新催化題材的生技與醫療板塊。",
       "thesis": "在 SPY 近 1 個月下跌 4.71% 的弱勢盤中，IBB 逆勢上漲 +1.77%（1M RS +6.48%，3M RS +15.41%），維持完整 Bullish 多頭排列，是少數同時具備絕對正報酬與強相對強度的主流 ETF。",
       "invalidation": "若收盤跌破 20 日均線與 $208 支撐位，或 10Y 殖利率失控衝破 5.2% 壓抑生技估值，則停損出場。"
@@ -25,8 +25,8 @@
       "side": "LONG",
       "theme": "工業藍籌・高現金流護城河",
       "allocated_hkd": 2000,
-      "stop_loss": 315.00,
-      "take_profit": 380.00,
+      "stop_loss": 315.0,
+      "take_profit": 380.0,
       "catalyst": "華爾街年末輪動明確偏向「高自由現金流、低資本支出依賴」的工業藍籌龍頭，受高利率估值壓縮影響遠低於高倍數科技股。",
       "thesis": "技術面維持 Bullish 多頭排列，1M 相對 SPY 強弱 +5.26%，量化動能分 +11.26、RSI14 處於健康 56.98 區間，距 20 日高點 $346.82 僅一步之遙。",
       "invalidation": "若大盤系統性崩跌導致股價有效跌破 $315（近 20 日低點 $306 上方緩衝），即刻執行停損。"
@@ -37,8 +37,8 @@
       "side": "LONG",
       "theme": "必需消費防禦・支撐位回測",
       "allocated_hkd": 1500,
-      "stop_loss": 1020.00,
-      "take_profit": 1165.00,
+      "stop_loss": 1020.0,
+      "take_profit": 1165.0,
       "catalyst": "Fed 升息壓抑通膨與經濟增速，必需消費板塊 (XLP 3M RS +14.59%) 成為典型避險去處，Costco 會員費現金流具高度抗景氣循環特性。",
       "thesis": "1M 相對 SPY 強弱高達 +5.31%（量化分 +10.03），近期隨大盤溫和回測至 20 日支撐 $1,067.92 附近且 RSI14 降至 39.86，屬「強勢趨勢回測支撐」的高盈虧比買點。",
       "invalidation": "若跌破 $1,020 顯示防禦資金亦開始撤離必需消費，則無條件停損。"
@@ -49,8 +49,8 @@
       "side": "SHORT",
       "theme": "AI 硬體熊市・空頭避險部位",
       "allocated_hkd": 2000,
-      "stop_loss": 460.00,
-      "take_profit": 375.00,
+      "stop_loss": 460.0,
+      "take_profit": 375.0,
       "catalyst": "AI 商業化變現進度受質疑、高利率環境壓縮高倍數晶片股估值，Nvidia、AMD、Broadcom 等主要半導體權值股自年內高點回撤逾 20% 進入熊市。",
       "thesis": "SMH 近 1 週重挫 -9.40%、近 1 月大跌 -12.11%，3M 相對 SPY 弱勢達 -18.74%，呈現標準 Bearish 空頭排列。以 ETF 放空可避開單一晶片股財報或回購造成的劇烈軋空風險，同時對沖帳戶多頭曝險。",
       "invalidation": "若半導體板塊出現強力空頭回補並重新站回 $460（突破 20 日均線壓力），則回補停損。"
@@ -61,11 +61,223 @@
       "side": "SHORT",
       "theme": "觀察名單（AI 領頭羊破底監控）",
       "allocated_hkd": 0,
-      "stop_loss": 145.00,
-      "take_profit": 105.00,
+      "stop_loss": 145.0,
+      "take_profit": 105.0,
       "catalyst": "AI 基礎設施資本支出放緩疑慮與估值壓縮，加上 10Y 殖利率逼近 5%，成為本波科技修正最主要的權值賣壓來源。",
       "thesis": "近 1 週 -15.0%、近 1 月 -24.22%（1M RS -19.51%，量化分 -28.00 為候選股最低），因已透過 SMH 建立 20% 半導體空頭避險，NVDA 先列觀察名單避免過度集中單一標的。",
       "invalidation": "若放量站回 $145 以上則空方結構破壞。"
+    }
+  ],
+  "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "Market volatility is surging, and rates are rising. This stock on Josh Brown's list benefits from both",
+      "link": "https://www.cnbc.com/2026/12/10/tradeweb-stock-bond-market-volatility.html",
+      "pub_date": "Thu, 10 Dec 2026 16:05:50 GMT",
+      "sentiment": -1
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Investors are underestimating this discount retailer, Loop Capital says",
+      "link": "https://www.cnbc.com/2026/12/10/five-below-loop-capital-upgrade.html",
+      "pub_date": "Thu, 10 Dec 2026 14:56:05 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more",
+      "link": "https://www.cnbc.com/2026/12/10/big-thursday-analyst-calls-like-anthropic-nvidia.html",
+      "pub_date": "Thu, 10 Dec 2026 13:09:42 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Target shares have been stellar this year. Goldman Sachs says it's time to sell",
+      "link": "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
+      "pub_date": "Thu, 10 Dec 2026 12:01:53 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+      "link": "https://www.cnbc.com/2026/12/09/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "pub_date": "Thu, 10 Dec 2026 00:23:10 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "IBM to show off its quantum progress as cyberattacks rekindle interest in Big Blue",
+      "link": "https://www.cnbc.com/2026/12/09/ibm-quantum-day-post-quantum-security.html",
+      "pub_date": "Wed, 09 Dec 2026 23:42:28 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Tax-loss selling is adding to the pain for these stocks. It could be a buying opportunity",
+      "link": "https://www.cnbc.com/2026/12/09/tax-loss-selling-stocks-evercore-says-could-rebound-.html",
+      "pub_date": "Wed, 09 Dec 2026 19:27:32 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Alger’s Dan Chung is long AI despite sell-off. What he’s betting on in 2027",
+      "link": "https://www.cnbc.com/2026/12/09/dan-chungs-ai-stock-picks-anthropic-tsmc-and-more.html",
+      "pub_date": "Wed, 09 Dec 2026 17:00:01 GMT",
+      "sentiment": -1
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Buy this 'early mover' in post-quantum security on increased cyberattacks, says Deutsche Bank",
+      "link": "https://www.cnbc.com/2026/12/09/buy-this-early-mover-in-post-quantum-security-says-deutsche-bank.html",
+      "pub_date": "Wed, 09 Dec 2026 16:02:33 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Nvidia and this beaten-down neocloud stock are buys, Canaccord says",
+      "link": "https://www.cnbc.com/2026/12/09/nvidia-and-this-beaten-down-neocloud-stock-are-buys-canaccord-says.html",
+      "pub_date": "Wed, 09 Dec 2026 15:01:04 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Here are Wednesday's biggest analyst calls: Nvidia, SpaceX, Oracle, Citigroup, GE Aerospace & more",
+      "link": "https://www.cnbc.com/2026/12/09/biggest-street-analyst-calls-wednesday-like-nvidia.html",
+      "pub_date": "Wed, 09 Dec 2026 13:47:54 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Robinhood has plunged 40% in three months. Why Piper Sandler thinks the sell-off is overdone",
+      "link": "https://www.cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
+      "pub_date": "Wed, 09 Dec 2026 12:48:12 GMT",
+      "sentiment": -1
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+      "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+      "pub_date": "Thu, 10 Dec 2026 15:52:37 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
+      "link": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
+      "pub_date": "Thu, 10 Dec 2026 15:00:01 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+      "link": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+      "pub_date": "Thu, 10 Dec 2026 13:28:56 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "pub_date": "Thu, 10 Dec 2026 15:41:20 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "The Fed hiked — now all eyes are on CPI",
+      "link": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html",
+      "pub_date": "Thu, 10 Dec 2026 11:43:44 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+      "link": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+      "pub_date": "Thu, 10 Dec 2026 12:12:44 GMT",
+      "sentiment": 1
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "pub_date": "Thu, 10 Dec 2026 07:18:01 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "TSMC’s November sales jump as AI chip demand stays strong",
+      "link": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+      "pub_date": "Thu, 10 Dec 2026 05:56:26 GMT",
+      "sentiment": 2
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+      "link": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+      "pub_date": "Thu, 10 Dec 2026 13:26:08 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+      "pub_date": "Thu, 10 Dec 2026 03:13:46 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "pub_date": "Thu, 10 Dec 2026 15:54:28 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+      "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+      "pub_date": "Wed, 09 Dec 2026 21:40:03 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
+      "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
+      "pub_date": "Wed, 09 Dec 2026 13:55:00 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
+      "title": "U.S. Stock Market Mid-August Review and Late-Summer Sector Outlook - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOemRrbzc2WUl5VnYwMGZ6MjRJbUN3R3pJU1hVUFBNUDR1d0ZiTTBya1NQQWJfejRUcDY1WE1KRF8yZjN2bnU5NkZRWHYzdHI0U0V0R1dkb0RzOTkwZXZmZ2lXNjJGM1Vyejc0VDFiMTRPaVJJckREeWFFQy1NdEJUa045MHlBOHp2Yl93Y19ndk5FUU1NTnM0YmdOQW83aFZLUXV3YzB3?oc=5",
+      "pub_date": "Mon, 17 Aug 2026 07:00:00 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
+      "title": "Daily: Why the rotation into health care may have room to run - UBS",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc0RYN1ljeEJtcmVFbjd2NVBlUW54TmxPdVRWTUFlQVJKNDJwYlRxZjdRX0pKMlh6ZjZSYTZaZkJEYzlsNHZsN3ZDTkUxOUU0X0xtRmFWR2xfUXlzdDdIQW0wTU4yeFhHemZ4anZvQzdEVFFGYnFLR245b21RYVJCRHQtLXFXcDZTdzF2cUwxV2dPNEdTQndLS25CVHI4SURUMG9hSnY3djRBR3U1UnRDMWZ6MGczZE5HeW1lYl9rMA?oc=5",
+      "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
+      "title": "Stock market sector rotation update: Industrials join Technology in cooling off - investingLive",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmowMlY0WmdpeVI5VGhHRXRaZjc2TFpWTmdWdFBtR0Y5OGtObFpZeTBjTFFNMTZMQW9MT1psNEl0SlUyTlpXaUxXMjMzd2lUZEJyYjlUY1dCaE9KV0VNYVk5eDhLUGpVWTFoVDcxaHVzUVJLWGNQeFR6cXFPOFIxRC1jTmRyU3F3SGE4UWEtY2F6cmFraF9UVzRTWC1TM09jNE9oSmxpOWxHaHo2cnJuVFhB?oc=5",
+      "pub_date": "Mon, 24 Aug 2026 07:00:00 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
+      "title": "5 Stocks to Buy Before the Next Market Rotation - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0NyaTN2NUo1YW1pUk8xeU1udVhvMmNhb2ttbWpUejVMVjRqUlRSQld1LWd0NV9jQkZ6dkV2ajV1Z3ZqZ3lGRTRMRDU0WjRNNy1za2RpNC12NVc2NHFOOEszV18tcF9KQUdDR0hVdlJ3T1lWaHVWYmRsQzdYajhJVTRqY0MtMGFIQWZNcA?oc=5",
+      "pub_date": "Thu, 11 Jun 2026 07:00:00 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
+      "title": "The rotation out of tech is becoming a risk for the broader market - CNBC TV18 - LinkedIn",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSWNybDIxUnVxbFhzM2x1Snlvalh5bE9aUkpBTEJsNXNFTVB3Mi1kcjBkRk5DLWlRSndyWkJicXRNWldjWjY2dVV6Zy1UQXpZcVdPTlZ5bXd2NzJTZ1lZZ1dOMzByeWhiVnJIQ2EyaEZia0lXMnk2R1JGaVlHRXV5cml3T1RnTzhNNWpzWHJScmxCRFhLUFFQRFZ0RlVLQUU0V1RDRUQ1aEVma2dVNkZtTGlqUEVYbVo1a1E?oc=5",
+      "pub_date": "Fri, 06 Nov 2026 13:20:31 GMT",
+      "sentiment": -1
     }
   ]
 }
