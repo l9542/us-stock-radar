@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 23.9, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 23.3, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -71,6 +71,20 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "What the 10-year Treasury yield is telling us about interest rates in 2027",
+      "link": "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html",
+      "pub_date": "Fri, 11 Dec 2026 17:00:02 GMT",
+      "sentiment": -1
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Software stocks are breaking from the pack. This AI winner could lead the way",
+      "link": "https://www.cnbc.com/2026/12/11/software-stocks-are-breaking-from-the-pack-this-ai-winner-could-lead-the-way.html",
+      "pub_date": "Fri, 11 Dec 2026 16:22:05 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
       "title": "IBM's big quantum leap is taking shape, and could occur quicker than imagined",
       "link": "https://www.cnbc.com/2026/12/11/ibms-big-quantum-leap-is-taking-shape-and-could-occur-quicker-than-imagined.html",
       "pub_date": "Fri, 11 Dec 2026 15:31:02 GMT",
@@ -137,20 +151,6 @@
       "title": "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more",
       "link": "https://www.cnbc.com/2026/12/10/big-thursday-analyst-calls-like-anthropic-nvidia.html",
       "pub_date": "Thu, 10 Dec 2026 18:23:13 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Target shares have been stellar this year. Goldman Sachs says it's time to sell",
-      "link": "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
-      "pub_date": "Thu, 10 Dec 2026 12:01:53 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
-      "link": "https://www.cnbc.com/2026/12/09/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
-      "pub_date": "Thu, 10 Dec 2026 00:23:10 GMT",
       "sentiment": 0
     },
     {
