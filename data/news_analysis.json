@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 24.1, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 23.2, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -253,13 +253,6 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "Daily: Why the rotation into health care may have room to run - UBS",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc0RYN1ljeEJtcmVFbjd2NVBlUW54TmxPdVRWTUFlQVJKNDJwYlRxZjdRX0pKMlh6ZjZSYTZaZkJEYzlsNHZsN3ZDTkUxOUU0X0xtRmFWR2xfUXlzdDdIQW0wTU4yeFhHemZ4anZvQzdEVFFGYnFLR245b21RYVJCRHQtLXFXcDZTdzF2cUwxV2dPNEdTQndLS25CVHI4SURUMG9hSnY3djRBR3U1UnRDMWZ6MGczZE5HeW1lYl9rMA?oc=5",
-      "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
       "title": "U.S. Stock Market Mid-August Review and Late-Summer Sector Outlook - Moomoo",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOemRrbzc2WUl5VnYwMGZ6MjRJbUN3R3pJU1hVUFBNUDR1d0ZiTTBya1NQQWJfejRUcDY1WE1KRF8yZjN2bnU5NkZRWHYzdHI0U0V0R1dkb0RzOTkwZXZmZ2lXNjJGM1Vyejc0VDFiMTRPaVJJckREeWFFQy1NdEJUa045MHlBOHp2Yl93Y19ndk5FUU1NTnM0YmdOQW83aFZLUXV3YzB3?oc=5",
       "pub_date": "Mon, 17 Aug 2026 07:00:00 GMT",
@@ -267,9 +260,16 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "Stock market sector rotation update: Industrials join Technology in cooling off - investingLive",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmowMlY0WmdpeVI5VGhHRXRaZjc2TFpWTmdWdFBtR0Y5OGtObFpZeTBjTFFNMTZMQW9MT1psNEl0SlUyTlpXaUxXMjMzd2lUZEJyYjlUY1dCaE9KV0VNYVk5eDhLUGpVWTFoVDcxaHVzUVJLWGNQeFR6cXFPOFIxRC1jTmRyU3F3SGE4UWEtY2F6cmFraF9UVzRTWC1TM09jNE9oSmxpOWxHaHo2cnJuVFhB?oc=5",
-      "pub_date": "Mon, 24 Aug 2026 07:00:00 GMT",
+      "title": "Daily: Why the rotation into health care may have room to run - UBS",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc0RYN1ljeEJtcmVFbjd2NVBlUW54TmxPdVRWTUFlQVJKNDJwYlRxZjdRX0pKMlh6ZjZSYTZaZkJEYzlsNHZsN3ZDTkUxOUU0X0xtRmFWR2xfUXlzdDdIQW0wTU4yeFhHemZ4anZvQzdEVFFGYnFLR245b21RYVJCRHQtLXFXcDZTdzF2cUwxV2dPNEdTQndLS25CVHI4SURUMG9hSnY3djRBR3U1UnRDMWZ6MGczZE5HeW1lYl9rMA?oc=5",
+      "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
+      "title": "Stock market sector rotation explained: Where investors are moving their money now - investingLive",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV2pzLThPMGtWa0VKbUtsbGtqQWZoQkNZcDVHM3RjLTJtcW5vSUZiTzlLMDlIcVJaa3VlYUlOWnJhTEVLUjI0ZjVEV3dOV2hEVHhqczREMkxqaEZGenhpdmxUZ1FTOFZQc0llZVg2R1ZXMHVYMHFyRFdPdWJUNFZTX3NHWjFSNGl2UXBOZTQzSUh2NU4tV0l6Z3RYVW96VmlfbWZXbFBzWUFOdnRVT2I1X3VTdU9Udm80aHc?oc=5",
+      "pub_date": "Thu, 20 Aug 2026 07:00:00 GMT",
       "sentiment": 0
     },
     {
