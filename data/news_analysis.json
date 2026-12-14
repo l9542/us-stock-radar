@@ -157,7 +157,7 @@
       "source": "CNBC Tech",
       "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
       "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-      "pub_date": "Mon, 14 Dec 2026 19:46:06 GMT",
+      "pub_date": "Mon, 14 Dec 2026 22:27:41 GMT",
       "sentiment": 0
     },
     {
@@ -176,9 +176,9 @@
     },
     {
       "source": "CNBC Tech",
-      "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
       "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "pub_date": "Mon, 14 Dec 2026 21:50:29 GMT",
+      "pub_date": "Mon, 14 Dec 2026 23:28:34 GMT",
       "sentiment": 2
     },
     {
@@ -260,13 +260,6 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "Three Major US Indexes Tumble as Wall Street Fears Fed May End Bull Market - TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHloZzN0bXIyR2QtNmtUcUI3RXlkSjRmUncwejRCbk1UNjk5R0F1QTU2cUNRMHppYkY0Mk5ydzJacHFjUzZNSlc1aTMwVDAxNnRmTzg1eDgtVENlcVFRMEdkN1NyejdrbUVWQ19MZjFRQVlTN2szMVlMRHRsS2t4ekZHbFdOQ2JPQjdkUkV6RDkwU0VYVGlPMUh4cjhxbU9NQkVtVDk4Y0tUNnRDR2c0bWlZQTZBUGdJb28ycllyaDdnSjRnQ0FPZmItS2w?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 03:24:59 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
       "title": "5 Stocks to Buy Before the Next Market Rotation - Morningstar",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0NyaTN2NUo1YW1pUk8xeU1udVhvMmNhb2ttbWpUejVMVjRqUlRSQld1LWd0NV9jQkZ6dkV2ajV1Z3ZqZ3lGRTRMRDU0WjRNNy1za2RpNC12NVc2NHFOOEszV18tcF9KQUdDR0hVdlJ3T1lWaHVWYmRsQzdYajhJVTRqY0MtMGFIQWZNcA?oc=5",
       "pub_date": "Thu, 11 Jun 2026 07:00:00 GMT",
@@ -278,6 +271,13 @@
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSk1ta2NWeXZGdl9sOXpHTUctNktYWEVNVFlxMkRVelMtaUVRa0d1NzhSVWVEbDBwaTFNYmJFMFNQOWNoZ3prYjMwRWQtUU5KN1h4eXI1Rm13Y00zZVBDbVdKd1k1UzhPT1V6OHl4UzBMU3cxV0JoNmw2aFVnMFpKNnY3U0dxZFRoUEhST29kTlU3YU9OSUFhcGdVNTBYaTJRSlVaS0xoOXhhY2ZTQlBlMHRKdGhoMzRtbVJXRmc5ajUyQ3hGUVJZRUZYWG1iaGtWNDM0RHNseWJTQWg5V0E?oc=5",
       "pub_date": "Sun, 02 Aug 2026 07:00:00 GMT",
       "sentiment": 1
+    },
+    {
+      "source": "Google News US Stocks",
+      "title": "Three Major US Indexes Tumble as Wall Street Fears Fed May End Bull Market - TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHloZzN0bXIyR2QtNmtUcUI3RXlkSjRmUncwejRCbk1UNjk5R0F1QTU2cUNRMHppYkY0Mk5ydzJacHFjUzZNSlc1aTMwVDAxNnRmTzg1eDgtVENlcVFRMEdkN1NyejdrbUVWQ19MZjFRQVlTN2szMVlMRHRsS2t4ekZHbFdOQ2JPQjdkUkV6RDkwU0VYVGlPMUh4cjhxbU9NQkVtVDk4Y0tUNnRDR2c0bWlZQTZBUGdJb28ycllyaDdnSjRnQ0FPZmItS2w?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 03:24:59 GMT",
+      "sentiment": 0
     }
   ]
 }
