@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 24.1, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 24.6, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -176,10 +176,10 @@
     },
     {
       "source": "CNBC Tech",
-      "title": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
+      "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
       "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "pub_date": "Mon, 14 Dec 2026 17:00:01 GMT",
-      "sentiment": 0
+      "pub_date": "Mon, 14 Dec 2026 21:50:29 GMT",
+      "sentiment": 2
     },
     {
       "source": "CNBC Tech",
