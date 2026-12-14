@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 23.2, SPY Bearish)",
+  "date": "2026-12-14",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 23.3, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -71,6 +71,62 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "Apple has more room to run as resilient iPhone demand overcomes sluggish smartphone market",
+      "link": "https://www.cnbc.com/2026/12/14/apple-to-gain-as-resilient-iphone-demand-overcomes-sluggish-smartphone-sales.html",
+      "pub_date": "Mon, 14 Dec 2026 13:49:49 GMT",
+      "sentiment": 1
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Here are Monday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Meta, Amazon, Apple, Abbott Labs & more",
+      "link": "https://www.cnbc.com/2026/12/14/big-monday-wall-street-analyst-calls-like-anthropic.html",
+      "pub_date": "Mon, 14 Dec 2026 13:51:22 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy",
+      "link": "https://www.cnbc.com/2026/12/14/anthropic-stock-analyst-ratings-price-targets.html",
+      "pub_date": "Mon, 14 Dec 2026 13:53:00 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "A surprising boost: How receivables factoring helped turn Celestica’s cash flow positive",
+      "link": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
+      "pub_date": "Sun, 13 Dec 2026 13:33:42 GMT",
+      "sentiment": 1
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Goldman Sachs says buy these stocks ahead of 2027",
+      "link": "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html",
+      "pub_date": "Sun, 13 Dec 2026 13:32:24 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
+      "link": "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html",
+      "pub_date": "Sun, 13 Dec 2026 13:30:56 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+      "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "pub_date": "Sat, 12 Dec 2026 16:28:45 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "The sell-off in these stocks may have gone too far after market’s steep pullback",
+      "link": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
+      "pub_date": "Sat, 12 Dec 2026 13:35:11 GMT",
+      "sentiment": -1
+    },
+    {
+      "source": "CNBC Markets",
       "title": "Cybersecurity stocks have been on a roll amid security fears. But investors are cautious about lofty valuations",
       "link": "https://www.cnbc.com/2026/12/11/cybersecurity-stocks-post-quantum-valuation-risk.html",
       "pub_date": "Fri, 11 Dec 2026 18:22:05 GMT",
@@ -98,59 +154,73 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Investor Stephanie Link sees opportunities in Broadcom and other stocks after Thursday's sell-off",
-      "link": "https://www.cnbc.com/2026/12/11/stephanie-link-broadcom-stock-picks-selloff.html",
-      "pub_date": "Fri, 11 Dec 2026 14:09:32 GMT",
+      "source": "CNBC Tech",
+      "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+      "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+      "pub_date": "Mon, 14 Dec 2026 14:40:55 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Oracle and Anthropic divide the tech trade",
+      "link": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
+      "pub_date": "Mon, 14 Dec 2026 11:49:05 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+      "pub_date": "Mon, 14 Dec 2026 13:08:19 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+      "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "pub_date": "Mon, 14 Dec 2026 06:49:05 GMT",
       "sentiment": -1
     },
     {
-      "source": "CNBC Markets",
-      "title": "Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year",
-      "link": "https://www.cnbc.com/2026/12/11/airbnb-jpmorgan-upgrade-2027.html",
-      "pub_date": "Fri, 11 Dec 2026 12:31:41 GMT",
-      "sentiment": 2
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
-      "link": "https://www.cnbc.com/2026/12/10/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
-      "pub_date": "Fri, 11 Dec 2026 00:16:09 GMT",
+      "source": "CNBC Tech",
+      "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+      "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+      "pub_date": "Mon, 14 Dec 2026 07:36:31 GMT",
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
-      "link": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html",
-      "pub_date": "Thu, 10 Dec 2026 19:01:16 GMT",
+      "source": "CNBC Tech",
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "pub_date": "Sun, 13 Dec 2026 15:46:31 GMT",
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
-      "link": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
-      "pub_date": "Thu, 10 Dec 2026 18:15:30 GMT",
+      "source": "CNBC Tech",
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "pub_date": "Sun, 13 Dec 2026 14:50:37 GMT",
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Anthropic gets two more Wall Street endorsements: ‘Multi-year upside’",
-      "link": "https://www.cnbc.com/2026/12/10/anthropic-gets-two-more-wall-street-endorsements-multi-year-upside.html",
-      "pub_date": "Thu, 10 Dec 2026 17:00:54 GMT",
+      "source": "CNBC Tech",
+      "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+      "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+      "pub_date": "Sat, 12 Dec 2026 13:00:01 GMT",
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Market volatility is surging, and rates are rising. This stock on Josh Brown's list benefits from both",
-      "link": "https://www.cnbc.com/2026/12/10/tradeweb-stock-bond-market-volatility.html",
-      "pub_date": "Thu, 10 Dec 2026 16:05:50 GMT",
-      "sentiment": -1
+      "source": "CNBC Tech",
+      "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+      "link": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+      "pub_date": "Sat, 12 Dec 2026 12:00:01 GMT",
+      "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Investors are underestimating this discount retailer, Loop Capital says",
-      "link": "https://www.cnbc.com/2026/12/10/five-below-loop-capital-upgrade.html",
-      "pub_date": "Thu, 10 Dec 2026 14:56:05 GMT",
+      "source": "CNBC Tech",
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "pub_date": "Sat, 12 Dec 2026 06:00:01 GMT",
       "sentiment": 0
     },
     {
@@ -168,94 +238,10 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Tech",
-      "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-      "link": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
-      "pub_date": "Fri, 11 Dec 2026 14:46:51 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-      "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-      "pub_date": "Fri, 11 Dec 2026 12:42:27 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
-      "link": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
-      "pub_date": "Fri, 11 Dec 2026 11:51:30 GMT",
-      "sentiment": -2
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-      "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-      "pub_date": "Fri, 11 Dec 2026 15:29:07 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-      "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-      "pub_date": "Fri, 11 Dec 2026 12:59:15 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-      "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-      "pub_date": "Fri, 11 Dec 2026 06:00:01 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Quantumania: How quantum computers work and why they could threaten digital security",
-      "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
-      "pub_date": "Fri, 11 Dec 2026 06:02:14 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
-      "link": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
-      "pub_date": "Thu, 10 Dec 2026 23:43:37 GMT",
-      "sentiment": -1
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-      "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
-      "pub_date": "Thu, 10 Dec 2026 23:09:59 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-      "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-      "pub_date": "Thu, 10 Dec 2026 20:59:16 GMT",
-      "sentiment": 0
-    },
-    {
       "source": "Google News US Stocks",
       "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
       "pub_date": "Wed, 09 Dec 2026 13:55:00 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "Three Major US Indexes Tumble as Wall Street Fears Fed May End Bull Market - TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHloZzN0bXIyR2QtNmtUcUI3RXlkSjRmUncwejRCbk1UNjk5R0F1QTU2cUNRMHppYkY0Mk5ydzJacHFjUzZNSlc1aTMwVDAxNnRmTzg1eDgtVENlcVFRMEdkN1NyejdrbUVWQ19MZjFRQVlTN2szMVlMRHRsS2t4ekZHbFdOQ2JPQjdkUkV6RDkwU0VYVGlPMUh4cjhxbU9NQkVtVDk4Y0tUNnRDR2c0bWlZQTZBUGdJb28ycllyaDdnSjRnQ0FPZmItS2w?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 03:24:59 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "Daily: Why the rotation into health care may have room to run - UBS",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc0RYN1ljeEJtcmVFbjd2NVBlUW54TmxPdVRWTUFlQVJKNDJwYlRxZjdRX0pKMlh6ZjZSYTZaZkJEYzlsNHZsN3ZDTkUxOUU0X0xtRmFWR2xfUXlzdDdIQW0wTU4yeFhHemZ4anZvQzdEVFFGYnFLR245b21RYVJCRHQtLXFXcDZTdzF2cUwxV2dPNEdTQndLS25CVHI4SURUMG9hSnY3djRBR3U1UnRDMWZ6MGczZE5HeW1lYl9rMA?oc=5",
-      "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT",
       "sentiment": 0
     },
     {
@@ -267,9 +253,23 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "Stock market sector rotation update: Industrials join Technology in cooling off - investingLive",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmowMlY0WmdpeVI5VGhHRXRaZjc2TFpWTmdWdFBtR0Y5OGtObFpZeTBjTFFNMTZMQW9MT1psNEl0SlUyTlpXaUxXMjMzd2lUZEJyYjlUY1dCaE9KV0VNYVk5eDhLUGpVWTFoVDcxaHVzUVJLWGNQeFR6cXFPOFIxRC1jTmRyU3F3SGE4UWEtY2F6cmFraF9UVzRTWC1TM09jNE9oSmxpOWxHaHo2cnJuVFhB?oc=5",
-      "pub_date": "Mon, 24 Aug 2026 07:00:00 GMT",
+      "title": "Daily: Why the rotation into health care may have room to run - UBS",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc0RYN1ljeEJtcmVFbjd2NVBlUW54TmxPdVRWTUFlQVJKNDJwYlRxZjdRX0pKMlh6ZjZSYTZaZkJEYzlsNHZsN3ZDTkUxOUU0X0xtRmFWR2xfUXlzdDdIQW0wTU4yeFhHemZ4anZvQzdEVFFGYnFLR245b21RYVJCRHQtLXFXcDZTdzF2cUwxV2dPNEdTQndLS25CVHI4SURUMG9hSnY3djRBR3U1UnRDMWZ6MGczZE5HeW1lYl9rMA?oc=5",
+      "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
+      "title": "Three Major US Indexes Tumble as Wall Street Fears Fed May End Bull Market - TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHloZzN0bXIyR2QtNmtUcUI3RXlkSjRmUncwejRCbk1UNjk5R0F1QTU2cUNRMHppYkY0Mk5ydzJacHFjUzZNSlc1aTMwVDAxNnRmTzg1eDgtVENlcVFRMEdkN1NyejdrbUVWQ19MZjFRQVlTN2szMVlMRHRsS2t4ekZHbFdOQ2JPQjdkUkV6RDkwU0VYVGlPMUh4cjhxbU9NQkVtVDk4Y0tUNnRDR2c0bWlZQTZBUGdJb28ycllyaDdnSjRnQ0FPZmItS2w?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 03:24:59 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
+      "title": "S&P 500 Tumbles Most Since April 2025 on AI Fears: Markets Wrap - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHBnOEludEdwalhTMXRiLWFQbk9RRVVIVGYzY3cwZUk4TmxLY1hnZExZQTZBTExfR2l2TmpJNXUwRWUwc21Jd0EzZklqc2hCbnRta19OU1lQV2NTdjhuNUZxaGQwaHlBZG51eG44WXFxNTNuX1FRYVluOGdaTFptSWRFY3J1ZTdMTlFzY3VmYVhkbDJH?oc=5",
+      "pub_date": "Thu, 05 Nov 2026 08:00:00 GMT",
       "sentiment": 0
     },
     {
