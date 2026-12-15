@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 25.2, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 24.5, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -71,6 +71,27 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+      "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+      "pub_date": "Tue, 15 Dec 2026 20:25:57 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+      "link": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+      "pub_date": "Tue, 15 Dec 2026 20:10:10 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Investors can pick up extra yield in these 'quintessential' tax-free bonds",
+      "link": "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html",
+      "pub_date": "Tue, 15 Dec 2026 20:17:04 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
       "title": "Doubts around Oracle reflect uncertainty across the entire AI trade",
       "link": "https://www.cnbc.com/2026/12/15/doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade.html",
       "pub_date": "Tue, 15 Dec 2026 18:48:44 GMT",
@@ -101,7 +122,7 @@
       "source": "CNBC Markets",
       "title": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
       "link": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
-      "pub_date": "Tue, 15 Dec 2026 14:37:09 GMT",
+      "pub_date": "Tue, 15 Dec 2026 19:41:26 GMT",
       "sentiment": 0
     },
     {
@@ -133,27 +154,6 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Goldman on how to play defense in this tough market  — without paying up for it",
-      "link": "https://www.cnbc.com/2026/12/14/goldman-on-playing-defense-in-a-tough-market-without-paying-up-for-it.html",
-      "pub_date": "Mon, 14 Dec 2026 19:03:40 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Top tech analyst Mahaney gives his favorite picks for 2027",
-      "link": "https://www.cnbc.com/2026/12/14/mark-mahaney-2027-internet-stock-picks.html",
-      "pub_date": "Mon, 14 Dec 2026 17:15:56 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Two exchanges on Josh Brown’s list are mounting comebacks. Where they are going as volatility picks up",
-      "link": "https://www.cnbc.com/2026/12/14/josh-brown-best-stocks-ice-cme-group.html",
-      "pub_date": "Mon, 14 Dec 2026 16:40:09 GMT",
-      "sentiment": 0
-    },
-    {
       "source": "CNBC Tech",
       "title": "Oracle pops 10% as analysts applaud earnings momentum",
       "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
@@ -171,7 +171,7 @@
       "source": "CNBC Tech",
       "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
       "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-      "pub_date": "Tue, 15 Dec 2026 14:43:24 GMT",
+      "pub_date": "Tue, 15 Dec 2026 19:05:34 GMT",
       "sentiment": 0
     },
     {
@@ -192,7 +192,7 @@
       "source": "CNBC Tech",
       "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
       "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-      "pub_date": "Tue, 15 Dec 2026 18:11:49 GMT",
+      "pub_date": "Tue, 15 Dec 2026 20:01:12 GMT",
       "sentiment": 0
     },
     {
@@ -267,16 +267,16 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "Three Major US Indexes Tumble as Wall Street Fears Fed May End Bull Market - TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHloZzN0bXIyR2QtNmtUcUI3RXlkSjRmUncwejRCbk1UNjk5R0F1QTU2cUNRMHppYkY0Mk5ydzJacHFjUzZNSlc1aTMwVDAxNnRmTzg1eDgtVENlcVFRMEdkN1NyejdrbUVWQ19MZjFRQVlTN2szMVlMRHRsS2t4ekZHbFdOQ2JPQjdkUkV6RDkwU0VYVGlPMUh4cjhxbU9NQkVtVDk4Y0tUNnRDR2c0bWlZQTZBUGdJb28ycllyaDdnSjRnQ0FPZmItS2w?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 03:24:59 GMT",
+      "title": "5 Stocks to Buy Before the Next Market Rotation - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0NyaTN2NUo1YW1pUk8xeU1udVhvMmNhb2ttbWpUejVMVjRqUlRSQld1LWd0NV9jQkZ6dkV2ajV1Z3ZqZ3lGRTRMRDU0WjRNNy1za2RpNC12NVc2NHFOOEszV18tcF9KQUdDR0hVdlJ3T1lWaHVWYmRsQzdYajhJVTRqY0MtMGFIQWZNcA?oc=5",
+      "pub_date": "Thu, 11 Jun 2026 07:00:00 GMT",
       "sentiment": 0
     },
     {
       "source": "Google News US Stocks",
-      "title": "5 Stocks to Buy Before the Next Market Rotation - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0NyaTN2NUo1YW1pUk8xeU1udVhvMmNhb2ttbWpUejVMVjRqUlRSQld1LWd0NV9jQkZ6dkV2ajV1Z3ZqZ3lGRTRMRDU0WjRNNy1za2RpNC12NVc2NHFOOEszV18tcF9KQUdDR0hVdlJ3T1lWaHVWYmRsQzdYajhJVTRqY0MtMGFIQWZNcA?oc=5",
-      "pub_date": "Thu, 11 Jun 2026 07:00:00 GMT",
+      "title": "Three Major US Indexes Tumble as Wall Street Fears Fed May End Bull Market - TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHloZzN0bXIyR2QtNmtUcUI3RXlkSjRmUncwejRCbk1UNjk5R0F1QTU2cUNRMHppYkY0Mk5ydzJacHFjUzZNSlc1aTMwVDAxNnRmTzg1eDgtVENlcVFRMEdkN1NyejdrbUVWQ19MZjFRQVlTN2szMVlMRHRsS2t4ekZHbFdOQ2JPQjdkUkV6RDkwU0VYVGlPMUh4cjhxbU9NQkVtVDk4Y0tUNnRDR2c0bWlZQTZBUGdJb28ycllyaDdnSjRnQ0FPZmItS2w?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 03:24:59 GMT",
       "sentiment": 0
     }
   ]
