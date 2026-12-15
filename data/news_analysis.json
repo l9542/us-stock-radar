@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 23.5, SPY Bearish)",
+  "date": "2026-12-16",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 24.7, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -69,6 +69,13 @@
     }
   ],
   "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "IBM’s transformation is creating a compelling opportunity for investors. Why I’m buying",
+      "link": "https://www.cnbc.com/2026/12/15/ibms-transformation-is-creating-a-compelling-opportunity-for-investors-stephanie-link-is-buying.html",
+      "pub_date": "Tue, 15 Dec 2026 15:58:30 GMT",
+      "sentiment": 0
+    },
     {
       "source": "CNBC Markets",
       "title": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
@@ -147,10 +154,17 @@
       "sentiment": 1
     },
     {
-      "source": "CNBC Markets",
-      "title": "Goldman Sachs says buy these stocks ahead of 2027",
-      "link": "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html",
-      "pub_date": "Sun, 13 Dec 2026 13:32:24 GMT",
+      "source": "CNBC Tech",
+      "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+      "link": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
+      "pub_date": "Tue, 15 Dec 2026 15:52:18 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "pub_date": "Tue, 15 Dec 2026 14:43:24 GMT",
       "sentiment": 0
     },
     {
@@ -171,7 +185,7 @@
       "source": "CNBC Tech",
       "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
       "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-      "pub_date": "Tue, 15 Dec 2026 14:33:47 GMT",
+      "pub_date": "Tue, 15 Dec 2026 15:24:59 GMT",
       "sentiment": 0
     },
     {
@@ -224,20 +238,6 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Tech",
-      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "pub_date": "Mon, 14 Dec 2026 23:51:05 GMT",
-      "sentiment": 2
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-      "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-      "pub_date": "Mon, 14 Dec 2026 19:41:38 GMT",
-      "sentiment": 0
-    },
-    {
       "source": "Google News US Stocks",
       "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
@@ -267,16 +267,16 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "5 Stocks to Buy Before the Next Market Rotation - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0NyaTN2NUo1YW1pUk8xeU1udVhvMmNhb2ttbWpUejVMVjRqUlRSQld1LWd0NV9jQkZ6dkV2ajV1Z3ZqZ3lGRTRMRDU0WjRNNy1za2RpNC12NVc2NHFOOEszV18tcF9KQUdDR0hVdlJ3T1lWaHVWYmRsQzdYajhJVTRqY0MtMGFIQWZNcA?oc=5",
-      "pub_date": "Thu, 11 Jun 2026 07:00:00 GMT",
+      "title": "Three Major US Indexes Tumble as Wall Street Fears Fed May End Bull Market - TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHloZzN0bXIyR2QtNmtUcUI3RXlkSjRmUncwejRCbk1UNjk5R0F1QTU2cUNRMHppYkY0Mk5ydzJacHFjUzZNSlc1aTMwVDAxNnRmTzg1eDgtVENlcVFRMEdkN1NyejdrbUVWQ19MZjFRQVlTN2szMVlMRHRsS2t4ekZHbFdOQ2JPQjdkUkV6RDkwU0VYVGlPMUh4cjhxbU9NQkVtVDk4Y0tUNnRDR2c0bWlZQTZBUGdJb28ycllyaDdnSjRnQ0FPZmItS2w?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 03:24:59 GMT",
       "sentiment": 0
     },
     {
       "source": "Google News US Stocks",
-      "title": "SA Asks: What sort of sector rotations are we seeing right now in equities? (SPY:NYSEARCA) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0NqTGRNUEROMjEwZmZiZ05FajhWeDBFY1dxWUNOZTl4UXFUbjRoS3pyb0N2SHFVbThOMVRFUFdRS09sVWdsdmQzb1hBekJuQ1E2RmhPcmNOdXowN1NWbXd3ZF9YSERnTkNTcU9aZ1BOUUN4bVhqYzNyeVQ2N3U0SFFTekZveXg4Wno1UW9XYjJrMVFkMlVXbU5uYWpQRGNjbkRDU0JaQWw2QmR6M1B5TA?oc=5",
-      "pub_date": "Sun, 25 Oct 2026 07:00:00 GMT",
+      "title": "5 Stocks to Buy Before the Next Market Rotation - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0NyaTN2NUo1YW1pUk8xeU1udVhvMmNhb2ttbWpUejVMVjRqUlRSQld1LWd0NV9jQkZ6dkV2ajV1Z3ZqZ3lGRTRMRDU0WjRNNy1za2RpNC12NVc2NHFOOEszV18tcF9KQUdDR0hVdlJ3T1lWaHVWYmRsQzdYajhJVTRqY0MtMGFIQWZNcA?oc=5",
+      "pub_date": "Thu, 11 Jun 2026 07:00:00 GMT",
       "sentiment": 0
     }
   ]
