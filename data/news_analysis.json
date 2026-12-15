@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 24.6, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 23.5, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -71,6 +71,27 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
+      "link": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
+      "pub_date": "Tue, 15 Dec 2026 14:37:09 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Here are Tuesday's biggest analyst calls: Nvidia, CoreWeave, Microsoft, Oracle, Tyson Foods, Broadcom & more",
+      "link": "https://www.cnbc.com/2026/12/15/big-tuesday-wall-street-calls-like-nvidia.html",
+      "pub_date": "Tue, 15 Dec 2026 13:17:23 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Oracle earnings beat the Street. What analysts are saying",
+      "link": "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html",
+      "pub_date": "Tue, 15 Dec 2026 12:45:05 GMT",
+      "sentiment": 1
+    },
+    {
+      "source": "CNBC Markets",
       "title": "Use the market’s fourth-quarter slide to make these smart tax moves",
       "link": "https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html",
       "pub_date": "Mon, 14 Dec 2026 20:36:11 GMT",
@@ -133,25 +154,53 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
-      "link": "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html",
-      "pub_date": "Sun, 13 Dec 2026 13:30:56 GMT",
+      "source": "CNBC Tech",
+      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+      "link": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "pub_date": "Tue, 15 Dec 2026 13:30:01 GMT",
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-      "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-      "pub_date": "Sat, 12 Dec 2026 16:28:45 GMT",
+      "source": "CNBC Tech",
+      "title": "Trade tensions and the tech trade keep investors on the sidelines",
+      "link": "https://www.cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html",
+      "pub_date": "Tue, 15 Dec 2026 14:38:01 GMT",
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "The sell-off in these stocks may have gone too far after market’s steep pullback",
-      "link": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
-      "pub_date": "Sat, 12 Dec 2026 13:35:11 GMT",
-      "sentiment": -1
+      "source": "CNBC Tech",
+      "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+      "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "pub_date": "Tue, 15 Dec 2026 14:33:47 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "link": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+      "pub_date": "Tue, 15 Dec 2026 14:07:49 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "pub_date": "Tue, 15 Dec 2026 09:10:31 GMT",
+      "sentiment": 1
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+      "link": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+      "pub_date": "Tue, 15 Dec 2026 00:30:14 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+      "link": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
+      "pub_date": "Mon, 14 Dec 2026 23:41:07 GMT",
+      "sentiment": 0
     },
     {
       "source": "CNBC Tech",
@@ -178,7 +227,7 @@
       "source": "CNBC Tech",
       "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
       "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "pub_date": "Mon, 14 Dec 2026 23:28:34 GMT",
+      "pub_date": "Mon, 14 Dec 2026 23:51:05 GMT",
       "sentiment": 2
     },
     {
@@ -186,55 +235,6 @@
       "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
       "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
       "pub_date": "Mon, 14 Dec 2026 19:41:38 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Jim Cramer says these are two stocks to buy for your kids",
-      "link": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
-      "pub_date": "Mon, 14 Dec 2026 16:57:26 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-      "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-      "pub_date": "Mon, 14 Dec 2026 14:32:45 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-      "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
-      "pub_date": "Mon, 14 Dec 2026 14:40:55 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Oracle and Anthropic divide the tech trade",
-      "link": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
-      "pub_date": "Mon, 14 Dec 2026 11:49:05 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-      "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-      "pub_date": "Mon, 14 Dec 2026 13:08:19 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-      "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-      "pub_date": "Mon, 14 Dec 2026 06:49:05 GMT",
-      "sentiment": -1
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Microsoft president warns lack of public trust could hold back AI innovation",
-      "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
-      "pub_date": "Mon, 14 Dec 2026 07:36:31 GMT",
       "sentiment": 0
     },
     {
@@ -253,6 +253,13 @@
     },
     {
       "source": "Google News US Stocks",
+      "title": "Stock Market Today: Rotation Away From AI Stocks Increases as Money Flows to AI Landlords - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzcycnpyYk1uclpWNWtmU1hLY2x0OHBpOXVaQ0w4UVBpVTVYamdSZmhRcVhtRjlDZV9yUWZRZzFuZ2l0V2tQWFJMd1dkWnpuZG1ZR29fMTRoa0NNUjJEbFFTdzgtckpHX3dBdkZCYkMwWmFHbnV1UUVSMzRtYzM0cGxreHI2djd3ZGJfd1pwMFY2ZThyOE1jSXBOaTMzNHZ2VUhvX1dCaTRyQkRVSXh1Z29oTXFPQQ?oc=5",
+      "pub_date": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
       "title": "U.S. Stock Market Mid-August Review and Late-Summer Sector Outlook - Moomoo",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOemRrbzc2WUl5VnYwMGZ6MjRJbUN3R3pJU1hVUFBNUDR1d0ZiTTBya1NQQWJfejRUcDY1WE1KRF8yZjN2bnU5NkZRWHYzdHI0U0V0R1dkb0RzOTkwZXZmZ2lXNjJGM1Vyejc0VDFiMTRPaVJJckREeWFFQy1NdEJUa045MHlBOHp2Yl93Y19ndk5FUU1NTnM0YmdOQW83aFZLUXV3YzB3?oc=5",
       "pub_date": "Mon, 17 Aug 2026 07:00:00 GMT",
@@ -267,16 +274,9 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "Investors are rotating into financial stocks. The Fed’s next move could determine how far the rally runs. - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSk1ta2NWeXZGdl9sOXpHTUctNktYWEVNVFlxMkRVelMtaUVRa0d1NzhSVWVEbDBwaTFNYmJFMFNQOWNoZ3prYjMwRWQtUU5KN1h4eXI1Rm13Y00zZVBDbVdKd1k1UzhPT1V6OHl4UzBMU3cxV0JoNmw2aFVnMFpKNnY3U0dxZFRoUEhST29kTlU3YU9OSUFhcGdVNTBYaTJRSlVaS0xoOXhhY2ZTQlBlMHRKdGhoMzRtbVJXRmc5ajUyQ3hGUVJZRUZYWG1iaGtWNDM0RHNseWJTQWg5V0E?oc=5",
-      "pub_date": "Sun, 02 Aug 2026 07:00:00 GMT",
-      "sentiment": 1
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "Three Major US Indexes Tumble as Wall Street Fears Fed May End Bull Market - TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHloZzN0bXIyR2QtNmtUcUI3RXlkSjRmUncwejRCbk1UNjk5R0F1QTU2cUNRMHppYkY0Mk5ydzJacHFjUzZNSlc1aTMwVDAxNnRmTzg1eDgtVENlcVFRMEdkN1NyejdrbUVWQ19MZjFRQVlTN2szMVlMRHRsS2t4ekZHbFdOQ2JPQjdkUkV6RDkwU0VYVGlPMUh4cjhxbU9NQkVtVDk4Y0tUNnRDR2c0bWlZQTZBUGdJb28ycllyaDdnSjRnQ0FPZmItS2w?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 03:24:59 GMT",
+      "title": "SA Asks: What sort of sector rotations are we seeing right now in equities? (SPY:NYSEARCA) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0NqTGRNUEROMjEwZmZiZ05FajhWeDBFY1dxWUNOZTl4UXFUbjRoS3pyb0N2SHFVbThOMVRFUFdRS09sVWdsdmQzb1hBekJuQ1E2RmhPcmNOdXowN1NWbXd3ZF9YSERnTkNTcU9aZ1BOUUN4bVhqYzNyeVQ2N3U0SFFTekZveXg4Wno1UW9XYjJrMVFkMlVXbU5uYWpQRGNjbkRDU0JaQWw2QmR6M1B5TA?oc=5",
+      "pub_date": "Sun, 25 Oct 2026 07:00:00 GMT",
       "sentiment": 0
     }
   ]
