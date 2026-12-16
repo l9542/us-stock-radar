@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 25.1, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 24.5, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -155,6 +155,13 @@
     },
     {
       "source": "CNBC Tech",
+      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+      "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+      "pub_date": "Wed, 16 Dec 2026 16:39:42 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
       "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
       "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
       "pub_date": "Wed, 16 Dec 2026 15:57:09 GMT",
@@ -164,7 +171,7 @@
       "source": "CNBC Tech",
       "title": "Apple announces $8.5 billion deal with Micron for memory",
       "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-      "pub_date": "Wed, 16 Dec 2026 15:18:58 GMT",
+      "pub_date": "Wed, 16 Dec 2026 16:42:26 GMT",
       "sentiment": 0
     },
     {
@@ -271,13 +278,6 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0NyaTN2NUo1YW1pUk8xeU1udVhvMmNhb2ttbWpUejVMVjRqUlRSQld1LWd0NV9jQkZ6dkV2ajV1Z3ZqZ3lGRTRMRDU0WjRNNy1za2RpNC12NVc2NHFOOEszV18tcF9KQUdDR0hVdlJ3T1lWaHVWYmRsQzdYajhJVTRqY0MtMGFIQWZNcA?oc=5",
       "pub_date": "Thu, 11 Jun 2026 07:00:00 GMT",
       "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "Investors are rotating into financial stocks. The Fed’s next move could determine how far the rally runs. - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSk1ta2NWeXZGdl9sOXpHTUctNktYWEVNVFlxMkRVelMtaUVRa0d1NzhSVWVEbDBwaTFNYmJFMFNQOWNoZ3prYjMwRWQtUU5KN1h4eXI1Rm13Y00zZVBDbVdKd1k1UzhPT1V6OHl4UzBMU3cxV0JoNmw2aFVnMFpKNnY3U0dxZFRoUEhST29kTlU3YU9OSUFhcGdVNTBYaTJRSlVaS0xoOXhhY2ZTQlBlMHRKdGhoMzRtbVJXRmc5ajUyQ3hGUVJZRUZYWG1iaGtWNDM0RHNseWJTQWg5V0E?oc=5",
-      "pub_date": "Sun, 02 Aug 2026 07:00:00 GMT",
-      "sentiment": 1
     }
   ]
 }
