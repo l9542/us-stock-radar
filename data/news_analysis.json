@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 24.6, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 24.7, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -157,14 +157,14 @@
       "source": "CNBC Tech",
       "title": "Apple announces $8.5 billion deal with Micron for memory",
       "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-      "pub_date": "Wed, 16 Dec 2026 14:38:50 GMT",
+      "pub_date": "Wed, 16 Dec 2026 15:18:58 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
       "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
       "link": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-      "pub_date": "Wed, 16 Dec 2026 14:06:43 GMT",
+      "pub_date": "Wed, 16 Dec 2026 14:58:27 GMT",
       "sentiment": 0
     },
     {
@@ -190,9 +190,9 @@
     },
     {
       "source": "CNBC Tech",
-      "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+      "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
       "link": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-      "pub_date": "Wed, 16 Dec 2026 12:00:01 GMT",
+      "pub_date": "Wed, 16 Dec 2026 14:45:46 GMT",
       "sentiment": 0
     },
     {
