@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 24.1, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 23.5, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -69,6 +69,13 @@
     }
   ],
   "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "UBS loves SpaceX and these other top picks for 2027",
+      "link": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
+      "pub_date": "Wed, 16 Dec 2026 19:18:26 GMT",
+      "sentiment": 0
+    },
     {
       "source": "CNBC Markets",
       "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
@@ -147,17 +154,10 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Doubts around Oracle reflect uncertainty across the entire AI trade",
-      "link": "https://www.cnbc.com/2026/12/15/doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade.html",
-      "pub_date": "Tue, 15 Dec 2026 21:05:38 GMT",
-      "sentiment": 0
-    },
-    {
       "source": "CNBC Tech",
       "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
       "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-      "pub_date": "Wed, 16 Dec 2026 17:30:02 GMT",
+      "pub_date": "Wed, 16 Dec 2026 18:44:55 GMT",
       "sentiment": 0
     },
     {
@@ -206,14 +206,14 @@
       "source": "CNBC Tech",
       "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
       "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-      "pub_date": "Wed, 16 Dec 2026 18:21:38 GMT",
+      "pub_date": "Wed, 16 Dec 2026 19:15:44 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
       "title": "Wall Street under pressure as 2026 gains slip away",
       "link": "https://www.cnbc.com/2026/12/16/briefing-room-stock-markets-sell-off.html",
-      "pub_date": "Wed, 16 Dec 2026 12:10:11 GMT",
+      "pub_date": "Wed, 16 Dec 2026 19:06:37 GMT",
       "sentiment": 1
     },
     {
