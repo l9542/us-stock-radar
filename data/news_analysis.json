@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 24.5, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 24.1, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -71,9 +71,16 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "The AI honeymoon is over. How to invest in tech for 2027",
+      "link": "https://www.cnbc.com/2026/12/16/ai-investing-2027-stocks-chips-software-power.html",
+      "pub_date": "Wed, 16 Dec 2026 17:38:07 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
       "title": "Buy these underperforming dogs for a new year ‘bounce trade,’ says Wolfe Research",
       "link": "https://www.cnbc.com/2026/12/16/buy-these-underperforming-dogs-for-a-new-year-bounce-trade-says-wolfe-research.html",
-      "pub_date": "Wed, 16 Dec 2026 16:01:57 GMT",
+      "pub_date": "Wed, 16 Dec 2026 17:11:48 GMT",
       "sentiment": 0
     },
     {
@@ -147,10 +154,17 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "JPMorgan adds Microsoft to favorite stocks list, saying it is cheap",
-      "link": "https://www.cnbc.com/2026/12/15/jpmorgan-adds-microsoft-to-favorite-stocks-list-says-it-is-cheap.html",
-      "pub_date": "Tue, 15 Dec 2026 17:15:44 GMT",
+      "source": "CNBC Tech",
+      "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+      "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "pub_date": "Wed, 16 Dec 2026 17:30:02 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+      "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+      "pub_date": "Wed, 16 Dec 2026 17:52:01 GMT",
       "sentiment": 0
     },
     {
@@ -221,20 +235,6 @@
       "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
       "link": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
       "pub_date": "Wed, 16 Dec 2026 10:21:11 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-      "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-      "pub_date": "Wed, 16 Dec 2026 12:55:28 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-      "pub_date": "Wed, 16 Dec 2026 02:54:29 GMT",
       "sentiment": 0
     },
     {
