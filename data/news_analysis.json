@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 24.7, SPY Bearish)",
+  "date": "2026-12-17",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 25.1, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -71,6 +71,13 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "Buy these underperforming dogs for a new year ‘bounce trade,’ says Wolfe Research",
+      "link": "https://www.cnbc.com/2026/12/16/buy-these-underperforming-dogs-for-a-new-year-bounce-trade-says-wolfe-research.html",
+      "pub_date": "Wed, 16 Dec 2026 16:01:57 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
       "title": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more",
       "link": "https://www.cnbc.com/2026/12/16/wall-street-stocks-by-analyst-calls-like-nvidia.html",
       "pub_date": "Wed, 16 Dec 2026 13:45:03 GMT",
@@ -85,9 +92,9 @@
     },
     {
       "source": "CNBC Markets",
-      "title": "Caterpillar has struggled recently. Barclays says its a buy heading into 2027",
+      "title": "Caterpillar has struggled recently. Barclays says it's a buy heading into 2027",
       "link": "https://www.cnbc.com/2026/12/16/caterpillar-stock-barclays-upgrade.html",
-      "pub_date": "Wed, 16 Dec 2026 12:39:37 GMT",
+      "pub_date": "Wed, 16 Dec 2026 16:11:37 GMT",
       "sentiment": 0
     },
     {
@@ -147,10 +154,10 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "IBM’s transformation is creating a compelling opportunity for investors. Why I’m buying",
-      "link": "https://www.cnbc.com/2026/12/15/ibms-transformation-is-creating-a-compelling-opportunity-for-investors-stephanie-link-is-buying.html",
-      "pub_date": "Tue, 15 Dec 2026 15:58:30 GMT",
+      "source": "CNBC Tech",
+      "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+      "pub_date": "Wed, 16 Dec 2026 15:57:09 GMT",
       "sentiment": 0
     },
     {
@@ -221,13 +228,6 @@
       "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
       "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
       "pub_date": "Wed, 16 Dec 2026 02:54:29 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Oracle pops 10% as analysts applaud earnings momentum",
-      "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-      "pub_date": "Tue, 15 Dec 2026 21:01:02 GMT",
       "sentiment": 0
     },
     {
