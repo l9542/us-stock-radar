@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 23.8, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 22.2, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -71,6 +71,34 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more",
+      "link": "https://www.cnbc.com/2026/12/17/thursdays-top-analyst-calls-on-wall-street-include-spacex-nvidia.html",
+      "pub_date": "Thu, 17 Dec 2026 13:28:36 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector",
+      "link": "https://www.cnbc.com/2026/12/17/jpmorgan-says-wells-fargo-is-best-bank-to-buy-as-sector-struggles.html",
+      "pub_date": "Thu, 17 Dec 2026 12:57:14 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "This solar stock has struggled in 2026, but is on the verge of a comeback, Morgan Stanley says",
+      "link": "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html",
+      "pub_date": "Thu, 17 Dec 2026 12:01:45 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+      "link": "https://www.cnbc.com/2026/12/16/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "pub_date": "Wed, 16 Dec 2026 23:45:38 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
       "title": "UBS loves SpaceX and these other top picks for 2027",
       "link": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
       "pub_date": "Wed, 16 Dec 2026 19:18:26 GMT",
@@ -126,115 +154,87 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-      "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-      "pub_date": "Tue, 15 Dec 2026 20:25:57 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
-      "link": "https://www.cnbc.com/2026/12/15/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-      "pub_date": "Wed, 16 Dec 2026 00:14:11 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
-      "link": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
-      "pub_date": "Tue, 15 Dec 2026 20:10:10 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Investors can pick up extra yield in a 'quintessential' tax-free bond",
-      "link": "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html",
-      "pub_date": "Tue, 15 Dec 2026 21:14:32 GMT",
-      "sentiment": 0
+      "source": "CNBC Tech",
+      "title": "Lutnick testimony live updates: Megaspeed delay, chip sales timelines being probed",
+      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+      "pub_date": "Thu, 17 Dec 2026 13:47:40 GMT",
+      "sentiment": -1
     },
     {
       "source": "CNBC Tech",
-      "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-      "link": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-      "pub_date": "Wed, 16 Dec 2026 22:45:46 GMT",
+      "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+      "link": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+      "pub_date": "Thu, 17 Dec 2026 12:43:19 GMT",
       "sentiment": 1
     },
     {
       "source": "CNBC Tech",
-      "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
-      "link": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
-      "pub_date": "Wed, 16 Dec 2026 19:42:05 GMT",
+      "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+      "link": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+      "pub_date": "Thu, 17 Dec 2026 12:17:23 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
-      "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-      "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-      "pub_date": "Wed, 16 Dec 2026 19:46:38 GMT",
+      "title": "New York City Council votes on delivery bill Amazon has fought for months",
+      "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "pub_date": "Thu, 17 Dec 2026 12:54:45 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
-      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-      "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-      "pub_date": "Wed, 16 Dec 2026 17:52:01 GMT",
+      "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+      "link": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+      "pub_date": "Thu, 17 Dec 2026 10:30:01 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
-      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-      "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-      "pub_date": "Wed, 16 Dec 2026 16:39:42 GMT",
+      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+      "link": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+      "pub_date": "Thu, 17 Dec 2026 12:40:35 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
-      "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-      "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-      "pub_date": "Wed, 16 Dec 2026 21:58:12 GMT",
+      "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+      "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+      "pub_date": "Thu, 17 Dec 2026 13:06:02 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
-      "title": "Apple announces $8.5 billion deal with Micron for memory",
-      "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-      "pub_date": "Wed, 16 Dec 2026 20:48:55 GMT",
+      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+      "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "pub_date": "Thu, 17 Dec 2026 05:07:40 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
-      "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
-      "link": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-      "pub_date": "Wed, 16 Dec 2026 14:58:27 GMT",
+      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+      "link": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+      "pub_date": "Thu, 17 Dec 2026 03:40:41 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
-      "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
-      "link": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
-      "pub_date": "Wed, 16 Dec 2026 12:50:01 GMT",
+      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+      "pub_date": "Thu, 17 Dec 2026 01:34:16 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
-      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-      "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-      "pub_date": "Wed, 16 Dec 2026 19:15:44 GMT",
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "pub_date": "Thu, 17 Dec 2026 01:22:57 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
-      "title": "Wall Street under pressure as 2026 gains slip away",
-      "link": "https://www.cnbc.com/2026/12/16/briefing-room-stock-markets-sell-off.html",
-      "pub_date": "Wed, 16 Dec 2026 19:06:37 GMT",
-      "sentiment": 1
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
-      "link": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-      "pub_date": "Wed, 16 Dec 2026 14:45:46 GMT",
+      "title": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
+      "link": "https://www.cnbc.com/2026/12/16/jim-cramer-says-hes-eyeing-anthropic-but-wouldnt-pull-the-trigger-just-yet.html",
+      "pub_date": "Thu, 17 Dec 2026 00:27:43 GMT",
       "sentiment": 0
     },
     {
@@ -246,13 +246,6 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "US stocks flat as Fed hike odds near 51% ahead of CPI report - scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXBDdHdla3JIalEzQUllS3I1OHBWaGdHT0V0dC1fbVM4R1ZWWHdhM1FJZXBuWmsxbS14TzBUM1RYVWlpVUNsaUV5c1psZlNKTkJ5RkZMLVdrdnZCdjgzbUhVTHJQSEh1ZUllR3FaRUtIVWlnZXJ1R0loS3c5RXpUZ2FJdm5rVlNEZVM2ZWlTRkQ1b1l2ai03dHgzUGE3MFQ2NVJiNjhOVThPQUVnTjc0VmZtdUN2OEVESzVFejJR?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 03:46:56 GMT",
-      "sentiment": -1
-    },
-    {
-      "source": "Google News US Stocks",
       "title": "Daily: Why the rotation into health care may have room to run - UBS",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc0RYN1ljeEJtcmVFbjd2NVBlUW54TmxPdVRWTUFlQVJKNDJwYlRxZjdRX0pKMlh6ZjZSYTZaZkJEYzlsNHZsN3ZDTkUxOUU0X0xtRmFWR2xfUXlzdDdIQW0wTU4yeFhHemZ4anZvQzdEVFFGYnFLR245b21RYVJCRHQtLXFXcDZTdzF2cUwxV2dPNEdTQndLS25CVHI4SURUMG9hSnY3djRBR3U1UnRDMWZ6MGczZE5HeW1lYl9rMA?oc=5",
       "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT",
@@ -260,16 +253,23 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 13:55:00 GMT",
-      "sentiment": 0
+      "title": "US stocks flat as Fed hike odds near 51% ahead of CPI report - scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXBDdHdla3JIalEzQUllS3I1OHBWaGdHT0V0dC1fbVM4R1ZWWHdhM1FJZXBuWmsxbS14TzBUM1RYVWlpVUNsaUV5c1psZlNKTkJ5RkZMLVdrdnZCdjgzbUhVTHJQSEh1ZUllR3FaRUtIVWlnZXJ1R0loS3c5RXpUZ2FJdm5rVlNEZVM2ZWlTRkQ1b1l2ai03dHgzUGE3MFQ2NVJiNjhOVThPQUVnTjc0VmZtdUN2OEVESzVFejJR?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 03:46:56 GMT",
+      "sentiment": -1
     },
     {
       "source": "Google News US Stocks",
       "title": "U.S. Stock Market Mid-August Review and Late-Summer Sector Outlook - Moomoo",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOemRrbzc2WUl5VnYwMGZ6MjRJbUN3R3pJU1hVUFBNUDR1d0ZiTTBya1NQQWJfejRUcDY1WE1KRF8yZjN2bnU5NkZRWHYzdHI0U0V0R1dkb0RzOTkwZXZmZ2lXNjJGM1Vyejc0VDFiMTRPaVJJckREeWFFQy1NdEJUa045MHlBOHp2Yl93Y19ndk5FUU1NTnM0YmdOQW83aFZLUXV3YzB3?oc=5",
       "pub_date": "Mon, 17 Aug 2026 07:00:00 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
+      "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
+      "pub_date": "Wed, 09 Dec 2026 13:55:00 GMT",
       "sentiment": 0
     },
     {
