@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 21.2, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 20.8, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -69,6 +69,13 @@
     }
   ],
   "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "Josh Brown says this Best Stock is the perfect combination of secular growth and defensiveness",
+      "link": "https://www.cnbc.com/2026/12/17/josh-brown-says-this-best-stock-is-the-perfect-combination-of-secular-growth-and-defensiveness.html",
+      "pub_date": "Thu, 17 Dec 2026 16:38:52 GMT",
+      "sentiment": 1
+    },
     {
       "source": "CNBC Markets",
       "title": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector",
@@ -147,17 +154,10 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-      "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-      "pub_date": "Tue, 15 Dec 2026 20:25:57 GMT",
-      "sentiment": 0
-    },
-    {
       "source": "CNBC Tech",
       "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
       "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "pub_date": "Thu, 17 Dec 2026 15:40:36 GMT",
+      "pub_date": "Thu, 17 Dec 2026 16:17:21 GMT",
       "sentiment": 0
     },
     {
@@ -171,7 +171,7 @@
       "source": "CNBC Tech",
       "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
       "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-      "pub_date": "Thu, 17 Dec 2026 16:10:43 GMT",
+      "pub_date": "Thu, 17 Dec 2026 16:59:11 GMT",
       "sentiment": 0
     },
     {
