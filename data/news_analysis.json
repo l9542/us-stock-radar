@@ -155,6 +155,13 @@
     },
     {
       "source": "CNBC Tech",
+      "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+      "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+      "pub_date": "Thu, 17 Dec 2026 22:08:18 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
       "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
       "link": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
       "pub_date": "Thu, 17 Dec 2026 21:40:31 GMT",
@@ -171,7 +178,7 @@
       "source": "CNBC Tech",
       "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
       "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "pub_date": "Thu, 17 Dec 2026 21:58:10 GMT",
+      "pub_date": "Thu, 17 Dec 2026 22:01:34 GMT",
       "sentiment": 0
     },
     {
@@ -231,13 +238,6 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Tech",
-      "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
-      "link": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
-      "pub_date": "Thu, 17 Dec 2026 10:30:01 GMT",
-      "sentiment": 0
-    },
-    {
       "source": "Google News US Stocks",
       "title": "Anfield U.S. Equity Sector Rotation ETF (AESR) stock price, news, quote and history - Yahoo Finance Australia",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ybl9SQTNKZTJuMFkxMEk5Q3ZwcTlWTW5CRDU4YVlXQ3o0YWpZdE9tYUF1YTdlTmFhWS1icTdybGx1bG4xUXRHblRKZG5XdllQRVE?oc=5",
@@ -250,13 +250,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc0RYN1ljeEJtcmVFbjd2NVBlUW54TmxPdVRWTUFlQVJKNDJwYlRxZjdRX0pKMlh6ZjZSYTZaZkJEYzlsNHZsN3ZDTkUxOUU0X0xtRmFWR2xfUXlzdDdIQW0wTU4yeFhHemZ4anZvQzdEVFFGYnFLR245b21RYVJCRHQtLXFXcDZTdzF2cUwxV2dPNEdTQndLS25CVHI4SURUMG9hSnY3djRBR3U1UnRDMWZ6MGczZE5HeW1lYl9rMA?oc=5",
       "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT",
       "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "US stocks flat as Fed hike odds near 51% ahead of CPI report - scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXBDdHdla3JIalEzQUllS3I1OHBWaGdHT0V0dC1fbVM4R1ZWWHdhM1FJZXBuWmsxbS14TzBUM1RYVWlpVUNsaUV5c1psZlNKTkJ5RkZMLVdrdnZCdjgzbUhVTHJQSEh1ZUllR3FaRUtIVWlnZXJ1R0loS3c5RXpUZ2FJdm5rVlNEZVM2ZWlTRkQ1b1l2ai03dHgzUGE3MFQ2NVJiNjhOVThPQUVnTjc0VmZtdUN2OEVESzVFejJR?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 03:46:56 GMT",
-      "sentiment": -1
     },
     {
       "source": "Google News US Stocks",
@@ -277,6 +270,13 @@
       "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
       "pub_date": "Wed, 09 Dec 2026 13:55:00 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
+      "title": "Stock Market Today: Rotation Away From AI Stocks Increases as Money Flows to AI Landlords - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzcycnpyYk1uclpWNWtmU1hLY2x0OHBpOXVaQ0w4UVBpVTVYamdSZmhRcVhtRjlDZV9yUWZRZzFuZ2l0V2tQWFJMd1dkWnpuZG1ZR29fMTRoa0NNUjJEbFFTdzgtckpHX3dBdkZCYkMwWmFHbnV1UUVSMzRtYzM0cGxreHI2djd3ZGJfd1pwMFY2ZThyOE1jSXBOaTMzNHZ2VUhvX1dCaTRyQkRVSXh1Z29oTXFPQQ?oc=5",
+      "pub_date": "Thu, 05 Nov 2026 08:00:00 GMT",
       "sentiment": 0
     }
   ]
