@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 20.8, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 20.6, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -69,6 +69,13 @@
     }
   ],
   "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "Only two Mag-7 stocks made JPMorgan’s top picks list. Nvidia wasn't one of them",
+      "link": "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html",
+      "pub_date": "Thu, 17 Dec 2026 17:09:26 GMT",
+      "sentiment": 0
+    },
     {
       "source": "CNBC Markets",
       "title": "Josh Brown says this Best Stock is the perfect combination of secular growth and defensiveness",
@@ -147,10 +154,10 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Procter & Gamble is a buy into 2027 as it embraces AI, Piper Sandler says",
-      "link": "https://www.cnbc.com/2026/12/16/procter-gamble-stock-piper-sandler-upgrade.html",
-      "pub_date": "Wed, 16 Dec 2026 11:49:06 GMT",
+      "source": "CNBC Tech",
+      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+      "pub_date": "Thu, 17 Dec 2026 17:15:05 GMT",
       "sentiment": 0
     },
     {
@@ -171,7 +178,7 @@
       "source": "CNBC Tech",
       "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
       "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-      "pub_date": "Thu, 17 Dec 2026 16:59:11 GMT",
+      "pub_date": "Thu, 17 Dec 2026 17:40:22 GMT",
       "sentiment": 0
     },
     {
@@ -231,13 +238,6 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Tech",
-      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-      "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-      "pub_date": "Thu, 17 Dec 2026 15:11:08 GMT",
-      "sentiment": 0
-    },
-    {
       "source": "Google News US Stocks",
       "title": "Anfield U.S. Equity Sector Rotation ETF (AESR) stock price, news, quote and history - Yahoo Finance Australia",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ybl9SQTNKZTJuMFkxMEk5Q3ZwcTlWTW5CRDU4YVlXQ3o0YWpZdE9tYUF1YTdlTmFhWS1icTdybGx1bG4xUXRHblRKZG5XdllQRVE?oc=5",
@@ -267,16 +267,16 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 13:55:00 GMT",
+      "title": "SA Asks: What sort of sector rotations are we seeing right now in equities? (SPY:NYSEARCA) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0NqTGRNUEROMjEwZmZiZ05FajhWeDBFY1dxWUNOZTl4UXFUbjRoS3pyb0N2SHFVbThOMVRFUFdRS09sVWdsdmQzb1hBekJuQ1E2RmhPcmNOdXowN1NWbXd3ZF9YSERnTkNTcU9aZ1BOUUN4bVhqYzNyeVQ2N3U0SFFTekZveXg4Wno1UW9XYjJrMVFkMlVXbU5uYWpQRGNjbkRDU0JaQWw2QmR6M1B5TA?oc=5",
+      "pub_date": "Sun, 25 Oct 2026 07:00:00 GMT",
       "sentiment": 0
     },
     {
       "source": "Google News US Stocks",
-      "title": "Stock Market Today: Rotation Away From AI Stocks Increases as Money Flows to AI Landlords - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzcycnpyYk1uclpWNWtmU1hLY2x0OHBpOXVaQ0w4UVBpVTVYamdSZmhRcVhtRjlDZV9yUWZRZzFuZ2l0V2tQWFJMd1dkWnpuZG1ZR29fMTRoa0NNUjJEbFFTdzgtckpHX3dBdkZCYkMwWmFHbnV1UUVSMzRtYzM0cGxreHI2djd3ZGJfd1pwMFY2ZThyOE1jSXBOaTMzNHZ2VUhvX1dCaTRyQkRVSXh1Z29oTXFPQQ?oc=5",
-      "pub_date": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
+      "pub_date": "Wed, 09 Dec 2026 13:55:00 GMT",
       "sentiment": 0
     }
   ]
