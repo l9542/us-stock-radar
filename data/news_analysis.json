@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 20.6, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 20.5, SPY Rebound)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -69,6 +69,13 @@
     }
   ],
   "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "Sezzle's skeptics see a subprime lender. This holiday season could prove them wrong",
+      "link": "https://www.cnbc.com/2026/12/17/sezzle-stock-subscriptions-credit-risk.html",
+      "pub_date": "Thu, 17 Dec 2026 18:02:03 GMT",
+      "sentiment": 0
+    },
     {
       "source": "CNBC Markets",
       "title": "Only two Mag-7 stocks made JPMorgan’s top picks list. Nvidia wasn't one of them",
@@ -147,17 +154,17 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Caterpillar has struggled recently. Barclays says it's a buy heading into 2027",
-      "link": "https://www.cnbc.com/2026/12/16/caterpillar-stock-barclays-upgrade.html",
-      "pub_date": "Wed, 16 Dec 2026 16:11:37 GMT",
+      "source": "CNBC Tech",
+      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+      "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+      "pub_date": "Thu, 17 Dec 2026 18:01:52 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
       "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
       "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-      "pub_date": "Thu, 17 Dec 2026 17:15:05 GMT",
+      "pub_date": "Thu, 17 Dec 2026 18:13:56 GMT",
       "sentiment": 0
     },
     {
@@ -178,7 +185,7 @@
       "source": "CNBC Tech",
       "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
       "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-      "pub_date": "Thu, 17 Dec 2026 17:40:22 GMT",
+      "pub_date": "Thu, 17 Dec 2026 18:14:25 GMT",
       "sentiment": 0
     },
     {
@@ -228,13 +235,6 @@
       "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
       "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
       "pub_date": "Thu, 17 Dec 2026 05:07:40 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-      "link": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-      "pub_date": "Thu, 17 Dec 2026 03:40:41 GMT",
       "sentiment": 0
     },
     {
