@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "market_regime": "Risk-Off 防禦輪動 (VIX 21.2, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
@@ -155,6 +155,13 @@
     },
     {
       "source": "CNBC Tech",
+      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+      "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+      "pub_date": "Thu, 17 Dec 2026 15:40:36 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
       "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
       "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
       "pub_date": "Thu, 17 Dec 2026 14:30:01 GMT",
@@ -162,9 +169,9 @@
     },
     {
       "source": "CNBC Tech",
-      "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
+      "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
       "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-      "pub_date": "Thu, 17 Dec 2026 15:26:32 GMT",
+      "pub_date": "Thu, 17 Dec 2026 16:10:43 GMT",
       "sentiment": 0
     },
     {
@@ -228,13 +235,6 @@
       "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
       "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
       "pub_date": "Thu, 17 Dec 2026 15:11:08 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-      "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-      "pub_date": "Thu, 17 Dec 2026 01:22:57 GMT",
       "sentiment": 0
     },
     {
