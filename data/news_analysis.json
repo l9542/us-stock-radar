@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "market_regime": "Risk-On 多頭輪動 (VIX 18.6, SPY Rebound)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 18.0, SPY Rebound)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -69,6 +69,13 @@
     }
   ],
   "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "Constellation Energy is more than an AI power play. Why I'm buying the stock",
+      "link": "https://www.cnbc.com/2026/12/18/constellation-energy-is-more-than-an-ai-power-play-why-im-buying-the-stock.html",
+      "pub_date": "Fri, 18 Dec 2026 16:23:08 GMT",
+      "sentiment": 0
+    },
     {
       "source": "CNBC Markets",
       "title": "This used car stock is heading for even more gains after outperforming in 2026, two analysts say",
@@ -147,11 +154,11 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
-      "link": "https://www.cnbc.com/2026/12/16/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
-      "pub_date": "Wed, 16 Dec 2026 23:45:38 GMT",
-      "sentiment": 0
+      "source": "CNBC Tech",
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "pub_date": "Fri, 18 Dec 2026 16:35:38 GMT",
+      "sentiment": -1
     },
     {
       "source": "CNBC Tech",
@@ -228,13 +235,6 @@
       "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
       "link": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
       "pub_date": "Thu, 17 Dec 2026 21:40:31 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-      "pub_date": "Thu, 17 Dec 2026 21:15:30 GMT",
       "sentiment": 0
     },
     {
