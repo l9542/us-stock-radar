@@ -155,6 +155,13 @@
     },
     {
       "source": "CNBC Tech",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "pub_date": "Fri, 18 Dec 2026 22:13:40 GMT",
+      "sentiment": 1
+    },
+    {
+      "source": "CNBC Tech",
       "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
       "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
       "pub_date": "Fri, 18 Dec 2026 19:58:58 GMT",
@@ -171,7 +178,7 @@
       "source": "CNBC Tech",
       "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
       "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-      "pub_date": "Fri, 18 Dec 2026 18:38:32 GMT",
+      "pub_date": "Fri, 18 Dec 2026 21:38:05 GMT",
       "sentiment": 0
     },
     {
@@ -228,13 +235,6 @@
       "title": "How managers can coach their teams as AI changes the job",
       "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
       "pub_date": "Fri, 18 Dec 2026 12:36:59 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
-      "link": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
-      "pub_date": "Thu, 17 Dec 2026 23:38:41 GMT",
       "sentiment": 0
     },
     {
