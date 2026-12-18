@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "market_regime": "Risk-On 多頭輪動 (VIX 17.5, SPY Rebound)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 17.4, SPY Rebound)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -192,14 +192,14 @@
       "source": "CNBC Tech",
       "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
       "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-      "pub_date": "Fri, 18 Dec 2026 18:25:00 GMT",
+      "pub_date": "Fri, 18 Dec 2026 21:26:06 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
       "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
       "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "pub_date": "Fri, 18 Dec 2026 20:27:28 GMT",
+      "pub_date": "Fri, 18 Dec 2026 21:27:34 GMT",
       "sentiment": 0
     },
     {
