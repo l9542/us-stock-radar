@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 20.4, SPY Rebound)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 20.8, SPY Rebound)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -71,6 +71,34 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "This used car stock is heading for even more gains after outperforming in 2026, two analysts say",
+      "link": "https://www.cnbc.com/2026/12/18/a-used-car-stock-is-heading-for-even-more-gains-two-analysts-say.html",
+      "pub_date": "Fri, 18 Dec 2026 13:36:14 GMT",
+      "sentiment": 1
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+      "link": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "pub_date": "Fri, 18 Dec 2026 13:39:23 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more",
+      "link": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
+      "pub_date": "Fri, 18 Dec 2026 13:09:17 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+      "link": "https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "pub_date": "Thu, 17 Dec 2026 23:53:32 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
       "title": "Bonds could have a ‘sneakily good year’ in 2027. Where to invest now.",
       "link": "https://www.cnbc.com/2026/12/17/credit-market-outlook-2027.html",
       "pub_date": "Thu, 17 Dec 2026 20:58:23 GMT",
@@ -126,38 +154,66 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "UBS loves SpaceX and these other top picks for 2027",
-      "link": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
-      "pub_date": "Wed, 16 Dec 2026 19:18:26 GMT",
+      "source": "CNBC Tech",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "pub_date": "Fri, 18 Dec 2026 13:33:23 GMT",
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
-      "link": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
-      "pub_date": "Wed, 16 Dec 2026 18:19:10 GMT",
+      "source": "CNBC Tech",
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "pub_date": "Fri, 18 Dec 2026 12:10:24 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+      "link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "pub_date": "Fri, 18 Dec 2026 13:24:32 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Micron earnings test tech-fueled stock market rally",
+      "link": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+      "pub_date": "Fri, 18 Dec 2026 11:14:04 GMT",
       "sentiment": 1
     },
     {
-      "source": "CNBC Markets",
-      "title": "The AI honeymoon is over. How to invest in tech for 2027",
-      "link": "https://www.cnbc.com/2026/12/16/ai-investing-2027-stocks-chips-software-power.html",
-      "pub_date": "Wed, 16 Dec 2026 20:57:17 GMT",
+      "source": "CNBC Tech",
+      "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+      "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+      "pub_date": "Fri, 18 Dec 2026 11:51:24 GMT",
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Buy these underperforming dogs for a new year ‘bounce trade,’ says Wolfe Research",
-      "link": "https://www.cnbc.com/2026/12/16/buy-these-underperforming-dogs-for-a-new-year-bounce-trade-says-wolfe-research.html",
-      "pub_date": "Wed, 16 Dec 2026 17:11:48 GMT",
+      "source": "CNBC Tech",
+      "title": "How managers can coach their teams as AI changes the job",
+      "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "pub_date": "Fri, 18 Dec 2026 12:36:59 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
+      "link": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
+      "pub_date": "Thu, 17 Dec 2026 23:38:41 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Jim Cramer says now is the time to scoop up shares of Amazon. Here's why",
+      "link": "https://www.cnbc.com/2026/12/17/jim-cramer-says-now-is-the-time-to-scoop-up-shares-of-amazon.html",
+      "pub_date": "Thu, 17 Dec 2026 23:27:26 GMT",
       "sentiment": 0
     },
     {
       "source": "CNBC Tech",
       "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
       "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-      "pub_date": "Thu, 17 Dec 2026 22:08:18 GMT",
+      "pub_date": "Thu, 17 Dec 2026 23:33:36 GMT",
       "sentiment": 0
     },
     {
@@ -178,63 +234,7 @@
       "source": "CNBC Tech",
       "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
       "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "pub_date": "Thu, 17 Dec 2026 22:01:34 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-      "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-      "pub_date": "Thu, 17 Dec 2026 18:01:52 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-      "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-      "pub_date": "Thu, 17 Dec 2026 19:53:03 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-      "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "pub_date": "Thu, 17 Dec 2026 21:10:37 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-      "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-      "pub_date": "Thu, 17 Dec 2026 14:30:01 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-      "pub_date": "Thu, 17 Dec 2026 18:54:19 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
-      "link": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
-      "pub_date": "Thu, 17 Dec 2026 12:43:19 GMT",
-      "sentiment": 1
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-      "link": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-      "pub_date": "Thu, 17 Dec 2026 12:17:23 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-      "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "pub_date": "Thu, 17 Dec 2026 21:33:21 GMT",
+      "pub_date": "Fri, 18 Dec 2026 10:25:10 GMT",
       "sentiment": 0
     },
     {
