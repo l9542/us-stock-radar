@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "market_regime": "Risk-On 多頭輪動 (VIX 17.8, SPY Rebound)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 17.4, SPY Rebound)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -78,6 +78,13 @@
     },
     {
       "source": "CNBC Markets",
+      "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
+      "link": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
+      "pub_date": "Fri, 18 Dec 2026 20:01:52 GMT",
+      "sentiment": 1
+    },
+    {
+      "source": "CNBC Markets",
       "title": "Constellation Energy is more than an AI power play. Why I'm buying the stock",
       "link": "https://www.cnbc.com/2026/12/18/constellation-energy-is-more-than-an-ai-power-play-why-im-buying-the-stock.html",
       "pub_date": "Fri, 18 Dec 2026 16:23:08 GMT",
@@ -147,11 +154,18 @@
       "sentiment": 1
     },
     {
-      "source": "CNBC Markets",
-      "title": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector",
-      "link": "https://www.cnbc.com/2026/12/17/jpmorgan-says-wells-fargo-is-best-bank-to-buy-as-sector-struggles.html",
-      "pub_date": "Thu, 17 Dec 2026 12:57:14 GMT",
-      "sentiment": 0
+      "source": "CNBC Tech",
+      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "pub_date": "Fri, 18 Dec 2026 19:58:58 GMT",
+      "sentiment": -1
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "pub_date": "Fri, 18 Dec 2026 19:25:48 GMT",
+      "sentiment": 1
     },
     {
       "source": "CNBC Tech",
@@ -221,62 +235,6 @@
       "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
       "link": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
       "pub_date": "Thu, 17 Dec 2026 23:38:41 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Jim Cramer says now is the time to scoop up shares of Amazon. Here's why",
-      "link": "https://www.cnbc.com/2026/12/17/jim-cramer-says-now-is-the-time-to-scoop-up-shares-of-amazon.html",
-      "pub_date": "Thu, 17 Dec 2026 23:27:26 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-      "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-      "pub_date": "Thu, 17 Dec 2026 23:33:36 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "Anfield U.S. Equity Sector Rotation ETF (AESR) stock price, news, quote and history - Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ybl9SQTNKZTJuMFkxMEk5Q3ZwcTlWTW5CRDU4YVlXQ3o0YWpZdE9tYUF1YTdlTmFhWS1icTdybGx1bG4xUXRHblRKZG5XdllQRVE?oc=5",
-      "pub_date": "Mon, 14 Dec 2026 13:34:56 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "Daily: Why the rotation into health care may have room to run - UBS",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc0RYN1ljeEJtcmVFbjd2NVBlUW54TmxPdVRWTUFlQVJKNDJwYlRxZjdRX0pKMlh6ZjZSYTZaZkJEYzlsNHZsN3ZDTkUxOUU0X0xtRmFWR2xfUXlzdDdIQW0wTU4yeFhHemZ4anZvQzdEVFFGYnFLR245b21RYVJCRHQtLXFXcDZTdzF2cUwxV2dPNEdTQndLS25CVHI4SURUMG9hSnY3djRBR3U1UnRDMWZ6MGczZE5HeW1lYl9rMA?oc=5",
-      "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "U.S. Stock Market Mid-August Review and Late-Summer Sector Outlook - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOemRrbzc2WUl5VnYwMGZ6MjRJbUN3R3pJU1hVUFBNUDR1d0ZiTTBya1NQQWJfejRUcDY1WE1KRF8yZjN2bnU5NkZRWHYzdHI0U0V0R1dkb0RzOTkwZXZmZ2lXNjJGM1Vyejc0VDFiMTRPaVJJckREeWFFQy1NdEJUa045MHlBOHp2Yl93Y19ndk5FUU1NTnM0YmdOQW83aFZLUXV3YzB3?oc=5",
-      "pub_date": "Mon, 17 Aug 2026 07:00:00 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "SA Asks: What sort of sector rotations are we seeing right now in equities? (SPY:NYSEARCA) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0NqTGRNUEROMjEwZmZiZ05FajhWeDBFY1dxWUNOZTl4UXFUbjRoS3pyb0N2SHFVbThOMVRFUFdRS09sVWdsdmQzb1hBekJuQ1E2RmhPcmNOdXowN1NWbXd3ZF9YSERnTkNTcU9aZ1BOUUN4bVhqYzNyeVQ2N3U0SFFTekZveXg4Wno1UW9XYjJrMVFkMlVXbU5uYWpQRGNjbkRDU0JaQWw2QmR6M1B5TA?oc=5",
-      "pub_date": "Sun, 25 Oct 2026 07:00:00 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 13:55:00 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "Stock Market Today: Rotation Away From AI Stocks Increases as Money Flows to AI Landlords - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzcycnpyYk1uclpWNWtmU1hLY2x0OHBpOXVaQ0w4UVBpVTVYamdSZmhRcVhtRjlDZV9yUWZRZzFuZ2l0V2tQWFJMd1dkWnpuZG1ZR29fMTRoa0NNUjJEbFFTdzgtckpHX3dBdkZCYkMwWmFHbnV1UUVSMzRtYzM0cGxreHI2djd3ZGJfd1pwMFY2ZThyOE1jSXBOaTMzNHZ2VUhvX1dCaTRyQkRVSXh1Z29oTXFPQQ?oc=5",
-      "pub_date": "Thu, 05 Nov 2026 08:00:00 GMT",
       "sentiment": 0
     }
   ]
