@@ -155,6 +155,13 @@
     },
     {
       "source": "CNBC Tech",
+      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+      "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+      "pub_date": "Mon, 21 Dec 2026 14:37:49 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
       "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
       "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
       "pub_date": "Mon, 21 Dec 2026 13:15:01 GMT",
@@ -231,17 +238,10 @@
       "sentiment": 1
     },
     {
-      "source": "CNBC Tech",
-      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-      "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-      "pub_date": "Fri, 18 Dec 2026 19:58:58 GMT",
-      "sentiment": -1
-    },
-    {
       "source": "Google News US Stocks",
-      "title": "Daily: Why the rotation into health care may have room to run - UBS",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc0RYN1ljeEJtcmVFbjd2NVBlUW54TmxPdVRWTUFlQVJKNDJwYlRxZjdRX0pKMlh6ZjZSYTZaZkJEYzlsNHZsN3ZDTkUxOUU0X0xtRmFWR2xfUXlzdDdIQW0wTU4yeFhHemZ4anZvQzdEVFFGYnFLR245b21RYVJCRHQtLXFXcDZTdzF2cUwxV2dPNEdTQndLS25CVHI4SURUMG9hSnY3djRBR3U1UnRDMWZ6MGczZE5HeW1lYl9rMA?oc=5",
-      "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "title": "South Korean Stocks Plunge After Surge, Triggering Circuit Breakers Again; US Inflation Cools, Sparking Major Sector Rotation - finance.biggo.com",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDQWwzZXdPVGpCWkJuazdDOFRFZ0k4cHdBdnRsY1dvRnMzajFSMVV0dTlBZE93SmhHSDNrelVJM25nVnFWQXdDR2F2NzZIOUVyVkhnazQwa29wNXE2dGZzaGZSUkQzVG5fYkZWc3FXeDR0TGNwVXc?oc=5",
+      "pub_date": "Sat, 19 Dec 2026 17:48:31 GMT",
       "sentiment": 0
     },
     {
@@ -253,13 +253,6 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "U.S. Stock Market Mid-August Review and Late-Summer Sector Outlook - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOemRrbzc2WUl5VnYwMGZ6MjRJbUN3R3pJU1hVUFBNUDR1d0ZiTTBya1NQQWJfejRUcDY1WE1KRF8yZjN2bnU5NkZRWHYzdHI0U0V0R1dkb0RzOTkwZXZmZ2lXNjJGM1Vyejc0VDFiMTRPaVJJckREeWFFQy1NdEJUa045MHlBOHp2Yl93Y19ndk5FUU1NTnM0YmdOQW83aFZLUXV3YzB3?oc=5",
-      "pub_date": "Mon, 17 Aug 2026 07:00:00 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
       "title": "Stock Market Today: Rotation Away From AI Stocks Increases as Money Flows to AI Landlords - 24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzcycnpyYk1uclpWNWtmU1hLY2x0OHBpOXVaQ0w4UVBpVTVYamdSZmhRcVhtRjlDZV9yUWZRZzFuZ2l0V2tQWFJMd1dkWnpuZG1ZR29fMTRoa0NNUjJEbFFTdzgtckpHX3dBdkZCYkMwWmFHbnV1UUVSMzRtYzM0cGxreHI2djd3ZGJfd1pwMFY2ZThyOE1jSXBOaTMzNHZ2VUhvX1dCaTRyQkRVSXh1Z29oTXFPQQ?oc=5",
       "pub_date": "Thu, 05 Nov 2026 08:00:00 GMT",
@@ -267,17 +260,24 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "5 Stocks to Buy Before the Next Market Rotation - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0NyaTN2NUo1YW1pUk8xeU1udVhvMmNhb2ttbWpUejVMVjRqUlRSQld1LWd0NV9jQkZ6dkV2ajV1Z3ZqZ3lGRTRMRDU0WjRNNy1za2RpNC12NVc2NHFOOEszV18tcF9KQUdDR0hVdlJ3T1lWaHVWYmRsQzdYajhJVTRqY0MtMGFIQWZNcA?oc=5",
-      "pub_date": "Thu, 11 Jun 2026 07:00:00 GMT",
+      "title": "U.S. Stocks Stage a Strong Rally, Why Is Bitcoin Lagging? A Cross-Asset Market Recap Ahead of the December Rate Hike - 深潮TechFlow",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmxMSjBodjhtV3lrRENVbEpOaDZ0QUNxT2dlWEgwakxHQUJMS2dNSHJWYjZUaW1WZkV0d0dwNHAyUXZLaTFJdEk0SE5QLTM4NWhpZ1JXLUpMdGwyM0I4T2Y4NHpKakgyQV85OG9Gb2FCRlFWQy1taTRzRm9OTUxnYzdFU1BIUjY4?oc=5",
+      "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "sentiment": 1
+    },
+    {
+      "source": "Google News US Stocks",
+      "title": "U.S. Stock Market Mid-August Review and Late-Summer Sector Outlook - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOemRrbzc2WUl5VnYwMGZ6MjRJbUN3R3pJU1hVUFBNUDR1d0ZiTTBya1NQQWJfejRUcDY1WE1KRF8yZjN2bnU5NkZRWHYzdHI0U0V0R1dkb0RzOTkwZXZmZ2lXNjJGM1Vyejc0VDFiMTRPaVJJckREeWFFQy1NdEJUa045MHlBOHp2Yl93Y19ndk5FUU1NTnM0YmdOQW83aFZLUXV3YzB3?oc=5",
+      "pub_date": "Mon, 17 Aug 2026 07:00:00 GMT",
       "sentiment": 0
     },
     {
       "source": "Google News US Stocks",
-      "title": "Investors are rotating into financial stocks. The Fed’s next move could determine how far the rally runs. - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSk1ta2NWeXZGdl9sOXpHTUctNktYWEVNVFlxMkRVelMtaUVRa0d1NzhSVWVEbDBwaTFNYmJFMFNQOWNoZ3prYjMwRWQtUU5KN1h4eXI1Rm13Y00zZVBDbVdKd1k1UzhPT1V6OHl4UzBMU3cxV0JoNmw2aFVnMFpKNnY3U0dxZFRoUEhST29kTlU3YU9OSUFhcGdVNTBYaTJRSlVaS0xoOXhhY2ZTQlBlMHRKdGhoMzRtbVJXRmc5ajUyQ3hGUVJZRUZYWG1iaGtWNDM0RHNseWJTQWg5V0E?oc=5",
-      "pub_date": "Sun, 02 Aug 2026 07:00:00 GMT",
-      "sentiment": 1
+      "title": "Stock sector rotation with the Fed decision: Healthcare attracts fresh interest as Consumer Staples lose support - investingLive",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWXFiYnNOOHFwVFNGeklYOE5ZMEp5M25mVWJCOHVoOVNhTThYcWxMODQ1NHl1c0FZb3poSVE1SWxGTHVwV1gzUm5Rb1paMEVqSXRFM3pNTnQzdzR0eVV3aHFlaktITmlucjNtN0Ytd1cxbnJPR1g3M1VucVpSTkxDbThzXzZiT3hLcUlxMHYyNEM0VDlhVVpsTW1tRkF4d0RVb3U1RmFsNUJvTVp0aGR6b0xsUHNtNkU5MFQzak96bW12VTRHMXRvbS13LTMxMEg3MXJ4YWE3dnZfYmYyWUE?oc=5",
+      "pub_date": "Thu, 17 Sep 2026 07:00:00 GMT",
+      "sentiment": 0
     }
   ]
 }
