@@ -71,6 +71,20 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+      "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+      "pub_date": "Mon, 21 Dec 2026 15:09:00 GMT",
+      "sentiment": 1
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Kelly Evans: Cinemark showed money can be made in movies. Investor now sees potential in this stock",
+      "link": "https://www.cnbc.com/2026/12/21/cinemark-netflix-stock-john-huber.html",
+      "pub_date": "Mon, 21 Dec 2026 14:52:24 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
       "title": "Dollar store upgraded as wealthy consumers trade down with budgets tightening",
       "link": "https://www.cnbc.com/2026/12/21/dollar-store-upgraded-as-consumers-trade-down-with-budgets-tightening.html",
       "pub_date": "Mon, 21 Dec 2026 13:29:02 GMT",
@@ -140,17 +154,10 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "This used car stock is heading for even more gains after outperforming in 2026, two analysts say",
-      "link": "https://www.cnbc.com/2026/12/18/a-used-car-stock-is-heading-for-even-more-gains-two-analysts-say.html",
-      "pub_date": "Fri, 18 Dec 2026 13:36:14 GMT",
-      "sentiment": 1
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
-      "link": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-      "pub_date": "Fri, 18 Dec 2026 15:00:53 GMT",
+      "source": "CNBC Tech",
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "pub_date": "Mon, 21 Dec 2026 15:05:13 GMT",
       "sentiment": 0
     },
     {
@@ -171,7 +178,7 @@
       "source": "CNBC Tech",
       "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
       "link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-      "pub_date": "Mon, 21 Dec 2026 10:55:35 GMT",
+      "pub_date": "Mon, 21 Dec 2026 15:16:25 GMT",
       "sentiment": 0
     },
     {
@@ -229,13 +236,6 @@
       "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
       "pub_date": "Sat, 19 Dec 2026 06:00:01 GMT",
       "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "pub_date": "Fri, 18 Dec 2026 22:13:40 GMT",
-      "sentiment": 1
     },
     {
       "source": "Google News US Stocks",
