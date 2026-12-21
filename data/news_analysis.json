@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "market_regime": "Risk-On 多頭輪動 (VIX 17.1, SPY Rebound)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 17.0, SPY Rebound)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -155,9 +155,16 @@
     },
     {
       "source": "CNBC Tech",
-      "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+      "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+      "pub_date": "Mon, 21 Dec 2026 20:09:14 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
       "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-      "pub_date": "Mon, 21 Dec 2026 19:31:01 GMT",
+      "pub_date": "Mon, 21 Dec 2026 20:57:21 GMT",
       "sentiment": 0
     },
     {
@@ -178,7 +185,7 @@
       "source": "CNBC Tech",
       "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
       "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-      "pub_date": "Mon, 21 Dec 2026 19:53:42 GMT",
+      "pub_date": "Mon, 21 Dec 2026 21:04:44 GMT",
       "sentiment": 0
     },
     {
@@ -228,13 +235,6 @@
       "title": "SpaceX aborts Starship test flight due to fuel leak",
       "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
       "pub_date": "Sun, 20 Dec 2026 22:39:30 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "pub_date": "Sun, 20 Dec 2026 19:30:58 GMT",
       "sentiment": 0
     },
     {
