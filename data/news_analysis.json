@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "market_regime": "Risk-On 多頭輪動 (VIX 17.4, SPY Rebound)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 17.2, SPY Rebound)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -69,6 +69,20 @@
     }
   ],
   "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "This e-commerce software stock is emerging as an unlikely AI winner",
+      "link": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
+      "pub_date": "Mon, 21 Dec 2026 19:12:51 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+      "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+      "pub_date": "Mon, 21 Dec 2026 18:27:13 GMT",
+      "sentiment": 1
+    },
     {
       "source": "CNBC Markets",
       "title": "Some fast food stocks are attempting to break out. Josh Brown on how to trade them",
@@ -140,24 +154,17 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Apple is showing early signs of a longer-term comeback. What the charts say",
-      "link": "https://www.cnbc.com/2026/12/18/apple-is-showing-early-signs-of-a-longer-term-comeback-what-the-charts-say.html",
-      "pub_date": "Fri, 18 Dec 2026 18:08:35 GMT",
+      "source": "CNBC Tech",
+      "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+      "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+      "pub_date": "Mon, 21 Dec 2026 18:45:08 GMT",
       "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
-      "link": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
-      "pub_date": "Fri, 18 Dec 2026 20:01:52 GMT",
-      "sentiment": 1
     },
     {
       "source": "CNBC Tech",
       "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
       "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-      "pub_date": "Mon, 21 Dec 2026 17:09:46 GMT",
+      "pub_date": "Mon, 21 Dec 2026 18:37:32 GMT",
       "sentiment": 0
     },
     {
@@ -231,11 +238,11 @@
       "sentiment": 1
     },
     {
-      "source": "CNBC Tech",
-      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-      "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-      "pub_date": "Sat, 19 Dec 2026 14:59:19 GMT",
-      "sentiment": 0
+      "source": "Google News US Stocks",
+      "title": "Major Sector Rotation on Wall Street: Dow Surges 556 Points as Healthcare and Consumer Stocks Take the Baton While Chips Tumble - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FanR3TEVsY3dzQjZxX2VmS042WDRGazhJVDVfQlNNdEpqdXdlMEJmMHhUbnByRF9NUW1HZ2pSYWlsdU5zZnpyeERJcTJONkZfYnA2V0szNkpzM2FySkduN3dTQUlFTndNWVZNWjNGUjkyWVZQbWc?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 22:42:04 GMT",
+      "sentiment": 1
     },
     {
       "source": "Google News US Stocks",
@@ -257,13 +264,6 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzcycnpyYk1uclpWNWtmU1hLY2x0OHBpOXVaQ0w4UVBpVTVYamdSZmhRcVhtRjlDZV9yUWZRZzFuZ2l0V2tQWFJMd1dkWnpuZG1ZR29fMTRoa0NNUjJEbFFTdzgtckpHX3dBdkZCYkMwWmFHbnV1UUVSMzRtYzM0cGxreHI2djd3ZGJfd1pwMFY2ZThyOE1jSXBOaTMzNHZ2VUhvX1dCaTRyQkRVSXh1Z29oTXFPQQ?oc=5",
       "pub_date": "Thu, 05 Nov 2026 08:00:00 GMT",
       "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "U.S. Stocks Stage a Strong Rally, Why Is Bitcoin Lagging? A Cross-Asset Market Recap Ahead of the December Rate Hike - 深潮TechFlow",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmxMSjBodjhtV3lrRENVbEpOaDZ0QUNxT2dlWEgwakxHQUJMS2dNSHJWYjZUaW1WZkV0d0dwNHAyUXZLaTFJdEk0SE5QLTM4NWhpZ1JXLUpMdGwyM0I4T2Y4NHpKakgyQV85OG9Gb2FCRlFWQy1taTRzRm9OTUxnYzdFU1BIUjY4?oc=5",
-      "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "sentiment": 1
     },
     {
       "source": "Google News US Stocks",
