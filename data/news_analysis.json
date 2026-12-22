@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "market_regime": "Risk-On 多頭輪動 (VIX 17.0, SPY Rebound)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 17.8, SPY Rebound)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -69,6 +69,20 @@
     }
   ],
   "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "Here are Tuesday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Amazon, Netflix, Meta, Disney & more",
+      "link": "https://www.cnbc.com/2026/12/22/big-tuesday-analyst-calls-on-wall-street-like-anthropic.html",
+      "pub_date": "Tue, 22 Dec 2026 13:37:40 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
+      "link": "https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "pub_date": "Mon, 21 Dec 2026 23:33:10 GMT",
+      "sentiment": 0
+    },
     {
       "source": "CNBC Markets",
       "title": "This e-commerce software stock is emerging as an unlikely AI winner",
@@ -140,17 +154,38 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
-      "link": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
-      "pub_date": "Sun, 20 Dec 2026 19:28:31 GMT",
-      "sentiment": 1
+      "source": "CNBC Tech",
+      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+      "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+      "pub_date": "Tue, 22 Dec 2026 12:54:40 GMT",
+      "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
-      "link": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
-      "pub_date": "Sat, 19 Dec 2026 13:37:15 GMT",
+      "source": "CNBC Tech",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "pub_date": "Tue, 22 Dec 2026 12:26:53 GMT",
+      "sentiment": -1
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+      "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "pub_date": "Tue, 22 Dec 2026 08:03:00 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
+      "link": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
+      "pub_date": "Tue, 22 Dec 2026 00:12:34 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+      "link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+      "pub_date": "Mon, 21 Dec 2026 23:25:01 GMT",
       "sentiment": 0
     },
     {
@@ -178,7 +213,7 @@
       "source": "CNBC Tech",
       "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
       "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-      "pub_date": "Mon, 21 Dec 2026 18:45:08 GMT",
+      "pub_date": "Tue, 22 Dec 2026 12:36:52 GMT",
       "sentiment": 0
     },
     {
@@ -192,7 +227,7 @@
       "source": "CNBC Tech",
       "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
       "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "pub_date": "Mon, 21 Dec 2026 15:53:48 GMT",
+      "pub_date": "Tue, 22 Dec 2026 00:32:05 GMT",
       "sentiment": 0
     },
     {
@@ -200,41 +235,6 @@
       "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
       "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
       "pub_date": "Mon, 21 Dec 2026 14:37:49 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-      "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-      "pub_date": "Mon, 21 Dec 2026 13:15:01 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-      "link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-      "pub_date": "Mon, 21 Dec 2026 15:16:25 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Nvidia customer Megaspeed could face further action in Singapore",
-      "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-      "pub_date": "Mon, 21 Dec 2026 03:38:01 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "pub_date": "Mon, 21 Dec 2026 12:26:24 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "SpaceX aborts Starship test flight due to fuel leak",
-      "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-      "pub_date": "Sun, 20 Dec 2026 22:39:30 GMT",
       "sentiment": 0
     },
     {
