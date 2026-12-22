@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "market_regime": "Risk-On 多頭輪動 (VIX 17.9, SPY Rebound)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 17.5, SPY Rebound)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -69,6 +69,20 @@
     }
   ],
   "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
+      "link": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
+      "pub_date": "Tue, 22 Dec 2026 18:29:41 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
+      "link": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
+      "pub_date": "Tue, 22 Dec 2026 18:06:17 GMT",
+      "sentiment": 0
+    },
     {
       "source": "CNBC Markets",
       "title": "Baird’s favorite stocks for 2027 include chip and data center plays that could more than double",
@@ -140,17 +154,10 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Dollar store upgraded as wealthy consumers trade down with budgets tightening",
-      "link": "https://www.cnbc.com/2026/12/21/dollar-store-upgraded-as-consumers-trade-down-with-budgets-tightening.html",
-      "pub_date": "Mon, 21 Dec 2026 13:29:02 GMT",
-      "sentiment": 1
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "JPMorgan upgrades this lawn stock on cheap valuation and hefty dividend yield",
-      "link": "https://www.cnbc.com/2026/12/21/scotts-miracle-gro-underperformed-in-2026-jpmorgan-says-its-a-buy.html",
-      "pub_date": "Mon, 21 Dec 2026 12:48:56 GMT",
+      "source": "CNBC Tech",
+      "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+      "link": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
+      "pub_date": "Tue, 22 Dec 2026 17:52:32 GMT",
       "sentiment": 0
     },
     {
@@ -164,7 +171,7 @@
       "source": "CNBC Tech",
       "title": "Chip stocks fall after House passes bill tightening AI export controls",
       "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "pub_date": "Tue, 22 Dec 2026 15:58:51 GMT",
+      "pub_date": "Tue, 22 Dec 2026 17:41:51 GMT",
       "sentiment": -1
     },
     {
@@ -228,13 +235,6 @@
       "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
       "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
       "pub_date": "Tue, 22 Dec 2026 00:32:05 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-      "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-      "pub_date": "Mon, 21 Dec 2026 14:37:49 GMT",
       "sentiment": 0
     },
     {
