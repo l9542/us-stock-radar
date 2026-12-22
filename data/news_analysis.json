@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "market_regime": "Risk-On 多頭輪動 (VIX 17.8, SPY Rebound)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 17.9, SPY Rebound)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -69,6 +69,13 @@
     }
   ],
   "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "Baird’s favorite stocks for 2027 include chip and data center plays that could more than double",
+      "link": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
+      "pub_date": "Tue, 22 Dec 2026 16:46:18 GMT",
+      "sentiment": 0
+    },
     {
       "source": "CNBC Markets",
       "title": "Piper Sandler says buy REITS in 2027 to ride out the bumpy economy. Here are three favorites",
@@ -147,13 +154,6 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-      "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-      "pub_date": "Sun, 20 Dec 2026 12:45:45 GMT",
-      "sentiment": 0
-    },
-    {
       "source": "CNBC Tech",
       "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
       "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
@@ -206,7 +206,7 @@
       "source": "CNBC Tech",
       "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
       "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "pub_date": "Mon, 21 Dec 2026 22:08:11 GMT",
+      "pub_date": "Tue, 22 Dec 2026 17:04:39 GMT",
       "sentiment": 0
     },
     {
