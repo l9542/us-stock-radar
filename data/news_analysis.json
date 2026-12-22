@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "market_regime": "Risk-On 多頭輪動 (VIX 17.4, SPY Rebound)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 17.6, SPY Rebound)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -155,6 +155,13 @@
     },
     {
       "source": "CNBC Tech",
+      "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+      "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+      "pub_date": "Tue, 22 Dec 2026 20:08:17 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
       "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
       "link": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
       "pub_date": "Tue, 22 Dec 2026 17:52:32 GMT",
@@ -228,13 +235,6 @@
       "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
       "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
       "pub_date": "Tue, 22 Dec 2026 14:56:38 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-      "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "pub_date": "Tue, 22 Dec 2026 00:32:05 GMT",
       "sentiment": 0
     },
     {
