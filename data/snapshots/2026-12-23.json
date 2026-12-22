@@ -1,31 +1,31 @@
 {
-  "timestamp": "2026-12-23T05:24:59+08:00",
+  "timestamp": "2026-12-23T06:02:56+08:00",
   "date": "2026-12-23",
-  "usdhkd": 7.8333,
+  "usdhkd": 7.8342,
   "macro": {
     "SPY": {
       "symbol": "SPY",
       "name": "State Street SPDR S&P 500 ETF T",
       "currency": "USD",
-      "price": 728.566,
+      "price": 728.7,
       "prev_close": 731.48,
-      "chg_1d_pct": -0.4,
-      "ret_1w_pct": 5.81,
-      "ret_1m_pct": 5.62,
-      "ret_3m_pct": -5.11,
-      "sma20": 720.4828,
-      "sma50": 740.0659,
-      "sma200": 736.4315,
-      "rsi14": 45.21,
-      "vol_ratio": 0.69,
+      "chg_1d_pct": -0.38,
+      "ret_1w_pct": 5.83,
+      "ret_1m_pct": 5.64,
+      "ret_3m_pct": -5.09,
+      "sma20": 720.4895,
+      "sma50": 740.0686,
+      "sma200": 736.4322,
+      "rsi14": 45.27,
+      "vol_ratio": 0.71,
       "avg_vol_20d": 58278875.0,
-      "dist_52w_high": -6.79,
+      "dist_52w_high": -6.77,
       "support_20d": 687.76,
       "resistance_20d": 741.32,
       "trend": "Rebound",
       "rs_1m_vs_spy": 0.0,
       "rs_3m_vs_spy": 0.0,
-      "quant_score": 1.24
+      "quant_score": 1.25
     },
     "QQQ": {
       "symbol": "QQQ",
@@ -41,39 +41,39 @@
       "sma50": 675.1304,
       "sma200": 687.8395,
       "rsi14": 51.0,
-      "vol_ratio": 0.72,
+      "vol_ratio": 0.73,
       "avg_vol_20d": 51124140.0,
       "dist_52w_high": -12.28,
       "support_20d": 607.74,
       "resistance_20d": 681.6,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 4.36,
-      "rs_3m_vs_spy": -4.61,
-      "quant_score": 2.35
+      "rs_1m_vs_spy": 4.34,
+      "rs_3m_vs_spy": -4.63,
+      "quant_score": 2.34
     },
     "IWM": {
       "symbol": "IWM",
       "name": "iShares Russell 2000 Index Fund",
       "currency": "USD",
-      "price": 265.62,
+      "price": 265.58,
       "prev_close": 267.59,
-      "chg_1d_pct": -0.74,
-      "ret_1w_pct": 3.53,
-      "ret_1m_pct": 3.51,
-      "ret_3m_pct": -5.78,
-      "sma20": 268.556,
-      "sma50": 272.6182,
-      "sma200": 280.2371,
-      "rsi14": 34.78,
+      "chg_1d_pct": -0.75,
+      "ret_1w_pct": 3.51,
+      "ret_1m_pct": 3.5,
+      "ret_3m_pct": -5.8,
+      "sma20": 268.554,
+      "sma50": 272.6174,
+      "sma200": 280.2369,
+      "rsi14": 34.74,
       "vol_ratio": 0.61,
       "avg_vol_20d": 25685930.0,
-      "dist_52w_high": -12.96,
+      "dist_52w_high": -12.98,
       "support_20d": 255.45,
       "resistance_20d": 278.25,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -2.11,
-      "rs_3m_vs_spy": -0.67,
-      "quant_score": -6.06
+      "rs_1m_vs_spy": -2.14,
+      "rs_3m_vs_spy": -0.71,
+      "quant_score": -6.09
     },
     "TNX": {
       "symbol": "^TNX",
@@ -95,57 +95,57 @@
       "support_20d": 4.8,
       "resistance_20d": 5.1,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -3.6,
-      "rs_3m_vs_spy": 3.1,
-      "quant_score": 2.22
+      "rs_1m_vs_spy": -3.62,
+      "rs_3m_vs_spy": 3.08,
+      "quant_score": 2.21
     },
     "DXY": {
       "symbol": "DX-Y.NYB",
       "name": "ICE US Dollar Index - Index - C",
       "currency": "USD",
-      "price": 106.12,
+      "price": 106.126,
       "prev_close": 106.16,
-      "chg_1d_pct": -0.04,
+      "chg_1d_pct": -0.03,
       "ret_1w_pct": 0.38,
       "ret_1m_pct": 2.23,
       "ret_3m_pct": 4.97,
-      "sma20": 105.1735,
-      "sma50": 103.5324,
+      "sma20": 105.1738,
+      "sma50": 103.5325,
       "sma200": 100.7733,
-      "rsi14": 64.35,
+      "rsi14": 64.44,
       "vol_ratio": 1.0,
       "avg_vol_20d": 0.0,
-      "dist_52w_high": -0.5,
+      "dist_52w_high": -0.49,
       "support_20d": 103.55,
       "resistance_20d": 106.65,
       "trend": "Bullish",
-      "rs_1m_vs_spy": -3.39,
-      "rs_3m_vs_spy": 10.08,
-      "quant_score": 7.11
+      "rs_1m_vs_spy": -3.41,
+      "rs_3m_vs_spy": 10.06,
+      "quant_score": 7.09
     },
     "VIX": {
       "symbol": "^VIX",
       "name": "CBOE Volatility Index",
       "currency": "USD",
-      "price": 17.34,
+      "price": 17.35,
       "prev_close": 17.0,
-      "chg_1d_pct": 2.0,
-      "ret_1w_pct": -31.73,
-      "ret_1m_pct": -34.86,
-      "ret_3m_pct": 10.66,
-      "sma20": 21.991,
-      "sma50": 21.4202,
+      "chg_1d_pct": 2.06,
+      "ret_1w_pct": -31.69,
+      "ret_1m_pct": -34.82,
+      "ret_3m_pct": 10.72,
+      "sma20": 21.9915,
+      "sma50": 21.4204,
       "sma200": 18.751,
-      "rsi14": 48.06,
+      "rsi14": 48.08,
       "vol_ratio": 1.0,
       "avg_vol_20d": 0.0,
-      "dist_52w_high": -56.68,
+      "dist_52w_high": -56.66,
       "support_20d": 16.85,
       "resistance_20d": 34.95,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -40.48,
-      "rs_3m_vs_spy": 15.77,
-      "quant_score": -25.79
+      "rs_1m_vs_spy": -40.46,
+      "rs_3m_vs_spy": 15.81,
+      "quant_score": -25.76
     }
   },
   "sectors": [
@@ -169,9 +169,9 @@
       "support_20d": 101.4,
       "resistance_20d": 116.33,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 10.58,
-      "rs_3m_vs_spy": 8.37,
-      "quant_score": 15.14,
+      "rs_1m_vs_spy": 10.56,
+      "rs_3m_vs_spy": 8.35,
+      "quant_score": 15.12,
       "sector_label": "Comm. Services (通訊服務)"
     },
     {
@@ -194,9 +194,9 @@
       "support_20d": 90.91,
       "resistance_20d": 106.0,
       "trend": "Neutral",
-      "rs_1m_vs_spy": 7.29,
-      "rs_3m_vs_spy": 0.85,
-      "quant_score": 7.63,
+      "rs_1m_vs_spy": 7.27,
+      "rs_3m_vs_spy": 0.83,
+      "quant_score": 7.62,
       "sector_label": "Software (軟體)"
     },
     {
@@ -213,15 +213,15 @@
       "sma50": 482.049,
       "sma200": 528.8142,
       "rsi14": 47.3,
-      "vol_ratio": 0.86,
+      "vol_ratio": 0.89,
       "avg_vol_20d": 10638345.0,
       "dist_52w_high": -33.93,
       "support_20d": 393.88,
       "resistance_20d": 473.93,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 5.33,
-      "rs_3m_vs_spy": -21.09,
-      "quant_score": -0.86,
+      "rs_1m_vs_spy": 5.31,
+      "rs_3m_vs_spy": -21.11,
+      "quant_score": -0.88,
       "sector_label": "Semiconductors (半導體)"
     },
     {
@@ -244,9 +244,9 @@
       "support_20d": 148.39,
       "resistance_20d": 169.67,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 4.94,
-      "rs_3m_vs_spy": -10.55,
-      "quant_score": 1.6,
+      "rs_1m_vs_spy": 4.92,
+      "rs_3m_vs_spy": -10.57,
+      "quant_score": 1.59,
       "sector_label": "Technology (科技)"
     },
     {
@@ -263,15 +263,15 @@
       "sma50": 214.8304,
       "sma200": 192.6099,
       "rsi14": 37.11,
-      "vol_ratio": 0.54,
+      "vol_ratio": 0.55,
       "avg_vol_20d": 2300835.0,
       "dist_52w_high": -4.53,
       "support_20d": 209.76,
       "resistance_20d": 229.9,
       "trend": "Pullback",
-      "rs_1m_vs_spy": 4.37,
-      "rs_3m_vs_spy": 11.34,
-      "quant_score": 7.43,
+      "rs_1m_vs_spy": 4.35,
+      "rs_3m_vs_spy": 11.32,
+      "quant_score": 7.41,
       "sector_label": "Biotech (生技)"
     },
     {
@@ -294,9 +294,9 @@
       "support_20d": 157.41,
       "resistance_20d": 173.04,
       "trend": "Neutral",
-      "rs_1m_vs_spy": 0.82,
-      "rs_3m_vs_spy": 2.96,
-      "quant_score": 0.47,
+      "rs_1m_vs_spy": 0.8,
+      "rs_3m_vs_spy": 2.94,
+      "quant_score": 0.46,
       "sector_label": "Industrials (工業)"
     },
     {
@@ -313,15 +313,15 @@
       "sma50": 116.9418,
       "sma200": 115.4583,
       "rsi14": 39.2,
-      "vol_ratio": 0.54,
+      "vol_ratio": 0.55,
       "avg_vol_20d": 7840345.0,
       "dist_52w_high": -5.54,
       "support_20d": 112.5,
       "resistance_20d": 121.82,
       "trend": "Bullish",
-      "rs_1m_vs_spy": -0.62,
-      "rs_3m_vs_spy": 11.82,
-      "quant_score": 9.84,
+      "rs_1m_vs_spy": -0.64,
+      "rs_3m_vs_spy": 11.8,
+      "quant_score": 9.83,
       "sector_label": "Consumer Disc. (非必需消費)"
     },
     {
@@ -344,9 +344,9 @@
       "support_20d": 42.51,
       "resistance_20d": 44.83,
       "trend": "Bullish",
-      "rs_1m_vs_spy": -1.43,
-      "rs_3m_vs_spy": 10.85,
-      "quant_score": 8.57,
+      "rs_1m_vs_spy": -1.45,
+      "rs_3m_vs_spy": 10.83,
+      "quant_score": 8.56,
       "sector_label": "Real Estate (房地產)"
     },
     {
@@ -369,9 +369,9 @@
       "support_20d": 56.71,
       "resistance_20d": 64.24,
       "trend": "Rebound",
-      "rs_1m_vs_spy": -4.07,
-      "rs_3m_vs_spy": 3.63,
-      "quant_score": 4.94,
+      "rs_1m_vs_spy": -4.09,
+      "rs_3m_vs_spy": 3.61,
+      "quant_score": 4.93,
       "sector_label": "Energy (能源)"
     },
     {
@@ -394,9 +394,9 @@
       "support_20d": 52.49,
       "resistance_20d": 57.56,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -4.37,
-      "rs_3m_vs_spy": 6.41,
-      "quant_score": -0.98,
+      "rs_1m_vs_spy": -4.39,
+      "rs_3m_vs_spy": 6.39,
+      "quant_score": -0.99,
       "sector_label": "Financials (金融)"
     },
     {
@@ -413,15 +413,15 @@
       "sma50": 51.0756,
       "sma200": 51.0164,
       "rsi14": 34.05,
-      "vol_ratio": 0.7,
+      "vol_ratio": 0.82,
       "avg_vol_20d": 12314600.0,
       "dist_52w_high": -10.51,
       "support_20d": 47.34,
       "resistance_20d": 52.96,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -4.48,
-      "rs_3m_vs_spy": 2.35,
-      "quant_score": -6.87,
+      "rs_1m_vs_spy": -4.5,
+      "rs_3m_vs_spy": 2.33,
+      "quant_score": -6.89,
       "sector_label": "Materials (原物料)"
     },
     {
@@ -444,9 +444,9 @@
       "support_20d": 41.67,
       "resistance_20d": 44.91,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -4.68,
-      "rs_3m_vs_spy": 13.51,
-      "quant_score": 0.13,
+      "rs_1m_vs_spy": -4.7,
+      "rs_3m_vs_spy": 13.49,
+      "quant_score": 0.12,
       "sector_label": "Utilities (公用事業)"
     },
     {
@@ -469,9 +469,9 @@
       "support_20d": 173.55,
       "resistance_20d": 186.54,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -4.89,
-      "rs_3m_vs_spy": 10.88,
-      "quant_score": -1.03,
+      "rs_1m_vs_spy": -4.91,
+      "rs_3m_vs_spy": 10.86,
+      "quant_score": -1.04,
       "sector_label": "Healthcare (醫療保健)"
     },
     {
@@ -488,15 +488,15 @@
       "sma50": 89.7366,
       "sma200": 85.267,
       "rsi14": 31.17,
-      "vol_ratio": 0.64,
+      "vol_ratio": 0.65,
       "avg_vol_20d": 17593585.0,
       "dist_52w_high": -6.18,
       "support_20d": 86.87,
       "resistance_20d": 93.75,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -8.38,
-      "rs_3m_vs_spy": 11.82,
-      "quant_score": 1.2,
+      "rs_1m_vs_spy": -8.4,
+      "rs_3m_vs_spy": 11.8,
+      "quant_score": 1.19,
       "sector_label": "Consumer Staples (必需消費)"
     }
   ],
@@ -521,9 +521,9 @@
       "support_20d": 127.58,
       "resistance_20d": 197.4,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 52.32,
-      "rs_3m_vs_spy": 15.17,
-      "quant_score": 37.73
+      "rs_1m_vs_spy": 52.3,
+      "rs_3m_vs_spy": 15.15,
+      "quant_score": 37.71
     },
     {
       "symbol": "PLTR",
@@ -539,15 +539,15 @@
       "sma50": 180.452,
       "sma200": 158.3521,
       "rsi14": 67.64,
-      "vol_ratio": 0.83,
+      "vol_ratio": 0.87,
       "avg_vol_20d": 20554365.0,
       "dist_52w_high": -3.38,
       "support_20d": 151.51,
       "resistance_20d": 210.97,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 37.77,
-      "rs_3m_vs_spy": 12.39,
-      "quant_score": 30.78
+      "rs_1m_vs_spy": 37.75,
+      "rs_3m_vs_spy": 12.37,
+      "quant_score": 30.77
     },
     {
       "symbol": "AVGO",
@@ -563,15 +563,15 @@
       "sma50": 336.2242,
       "sma200": 368.8057,
       "rsi14": 66.94,
-      "vol_ratio": 0.66,
+      "vol_ratio": 0.67,
       "avg_vol_20d": 36430020.0,
       "dist_52w_high": -21.43,
       "support_20d": 278.0,
       "resistance_20d": 403.0,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 22.15,
-      "rs_3m_vs_spy": 14.67,
-      "quant_score": 22.98
+      "rs_1m_vs_spy": 22.13,
+      "rs_3m_vs_spy": 14.65,
+      "quant_score": 22.96
     },
     {
       "symbol": "META",
@@ -587,15 +587,15 @@
       "sma50": 649.5582,
       "sma200": 628.875,
       "rsi14": 70.54,
-      "vol_ratio": 0.77,
+      "vol_ratio": 0.78,
       "avg_vol_20d": 15314910.0,
       "dist_52w_high": -6.13,
       "support_20d": 567.75,
       "resistance_20d": 735.88,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 24.91,
-      "rs_3m_vs_spy": 3.49,
-      "quant_score": 21.47
+      "rs_1m_vs_spy": 24.89,
+      "rs_3m_vs_spy": 3.47,
+      "quant_score": 21.46
     },
     {
       "symbol": "OKTA",
@@ -617,9 +617,9 @@
       "support_20d": 184.57,
       "resistance_20d": 244.99,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 12.39,
-      "rs_3m_vs_spy": 15.14,
-      "quant_score": 18.18
+      "rs_1m_vs_spy": 12.37,
+      "rs_3m_vs_spy": 15.12,
+      "quant_score": 18.17
     },
     {
       "symbol": "XLC",
@@ -641,9 +641,9 @@
       "support_20d": 101.4,
       "resistance_20d": 116.33,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 10.58,
-      "rs_3m_vs_spy": 8.37,
-      "quant_score": 15.14
+      "rs_1m_vs_spy": 10.56,
+      "rs_3m_vs_spy": 8.35,
+      "quant_score": 15.12
     },
     {
       "symbol": "AMZN",
@@ -659,15 +659,15 @@
       "sma50": 257.0024,
       "sma200": 250.286,
       "rsi14": 60.09,
-      "vol_ratio": 0.84,
+      "vol_ratio": 0.91,
       "avg_vol_20d": 43762395.0,
       "dist_52w_high": -5.0,
       "support_20d": 235.96,
       "resistance_20d": 273.0,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 4.92,
-      "rs_3m_vs_spy": 14.56,
-      "quant_score": 14.48
+      "rs_1m_vs_spy": 4.9,
+      "rs_3m_vs_spy": 14.54,
+      "quant_score": 14.46
     },
     {
       "symbol": "GE",
@@ -689,9 +689,9 @@
       "support_20d": 306.02,
       "resistance_20d": 349.88,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 6.75,
-      "rs_3m_vs_spy": 13.9,
-      "quant_score": 14.22
+      "rs_1m_vs_spy": 6.73,
+      "rs_3m_vs_spy": 13.88,
+      "quant_score": 14.21
     },
     {
       "symbol": "TSLA",
@@ -707,15 +707,15 @@
       "sma50": 382.0656,
       "sma200": 379.0152,
       "rsi14": 37.54,
-      "vol_ratio": 0.49,
+      "vol_ratio": 0.5,
       "avg_vol_20d": 36653580.0,
       "dist_52w_high": -20.29,
       "support_20d": 343.6,
       "resistance_20d": 430.5,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 7.78,
-      "rs_3m_vs_spy": 8.28,
-      "quant_score": 13.7
+      "rs_1m_vs_spy": 7.76,
+      "rs_3m_vs_spy": 8.26,
+      "quant_score": 13.68
     },
     {
       "symbol": "IGV",
@@ -737,9 +737,9 @@
       "support_20d": 90.91,
       "resistance_20d": 106.0,
       "trend": "Neutral",
-      "rs_1m_vs_spy": 7.29,
-      "rs_3m_vs_spy": 0.85,
-      "quant_score": 7.63
+      "rs_1m_vs_spy": 7.27,
+      "rs_3m_vs_spy": 0.83,
+      "quant_score": 7.62
     },
     {
       "symbol": "IBB",
@@ -755,15 +755,15 @@
       "sma50": 214.8304,
       "sma200": 192.6099,
       "rsi14": 37.11,
-      "vol_ratio": 0.54,
+      "vol_ratio": 0.55,
       "avg_vol_20d": 2300835.0,
       "dist_52w_high": -4.53,
       "support_20d": 209.76,
       "resistance_20d": 229.9,
       "trend": "Pullback",
-      "rs_1m_vs_spy": 4.37,
-      "rs_3m_vs_spy": 11.34,
-      "quant_score": 7.43
+      "rs_1m_vs_spy": 4.35,
+      "rs_3m_vs_spy": 11.32,
+      "quant_score": 7.41
     },
     {
       "symbol": "MU",
@@ -779,15 +779,15 @@
       "sma50": 782.9629,
       "sma200": 806.4913,
       "rsi14": 55.32,
-      "vol_ratio": 0.69,
+      "vol_ratio": 0.7,
       "avg_vol_20d": 41475390.0,
       "dist_52w_high": -38.33,
       "support_20d": 548.13,
       "resistance_20d": 877.0,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 24.56,
-      "rs_3m_vs_spy": -22.69,
-      "quant_score": 6.12
+      "rs_1m_vs_spy": 24.54,
+      "rs_3m_vs_spy": -22.71,
+      "quant_score": 6.1
     },
     {
       "symbol": "CVX",
@@ -803,15 +803,15 @@
       "sma50": 214.7786,
       "sma200": 198.8721,
       "rsi14": 41.21,
-      "vol_ratio": 0.79,
+      "vol_ratio": 0.82,
       "avg_vol_20d": 8505280.0,
       "dist_52w_high": -11.92,
       "support_20d": 190.45,
       "resistance_20d": 217.83,
       "trend": "Rebound",
-      "rs_1m_vs_spy": -5.66,
-      "rs_3m_vs_spy": 6.46,
-      "quant_score": 5.21
+      "rs_1m_vs_spy": -5.68,
+      "rs_3m_vs_spy": 6.44,
+      "quant_score": 5.2
     },
     {
       "symbol": "XLE",
@@ -833,9 +833,9 @@
       "support_20d": 56.71,
       "resistance_20d": 64.24,
       "trend": "Rebound",
-      "rs_1m_vs_spy": -4.07,
-      "rs_3m_vs_spy": 3.63,
-      "quant_score": 4.94
+      "rs_1m_vs_spy": -4.09,
+      "rs_3m_vs_spy": 3.61,
+      "quant_score": 4.93
     },
     {
       "symbol": "SMCI",
@@ -851,15 +851,15 @@
       "sma50": 27.7698,
       "sma200": 31.5347,
       "rsi14": 51.42,
-      "vol_ratio": 0.6,
+      "vol_ratio": 0.61,
       "avg_vol_20d": 34731335.0,
       "dist_52w_high": -49.46,
       "support_20d": 20.76,
       "resistance_20d": 26.77,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 14.38,
-      "rs_3m_vs_spy": -32.2,
-      "quant_score": 4.88
+      "rs_1m_vs_spy": 14.36,
+      "rs_3m_vs_spy": -32.22,
+      "quant_score": 4.86
     },
     {
       "symbol": "XOM",
@@ -875,15 +875,15 @@
       "sma50": 166.6822,
       "sma200": 157.5925,
       "rsi14": 43.28,
-      "vol_ratio": 0.8,
+      "vol_ratio": 0.91,
       "avg_vol_20d": 15089605.0,
       "dist_52w_high": -15.82,
       "support_20d": 145.68,
       "resistance_20d": 166.03,
       "trend": "Rebound",
-      "rs_1m_vs_spy": -6.45,
-      "rs_3m_vs_spy": 3.52,
-      "quant_score": 3.94
+      "rs_1m_vs_spy": -6.47,
+      "rs_3m_vs_spy": 3.5,
+      "quant_score": 3.93
     },
     {
       "symbol": "COST",
@@ -905,9 +905,9 @@
       "support_20d": 997.06,
       "resistance_20d": 1118.45,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -10.56,
-      "rs_3m_vs_spy": 20.92,
-      "quant_score": 3.54
+      "rs_1m_vs_spy": -10.58,
+      "rs_3m_vs_spy": 20.9,
+      "quant_score": 3.53
     },
     {
       "symbol": "HOOD",
@@ -923,15 +923,15 @@
       "sma50": 79.8438,
       "sma200": 90.1346,
       "rsi14": 49.84,
-      "vol_ratio": 0.66,
+      "vol_ratio": 0.68,
       "avg_vol_20d": 19310290.0,
       "dist_52w_high": -40.58,
       "support_20d": 61.26,
       "resistance_20d": 75.87,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 15.52,
-      "rs_3m_vs_spy": -33.51,
-      "quant_score": 3.45
+      "rs_1m_vs_spy": 15.5,
+      "rs_3m_vs_spy": -33.53,
+      "quant_score": 3.43
     },
     {
       "symbol": "LLY",
@@ -947,15 +947,15 @@
       "sma50": 1356.278,
       "sma200": 1154.6588,
       "rsi14": 26.41,
-      "vol_ratio": 0.66,
+      "vol_ratio": 0.69,
       "avg_vol_20d": 3154685.0,
       "dist_52w_high": -10.41,
       "support_20d": 1285.35,
       "resistance_20d": 1451.26,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -7.5,
-      "rs_3m_vs_spy": 19.94,
-      "quant_score": 3.04
+      "rs_1m_vs_spy": -7.52,
+      "rs_3m_vs_spy": 19.92,
+      "quant_score": 3.02
     },
     {
       "symbol": "WMT",
@@ -971,15 +971,15 @@
       "sma50": 124.1346,
       "sma200": 118.8323,
       "rsi14": 36.38,
-      "vol_ratio": 1.0,
+      "vol_ratio": 1.01,
       "avg_vol_20d": 24421255.0,
       "dist_52w_high": -9.04,
       "support_20d": 118.28,
       "resistance_20d": 133.19,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -9.54,
-      "rs_3m_vs_spy": 16.34,
-      "quant_score": 2.43
+      "rs_1m_vs_spy": -9.56,
+      "rs_3m_vs_spy": 16.32,
+      "quant_score": 2.42
     },
     {
       "symbol": "ORCL",
@@ -995,15 +995,15 @@
       "sma50": 117.57,
       "sma200": 148.4076,
       "rsi14": 61.4,
-      "vol_ratio": 0.56,
+      "vol_ratio": 0.65,
       "avg_vol_20d": 39792455.0,
       "dist_52w_high": -52.82,
       "support_20d": 92.27,
       "resistance_20d": 126.0,
       "trend": "Neutral",
-      "rs_1m_vs_spy": 11.05,
-      "rs_3m_vs_spy": -13.22,
-      "quant_score": 2.36
+      "rs_1m_vs_spy": 11.03,
+      "rs_3m_vs_spy": -13.24,
+      "quant_score": 2.35
     },
     {
       "symbol": "GOOGL",
@@ -1019,15 +1019,15 @@
       "sma50": 295.0054,
       "sma200": 334.0653,
       "rsi14": 48.62,
-      "vol_ratio": 0.58,
+      "vol_ratio": 0.59,
       "avg_vol_20d": 37422080.0,
       "dist_52w_high": -29.05,
       "support_20d": 259.0,
       "resistance_20d": 301.68,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 3.66,
-      "rs_3m_vs_spy": -9.07,
-      "quant_score": 2.01
+      "rs_1m_vs_spy": 3.64,
+      "rs_3m_vs_spy": -9.09,
+      "quant_score": 1.99
     },
     {
       "symbol": "XLP",
@@ -1043,15 +1043,15 @@
       "sma50": 89.7366,
       "sma200": 85.267,
       "rsi14": 31.17,
-      "vol_ratio": 0.64,
+      "vol_ratio": 0.65,
       "avg_vol_20d": 17593585.0,
       "dist_52w_high": -6.18,
       "support_20d": 86.87,
       "resistance_20d": 93.75,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -8.38,
-      "rs_3m_vs_spy": 11.82,
-      "quant_score": 1.2
+      "rs_1m_vs_spy": -8.4,
+      "rs_3m_vs_spy": 11.8,
+      "quant_score": 1.19
     },
     {
       "symbol": "XLU",
@@ -1073,9 +1073,9 @@
       "support_20d": 41.67,
       "resistance_20d": 44.91,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -4.68,
-      "rs_3m_vs_spy": 13.51,
-      "quant_score": 0.13
+      "rs_1m_vs_spy": -4.7,
+      "rs_3m_vs_spy": 13.49,
+      "quant_score": 0.12
     },
     {
       "symbol": "CAT",
@@ -1091,15 +1091,15 @@
       "sma50": 608.541,
       "sma200": 784.803,
       "rsi14": 46.41,
-      "vol_ratio": 0.7,
+      "vol_ratio": 0.71,
       "avg_vol_20d": 3443665.0,
       "dist_52w_high": -46.5,
       "support_20d": 512.51,
       "resistance_20d": 604.67,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 6.89,
-      "rs_3m_vs_spy": -24.16,
-      "quant_score": -0.84
+      "rs_1m_vs_spy": 6.87,
+      "rs_3m_vs_spy": -24.18,
+      "quant_score": -0.85
     },
     {
       "symbol": "SMH",
@@ -1115,15 +1115,15 @@
       "sma50": 482.049,
       "sma200": 528.8142,
       "rsi14": 47.3,
-      "vol_ratio": 0.86,
+      "vol_ratio": 0.89,
       "avg_vol_20d": 10638345.0,
       "dist_52w_high": -33.93,
       "support_20d": 393.88,
       "resistance_20d": 473.93,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 5.33,
-      "rs_3m_vs_spy": -21.09,
-      "quant_score": -0.86
+      "rs_1m_vs_spy": 5.31,
+      "rs_3m_vs_spy": -21.11,
+      "quant_score": -0.88
     },
     {
       "symbol": "AAPL",
@@ -1139,15 +1139,15 @@
       "sma50": 345.6112,
       "sma200": 311.4798,
       "rsi14": 41.69,
-      "vol_ratio": 0.68,
+      "vol_ratio": 0.69,
       "avg_vol_20d": 47380085.0,
       "dist_52w_high": -5.35,
       "support_20d": 323.2,
       "resistance_20d": 359.5,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -5.92,
-      "rs_3m_vs_spy": 6.45,
-      "quant_score": -1.78
+      "rs_1m_vs_spy": -5.94,
+      "rs_3m_vs_spy": 6.43,
+      "quant_score": -1.8
     },
     {
       "symbol": "MSFT",
@@ -1163,15 +1163,15 @@
       "sma50": 498.6608,
       "sma200": 449.8894,
       "rsi14": 43.91,
-      "vol_ratio": 0.58,
+      "vol_ratio": 0.62,
       "avg_vol_20d": 29216965.0,
       "dist_52w_high": -17.93,
       "support_20d": 418.67,
       "resistance_20d": 501.82,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -10.91,
-      "rs_3m_vs_spy": -3.22,
-      "quant_score": -5.11
+      "rs_1m_vs_spy": -10.93,
+      "rs_3m_vs_spy": -3.24,
+      "quant_score": -5.13
     },
     {
       "symbol": "SNPS",
@@ -1187,15 +1187,15 @@
       "sma50": 446.9074,
       "sma200": 441.1722,
       "rsi14": 48.83,
-      "vol_ratio": 1.36,
+      "vol_ratio": 1.37,
       "avg_vol_20d": 2200370.0,
       "dist_52w_high": -21.76,
       "support_20d": 388.69,
       "resistance_20d": 485.13,
       "trend": "Bearish",
-      "rs_1m_vs_spy": 0.93,
-      "rs_3m_vs_spy": 7.3,
-      "quant_score": -5.44
+      "rs_1m_vs_spy": 0.91,
+      "rs_3m_vs_spy": 7.28,
+      "quant_score": -5.46
     },
     {
       "symbol": "JNJ",
@@ -1217,9 +1217,9 @@
       "support_20d": 249.91,
       "resistance_20d": 279.88,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -11.55,
-      "rs_3m_vs_spy": -0.37,
-      "quant_score": -7.44
+      "rs_1m_vs_spy": -11.57,
+      "rs_3m_vs_spy": -0.39,
+      "quant_score": -7.45
     },
     {
       "symbol": "GS",
@@ -1241,9 +1241,9 @@
       "support_20d": 770.09,
       "resistance_20d": 859.2,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -2.99,
-      "rs_3m_vs_spy": -8.23,
-      "quant_score": -7.94
+      "rs_1m_vs_spy": -3.01,
+      "rs_3m_vs_spy": -8.25,
+      "quant_score": -7.96
     },
     {
       "symbol": "UNH",
@@ -1265,9 +1265,9 @@
       "support_20d": 325.25,
       "resistance_20d": 370.83,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -4.37,
-      "rs_3m_vs_spy": -2.21,
-      "quant_score": -7.96
+      "rs_1m_vs_spy": -4.39,
+      "rs_3m_vs_spy": -2.23,
+      "quant_score": -7.97
     },
     {
       "symbol": "JPM",
@@ -1283,15 +1283,15 @@
       "sma50": 325.3956,
       "sma200": 325.8723,
       "rsi14": 33.73,
-      "vol_ratio": 1.2,
+      "vol_ratio": 1.24,
       "avg_vol_20d": 8650175.0,
       "dist_52w_high": -16.1,
       "support_20d": 288.09,
       "resistance_20d": 329.91,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -6.6,
-      "rs_3m_vs_spy": -3.79,
-      "quant_score": -8.15
+      "rs_1m_vs_spy": -6.62,
+      "rs_3m_vs_spy": -3.81,
+      "quant_score": -8.17
     },
     {
       "symbol": "NVDA",
@@ -1307,15 +1307,15 @@
       "sma50": 170.5538,
       "sma200": 198.5094,
       "rsi14": 38.19,
-      "vol_ratio": 0.63,
+      "vol_ratio": 0.65,
       "avg_vol_20d": 313777805.0,
       "dist_52w_high": -44.56,
       "support_20d": 118.25,
       "resistance_20d": 159.98,
       "trend": "Bearish",
-      "rs_1m_vs_spy": 1.87,
-      "rs_3m_vs_spy": -35.06,
-      "quant_score": -9.97
+      "rs_1m_vs_spy": 1.85,
+      "rs_3m_vs_spy": -35.08,
+      "quant_score": -9.98
     },
     {
       "symbol": "ADBE",
@@ -1337,9 +1337,9 @@
       "support_20d": 194.89,
       "resistance_20d": 237.0,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -11.05,
-      "rs_3m_vs_spy": -9.35,
-      "quant_score": -12.13
+      "rs_1m_vs_spy": -11.07,
+      "rs_3m_vs_spy": -9.37,
+      "quant_score": -12.15
     },
     {
       "symbol": "COIN",
@@ -1355,15 +1355,15 @@
       "sma50": 127.2206,
       "sma200": 164.5669,
       "rsi14": 41.41,
-      "vol_ratio": 0.64,
+      "vol_ratio": 0.67,
       "avg_vol_20d": 10630155.0,
       "dist_52w_high": -63.1,
       "support_20d": 84.7,
       "resistance_20d": 113.62,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -10.42,
-      "rs_3m_vs_spy": -45.89,
-      "quant_score": -19.91
+      "rs_1m_vs_spy": -10.44,
+      "rs_3m_vs_spy": -45.91,
+      "quant_score": -19.92
     },
     {
       "symbol": "CRM",
@@ -1379,15 +1379,15 @@
       "sma50": 204.6796,
       "sma200": 196.179,
       "rsi14": 11.52,
-      "vol_ratio": 0.82,
+      "vol_ratio": 0.83,
       "avg_vol_20d": 10305040.0,
       "dist_52w_high": -42.52,
       "support_20d": 152.72,
       "resistance_20d": 200.39,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -19.98,
-      "rs_3m_vs_spy": -29.78,
-      "quant_score": -23.63
+      "rs_1m_vs_spy": -20.0,
+      "rs_3m_vs_spy": -29.8,
+      "quant_score": -23.64
     }
   ],
   "all_tickers": {
@@ -1395,25 +1395,25 @@
       "symbol": "SPY",
       "name": "State Street SPDR S&P 500 ETF T",
       "currency": "USD",
-      "price": 728.566,
+      "price": 728.7,
       "prev_close": 731.48,
-      "chg_1d_pct": -0.4,
-      "ret_1w_pct": 5.81,
-      "ret_1m_pct": 5.62,
-      "ret_3m_pct": -5.11,
-      "sma20": 720.4828,
-      "sma50": 740.0659,
-      "sma200": 736.4315,
-      "rsi14": 45.21,
-      "vol_ratio": 0.69,
+      "chg_1d_pct": -0.38,
+      "ret_1w_pct": 5.83,
+      "ret_1m_pct": 5.64,
+      "ret_3m_pct": -5.09,
+      "sma20": 720.4895,
+      "sma50": 740.0686,
+      "sma200": 736.4322,
+      "rsi14": 45.27,
+      "vol_ratio": 0.71,
       "avg_vol_20d": 58278875.0,
-      "dist_52w_high": -6.79,
+      "dist_52w_high": -6.77,
       "support_20d": 687.76,
       "resistance_20d": 741.32,
       "trend": "Rebound",
       "rs_1m_vs_spy": 0.0,
       "rs_3m_vs_spy": 0.0,
-      "quant_score": 1.24
+      "quant_score": 1.25
     },
     "QQQ": {
       "symbol": "QQQ",
@@ -1429,39 +1429,39 @@
       "sma50": 675.1304,
       "sma200": 687.8395,
       "rsi14": 51.0,
-      "vol_ratio": 0.72,
+      "vol_ratio": 0.73,
       "avg_vol_20d": 51124140.0,
       "dist_52w_high": -12.28,
       "support_20d": 607.74,
       "resistance_20d": 681.6,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 4.36,
-      "rs_3m_vs_spy": -4.61,
-      "quant_score": 2.35
+      "rs_1m_vs_spy": 4.34,
+      "rs_3m_vs_spy": -4.63,
+      "quant_score": 2.34
     },
     "IWM": {
       "symbol": "IWM",
       "name": "iShares Russell 2000 Index Fund",
       "currency": "USD",
-      "price": 265.62,
+      "price": 265.58,
       "prev_close": 267.59,
-      "chg_1d_pct": -0.74,
-      "ret_1w_pct": 3.53,
-      "ret_1m_pct": 3.51,
-      "ret_3m_pct": -5.78,
-      "sma20": 268.556,
-      "sma50": 272.6182,
-      "sma200": 280.2371,
-      "rsi14": 34.78,
+      "chg_1d_pct": -0.75,
+      "ret_1w_pct": 3.51,
+      "ret_1m_pct": 3.5,
+      "ret_3m_pct": -5.8,
+      "sma20": 268.554,
+      "sma50": 272.6174,
+      "sma200": 280.2369,
+      "rsi14": 34.74,
       "vol_ratio": 0.61,
       "avg_vol_20d": 25685930.0,
-      "dist_52w_high": -12.96,
+      "dist_52w_high": -12.98,
       "support_20d": 255.45,
       "resistance_20d": 278.25,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -2.11,
-      "rs_3m_vs_spy": -0.67,
-      "quant_score": -6.06
+      "rs_1m_vs_spy": -2.14,
+      "rs_3m_vs_spy": -0.71,
+      "quant_score": -6.09
     },
     "^TNX": {
       "symbol": "^TNX",
@@ -1483,81 +1483,81 @@
       "support_20d": 4.8,
       "resistance_20d": 5.1,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -3.6,
-      "rs_3m_vs_spy": 3.1,
-      "quant_score": 2.22
+      "rs_1m_vs_spy": -3.62,
+      "rs_3m_vs_spy": 3.08,
+      "quant_score": 2.21
     },
     "DX-Y.NYB": {
       "symbol": "DX-Y.NYB",
       "name": "ICE US Dollar Index - Index - C",
       "currency": "USD",
-      "price": 106.12,
+      "price": 106.126,
       "prev_close": 106.16,
-      "chg_1d_pct": -0.04,
+      "chg_1d_pct": -0.03,
       "ret_1w_pct": 0.38,
       "ret_1m_pct": 2.23,
       "ret_3m_pct": 4.97,
-      "sma20": 105.1735,
-      "sma50": 103.5324,
+      "sma20": 105.1738,
+      "sma50": 103.5325,
       "sma200": 100.7733,
-      "rsi14": 64.35,
+      "rsi14": 64.44,
       "vol_ratio": 1.0,
       "avg_vol_20d": 0.0,
-      "dist_52w_high": -0.5,
+      "dist_52w_high": -0.49,
       "support_20d": 103.55,
       "resistance_20d": 106.65,
       "trend": "Bullish",
-      "rs_1m_vs_spy": -3.39,
-      "rs_3m_vs_spy": 10.08,
-      "quant_score": 7.11
+      "rs_1m_vs_spy": -3.41,
+      "rs_3m_vs_spy": 10.06,
+      "quant_score": 7.09
     },
     "^VIX": {
       "symbol": "^VIX",
       "name": "CBOE Volatility Index",
       "currency": "USD",
-      "price": 17.34,
+      "price": 17.35,
       "prev_close": 17.0,
-      "chg_1d_pct": 2.0,
-      "ret_1w_pct": -31.73,
-      "ret_1m_pct": -34.86,
-      "ret_3m_pct": 10.66,
-      "sma20": 21.991,
-      "sma50": 21.4202,
+      "chg_1d_pct": 2.06,
+      "ret_1w_pct": -31.69,
+      "ret_1m_pct": -34.82,
+      "ret_3m_pct": 10.72,
+      "sma20": 21.9915,
+      "sma50": 21.4204,
       "sma200": 18.751,
-      "rsi14": 48.06,
+      "rsi14": 48.08,
       "vol_ratio": 1.0,
       "avg_vol_20d": 0.0,
-      "dist_52w_high": -56.68,
+      "dist_52w_high": -56.66,
       "support_20d": 16.85,
       "resistance_20d": 34.95,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -40.48,
-      "rs_3m_vs_spy": 15.77,
-      "quant_score": -25.79
+      "rs_1m_vs_spy": -40.46,
+      "rs_3m_vs_spy": 15.81,
+      "quant_score": -25.76
     },
     "USDHKD=X": {
       "symbol": "USDHKD=X",
       "name": "USD/HKD",
       "currency": "HKD",
-      "price": 7.8333,
+      "price": 7.8342,
       "prev_close": 7.8344,
-      "chg_1d_pct": -0.01,
-      "ret_1w_pct": 0.0,
-      "ret_1m_pct": -0.09,
-      "ret_3m_pct": -0.12,
-      "sma20": 7.8338,
+      "chg_1d_pct": -0.0,
+      "ret_1w_pct": 0.01,
+      "ret_1m_pct": -0.07,
+      "ret_3m_pct": -0.11,
+      "sma20": 7.8339,
       "sma50": 7.8402,
       "sma200": 7.8387,
-      "rsi14": 41.01,
+      "rsi14": 42.3,
       "vol_ratio": 1.0,
       "avg_vol_20d": 0.0,
-      "dist_52w_high": -0.2,
+      "dist_52w_high": -0.19,
       "support_20d": 7.83,
       "resistance_20d": 7.84,
-      "trend": "Bearish",
+      "trend": "Rebound",
       "rs_1m_vs_spy": -5.71,
-      "rs_3m_vs_spy": 4.99,
-      "quant_score": -7.32
+      "rs_3m_vs_spy": 4.98,
+      "quant_score": -1.82
     },
     "XLK": {
       "symbol": "XLK",
@@ -1579,9 +1579,9 @@
       "support_20d": 148.39,
       "resistance_20d": 169.67,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 4.94,
-      "rs_3m_vs_spy": -10.55,
-      "quant_score": 1.6
+      "rs_1m_vs_spy": 4.92,
+      "rs_3m_vs_spy": -10.57,
+      "quant_score": 1.59
     },
     "SMH": {
       "symbol": "SMH",
@@ -1597,15 +1597,15 @@
       "sma50": 482.049,
       "sma200": 528.8142,
       "rsi14": 47.3,
-      "vol_ratio": 0.86,
+      "vol_ratio": 0.89,
       "avg_vol_20d": 10638345.0,
       "dist_52w_high": -33.93,
       "support_20d": 393.88,
       "resistance_20d": 473.93,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 5.33,
-      "rs_3m_vs_spy": -21.09,
-      "quant_score": -0.86
+      "rs_1m_vs_spy": 5.31,
+      "rs_3m_vs_spy": -21.11,
+      "quant_score": -0.88
     },
     "IGV": {
       "symbol": "IGV",
@@ -1627,9 +1627,9 @@
       "support_20d": 90.91,
       "resistance_20d": 106.0,
       "trend": "Neutral",
-      "rs_1m_vs_spy": 7.29,
-      "rs_3m_vs_spy": 0.85,
-      "quant_score": 7.63
+      "rs_1m_vs_spy": 7.27,
+      "rs_3m_vs_spy": 0.83,
+      "quant_score": 7.62
     },
     "XLF": {
       "symbol": "XLF",
@@ -1651,9 +1651,9 @@
       "support_20d": 52.49,
       "resistance_20d": 57.56,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -4.37,
-      "rs_3m_vs_spy": 6.41,
-      "quant_score": -0.98
+      "rs_1m_vs_spy": -4.39,
+      "rs_3m_vs_spy": 6.39,
+      "quant_score": -0.99
     },
     "XLV": {
       "symbol": "XLV",
@@ -1675,9 +1675,9 @@
       "support_20d": 173.55,
       "resistance_20d": 186.54,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -4.89,
-      "rs_3m_vs_spy": 10.88,
-      "quant_score": -1.03
+      "rs_1m_vs_spy": -4.91,
+      "rs_3m_vs_spy": 10.86,
+      "quant_score": -1.04
     },
     "XLE": {
       "symbol": "XLE",
@@ -1699,9 +1699,9 @@
       "support_20d": 56.71,
       "resistance_20d": 64.24,
       "trend": "Rebound",
-      "rs_1m_vs_spy": -4.07,
-      "rs_3m_vs_spy": 3.63,
-      "quant_score": 4.94
+      "rs_1m_vs_spy": -4.09,
+      "rs_3m_vs_spy": 3.61,
+      "quant_score": 4.93
     },
     "XLI": {
       "symbol": "XLI",
@@ -1723,9 +1723,9 @@
       "support_20d": 157.41,
       "resistance_20d": 173.04,
       "trend": "Neutral",
-      "rs_1m_vs_spy": 0.82,
-      "rs_3m_vs_spy": 2.96,
-      "quant_score": 0.47
+      "rs_1m_vs_spy": 0.8,
+      "rs_3m_vs_spy": 2.94,
+      "quant_score": 0.46
     },
     "XLY": {
       "symbol": "XLY",
@@ -1741,15 +1741,15 @@
       "sma50": 116.9418,
       "sma200": 115.4583,
       "rsi14": 39.2,
-      "vol_ratio": 0.54,
+      "vol_ratio": 0.55,
       "avg_vol_20d": 7840345.0,
       "dist_52w_high": -5.54,
       "support_20d": 112.5,
       "resistance_20d": 121.82,
       "trend": "Bullish",
-      "rs_1m_vs_spy": -0.62,
-      "rs_3m_vs_spy": 11.82,
-      "quant_score": 9.84
+      "rs_1m_vs_spy": -0.64,
+      "rs_3m_vs_spy": 11.8,
+      "quant_score": 9.83
     },
     "XLP": {
       "symbol": "XLP",
@@ -1765,15 +1765,15 @@
       "sma50": 89.7366,
       "sma200": 85.267,
       "rsi14": 31.17,
-      "vol_ratio": 0.64,
+      "vol_ratio": 0.65,
       "avg_vol_20d": 17593585.0,
       "dist_52w_high": -6.18,
       "support_20d": 86.87,
       "resistance_20d": 93.75,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -8.38,
-      "rs_3m_vs_spy": 11.82,
-      "quant_score": 1.2
+      "rs_1m_vs_spy": -8.4,
+      "rs_3m_vs_spy": 11.8,
+      "quant_score": 1.19
     },
     "XLU": {
       "symbol": "XLU",
@@ -1795,9 +1795,9 @@
       "support_20d": 41.67,
       "resistance_20d": 44.91,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -4.68,
-      "rs_3m_vs_spy": 13.51,
-      "quant_score": 0.13
+      "rs_1m_vs_spy": -4.7,
+      "rs_3m_vs_spy": 13.49,
+      "quant_score": 0.12
     },
     "XLB": {
       "symbol": "XLB",
@@ -1813,15 +1813,15 @@
       "sma50": 51.0756,
       "sma200": 51.0164,
       "rsi14": 34.05,
-      "vol_ratio": 0.7,
+      "vol_ratio": 0.82,
       "avg_vol_20d": 12314600.0,
       "dist_52w_high": -10.51,
       "support_20d": 47.34,
       "resistance_20d": 52.96,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -4.48,
-      "rs_3m_vs_spy": 2.35,
-      "quant_score": -6.87
+      "rs_1m_vs_spy": -4.5,
+      "rs_3m_vs_spy": 2.33,
+      "quant_score": -6.89
     },
     "XLRE": {
       "symbol": "XLRE",
@@ -1843,9 +1843,9 @@
       "support_20d": 42.51,
       "resistance_20d": 44.83,
       "trend": "Bullish",
-      "rs_1m_vs_spy": -1.43,
-      "rs_3m_vs_spy": 10.85,
-      "quant_score": 8.57
+      "rs_1m_vs_spy": -1.45,
+      "rs_3m_vs_spy": 10.83,
+      "quant_score": 8.56
     },
     "XLC": {
       "symbol": "XLC",
@@ -1867,9 +1867,9 @@
       "support_20d": 101.4,
       "resistance_20d": 116.33,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 10.58,
-      "rs_3m_vs_spy": 8.37,
-      "quant_score": 15.14
+      "rs_1m_vs_spy": 10.56,
+      "rs_3m_vs_spy": 8.35,
+      "quant_score": 15.12
     },
     "IBB": {
       "symbol": "IBB",
@@ -1885,15 +1885,15 @@
       "sma50": 214.8304,
       "sma200": 192.6099,
       "rsi14": 37.11,
-      "vol_ratio": 0.54,
+      "vol_ratio": 0.55,
       "avg_vol_20d": 2300835.0,
       "dist_52w_high": -4.53,
       "support_20d": 209.76,
       "resistance_20d": 229.9,
       "trend": "Pullback",
-      "rs_1m_vs_spy": 4.37,
-      "rs_3m_vs_spy": 11.34,
-      "quant_score": 7.43
+      "rs_1m_vs_spy": 4.35,
+      "rs_3m_vs_spy": 11.32,
+      "quant_score": 7.41
     },
     "MU": {
       "symbol": "MU",
@@ -1909,15 +1909,15 @@
       "sma50": 782.9629,
       "sma200": 806.4913,
       "rsi14": 55.32,
-      "vol_ratio": 0.69,
+      "vol_ratio": 0.7,
       "avg_vol_20d": 41475390.0,
       "dist_52w_high": -38.33,
       "support_20d": 548.13,
       "resistance_20d": 877.0,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 24.56,
-      "rs_3m_vs_spy": -22.69,
-      "quant_score": 6.12
+      "rs_1m_vs_spy": 24.54,
+      "rs_3m_vs_spy": -22.71,
+      "quant_score": 6.1
     },
     "SNPS": {
       "symbol": "SNPS",
@@ -1933,15 +1933,15 @@
       "sma50": 446.9074,
       "sma200": 441.1722,
       "rsi14": 48.83,
-      "vol_ratio": 1.36,
+      "vol_ratio": 1.37,
       "avg_vol_20d": 2200370.0,
       "dist_52w_high": -21.76,
       "support_20d": 388.69,
       "resistance_20d": 485.13,
       "trend": "Bearish",
-      "rs_1m_vs_spy": 0.93,
-      "rs_3m_vs_spy": 7.3,
-      "quant_score": -5.44
+      "rs_1m_vs_spy": 0.91,
+      "rs_3m_vs_spy": 7.28,
+      "quant_score": -5.46
     },
     "NVDA": {
       "symbol": "NVDA",
@@ -1957,15 +1957,15 @@
       "sma50": 170.5538,
       "sma200": 198.5094,
       "rsi14": 38.19,
-      "vol_ratio": 0.63,
+      "vol_ratio": 0.65,
       "avg_vol_20d": 313777805.0,
       "dist_52w_high": -44.56,
       "support_20d": 118.25,
       "resistance_20d": 159.98,
       "trend": "Bearish",
-      "rs_1m_vs_spy": 1.87,
-      "rs_3m_vs_spy": -35.06,
-      "quant_score": -9.97
+      "rs_1m_vs_spy": 1.85,
+      "rs_3m_vs_spy": -35.08,
+      "quant_score": -9.98
     },
     "AVGO": {
       "symbol": "AVGO",
@@ -1981,15 +1981,15 @@
       "sma50": 336.2242,
       "sma200": 368.8057,
       "rsi14": 66.94,
-      "vol_ratio": 0.66,
+      "vol_ratio": 0.67,
       "avg_vol_20d": 36430020.0,
       "dist_52w_high": -21.43,
       "support_20d": 278.0,
       "resistance_20d": 403.0,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 22.15,
-      "rs_3m_vs_spy": 14.67,
-      "quant_score": 22.98
+      "rs_1m_vs_spy": 22.13,
+      "rs_3m_vs_spy": 14.65,
+      "quant_score": 22.96
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -2005,15 +2005,15 @@
       "sma50": 498.6608,
       "sma200": 449.8894,
       "rsi14": 43.91,
-      "vol_ratio": 0.58,
+      "vol_ratio": 0.62,
       "avg_vol_20d": 29216965.0,
       "dist_52w_high": -17.93,
       "support_20d": 418.67,
       "resistance_20d": 501.82,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -10.91,
-      "rs_3m_vs_spy": -3.22,
-      "quant_score": -5.11
+      "rs_1m_vs_spy": -10.93,
+      "rs_3m_vs_spy": -3.24,
+      "quant_score": -5.13
     },
     "ADBE": {
       "symbol": "ADBE",
@@ -2035,9 +2035,9 @@
       "support_20d": 194.89,
       "resistance_20d": 237.0,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -11.05,
-      "rs_3m_vs_spy": -9.35,
-      "quant_score": -12.13
+      "rs_1m_vs_spy": -11.07,
+      "rs_3m_vs_spy": -9.37,
+      "quant_score": -12.15
     },
     "CRM": {
       "symbol": "CRM",
@@ -2053,15 +2053,15 @@
       "sma50": 204.6796,
       "sma200": 196.179,
       "rsi14": 11.52,
-      "vol_ratio": 0.82,
+      "vol_ratio": 0.83,
       "avg_vol_20d": 10305040.0,
       "dist_52w_high": -42.52,
       "support_20d": 152.72,
       "resistance_20d": 200.39,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -19.98,
-      "rs_3m_vs_spy": -29.78,
-      "quant_score": -23.63
+      "rs_1m_vs_spy": -20.0,
+      "rs_3m_vs_spy": -29.8,
+      "quant_score": -23.64
     },
     "OKTA": {
       "symbol": "OKTA",
@@ -2083,9 +2083,9 @@
       "support_20d": 184.57,
       "resistance_20d": 244.99,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 12.39,
-      "rs_3m_vs_spy": 15.14,
-      "quant_score": 18.18
+      "rs_1m_vs_spy": 12.37,
+      "rs_3m_vs_spy": 15.12,
+      "quant_score": 18.17
     },
     "FTNT": {
       "symbol": "FTNT",
@@ -2107,9 +2107,9 @@
       "support_20d": 127.58,
       "resistance_20d": 197.4,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 52.32,
-      "rs_3m_vs_spy": 15.17,
-      "quant_score": 37.73
+      "rs_1m_vs_spy": 52.3,
+      "rs_3m_vs_spy": 15.15,
+      "quant_score": 37.71
     },
     "TSLA": {
       "symbol": "TSLA",
@@ -2125,15 +2125,15 @@
       "sma50": 382.0656,
       "sma200": 379.0152,
       "rsi14": 37.54,
-      "vol_ratio": 0.49,
+      "vol_ratio": 0.5,
       "avg_vol_20d": 36653580.0,
       "dist_52w_high": -20.29,
       "support_20d": 343.6,
       "resistance_20d": 430.5,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 7.78,
-      "rs_3m_vs_spy": 8.28,
-      "quant_score": 13.7
+      "rs_1m_vs_spy": 7.76,
+      "rs_3m_vs_spy": 8.26,
+      "quant_score": 13.68
     },
     "COIN": {
       "symbol": "COIN",
@@ -2149,15 +2149,15 @@
       "sma50": 127.2206,
       "sma200": 164.5669,
       "rsi14": 41.41,
-      "vol_ratio": 0.64,
+      "vol_ratio": 0.67,
       "avg_vol_20d": 10630155.0,
       "dist_52w_high": -63.1,
       "support_20d": 84.7,
       "resistance_20d": 113.62,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -10.42,
-      "rs_3m_vs_spy": -45.89,
-      "quant_score": -19.91
+      "rs_1m_vs_spy": -10.44,
+      "rs_3m_vs_spy": -45.91,
+      "quant_score": -19.92
     },
     "HOOD": {
       "symbol": "HOOD",
@@ -2173,15 +2173,15 @@
       "sma50": 79.8438,
       "sma200": 90.1346,
       "rsi14": 49.84,
-      "vol_ratio": 0.66,
+      "vol_ratio": 0.68,
       "avg_vol_20d": 19310290.0,
       "dist_52w_high": -40.58,
       "support_20d": 61.26,
       "resistance_20d": 75.87,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 15.52,
-      "rs_3m_vs_spy": -33.51,
-      "quant_score": 3.45
+      "rs_1m_vs_spy": 15.5,
+      "rs_3m_vs_spy": -33.53,
+      "quant_score": 3.43
     },
     "JPM": {
       "symbol": "JPM",
@@ -2197,15 +2197,15 @@
       "sma50": 325.3956,
       "sma200": 325.8723,
       "rsi14": 33.73,
-      "vol_ratio": 1.2,
+      "vol_ratio": 1.24,
       "avg_vol_20d": 8650175.0,
       "dist_52w_high": -16.1,
       "support_20d": 288.09,
       "resistance_20d": 329.91,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -6.6,
-      "rs_3m_vs_spy": -3.79,
-      "quant_score": -8.15
+      "rs_1m_vs_spy": -6.62,
+      "rs_3m_vs_spy": -3.81,
+      "quant_score": -8.17
     },
     "GS": {
       "symbol": "GS",
@@ -2227,9 +2227,9 @@
       "support_20d": 770.09,
       "resistance_20d": 859.2,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -2.99,
-      "rs_3m_vs_spy": -8.23,
-      "quant_score": -7.94
+      "rs_1m_vs_spy": -3.01,
+      "rs_3m_vs_spy": -8.25,
+      "quant_score": -7.96
     },
     "LLY": {
       "symbol": "LLY",
@@ -2245,15 +2245,15 @@
       "sma50": 1356.278,
       "sma200": 1154.6588,
       "rsi14": 26.41,
-      "vol_ratio": 0.66,
+      "vol_ratio": 0.69,
       "avg_vol_20d": 3154685.0,
       "dist_52w_high": -10.41,
       "support_20d": 1285.35,
       "resistance_20d": 1451.26,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -7.5,
-      "rs_3m_vs_spy": 19.94,
-      "quant_score": 3.04
+      "rs_1m_vs_spy": -7.52,
+      "rs_3m_vs_spy": 19.92,
+      "quant_score": 3.02
     },
     "UNH": {
       "symbol": "UNH",
@@ -2275,9 +2275,9 @@
       "support_20d": 325.25,
       "resistance_20d": 370.83,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -4.37,
-      "rs_3m_vs_spy": -2.21,
-      "quant_score": -7.96
+      "rs_1m_vs_spy": -4.39,
+      "rs_3m_vs_spy": -2.23,
+      "quant_score": -7.97
     },
     "JNJ": {
       "symbol": "JNJ",
@@ -2299,9 +2299,9 @@
       "support_20d": 249.91,
       "resistance_20d": 279.88,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -11.55,
-      "rs_3m_vs_spy": -0.37,
-      "quant_score": -7.44
+      "rs_1m_vs_spy": -11.57,
+      "rs_3m_vs_spy": -0.39,
+      "quant_score": -7.45
     },
     "XOM": {
       "symbol": "XOM",
@@ -2317,15 +2317,15 @@
       "sma50": 166.6822,
       "sma200": 157.5925,
       "rsi14": 43.28,
-      "vol_ratio": 0.8,
+      "vol_ratio": 0.91,
       "avg_vol_20d": 15089605.0,
       "dist_52w_high": -15.82,
       "support_20d": 145.68,
       "resistance_20d": 166.03,
       "trend": "Rebound",
-      "rs_1m_vs_spy": -6.45,
-      "rs_3m_vs_spy": 3.52,
-      "quant_score": 3.94
+      "rs_1m_vs_spy": -6.47,
+      "rs_3m_vs_spy": 3.5,
+      "quant_score": 3.93
     },
     "CVX": {
       "symbol": "CVX",
@@ -2341,15 +2341,15 @@
       "sma50": 214.7786,
       "sma200": 198.8721,
       "rsi14": 41.21,
-      "vol_ratio": 0.79,
+      "vol_ratio": 0.82,
       "avg_vol_20d": 8505280.0,
       "dist_52w_high": -11.92,
       "support_20d": 190.45,
       "resistance_20d": 217.83,
       "trend": "Rebound",
-      "rs_1m_vs_spy": -5.66,
-      "rs_3m_vs_spy": 6.46,
-      "quant_score": 5.21
+      "rs_1m_vs_spy": -5.68,
+      "rs_3m_vs_spy": 6.44,
+      "quant_score": 5.2
     },
     "CAT": {
       "symbol": "CAT",
@@ -2365,15 +2365,15 @@
       "sma50": 608.541,
       "sma200": 784.803,
       "rsi14": 46.41,
-      "vol_ratio": 0.7,
+      "vol_ratio": 0.71,
       "avg_vol_20d": 3443665.0,
       "dist_52w_high": -46.5,
       "support_20d": 512.51,
       "resistance_20d": 604.67,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 6.89,
-      "rs_3m_vs_spy": -24.16,
-      "quant_score": -0.84
+      "rs_1m_vs_spy": 6.87,
+      "rs_3m_vs_spy": -24.18,
+      "quant_score": -0.85
     },
     "GE": {
       "symbol": "GE",
@@ -2395,9 +2395,9 @@
       "support_20d": 306.02,
       "resistance_20d": 349.88,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 6.75,
-      "rs_3m_vs_spy": 13.9,
-      "quant_score": 14.22
+      "rs_1m_vs_spy": 6.73,
+      "rs_3m_vs_spy": 13.88,
+      "quant_score": 14.21
     },
     "COST": {
       "symbol": "COST",
@@ -2419,9 +2419,9 @@
       "support_20d": 997.06,
       "resistance_20d": 1118.45,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -10.56,
-      "rs_3m_vs_spy": 20.92,
-      "quant_score": 3.54
+      "rs_1m_vs_spy": -10.58,
+      "rs_3m_vs_spy": 20.9,
+      "quant_score": 3.53
     },
     "WMT": {
       "symbol": "WMT",
@@ -2437,15 +2437,15 @@
       "sma50": 124.1346,
       "sma200": 118.8323,
       "rsi14": 36.38,
-      "vol_ratio": 1.0,
+      "vol_ratio": 1.01,
       "avg_vol_20d": 24421255.0,
       "dist_52w_high": -9.04,
       "support_20d": 118.28,
       "resistance_20d": 133.19,
       "trend": "Neutral",
-      "rs_1m_vs_spy": -9.54,
-      "rs_3m_vs_spy": 16.34,
-      "quant_score": 2.43
+      "rs_1m_vs_spy": -9.56,
+      "rs_3m_vs_spy": 16.32,
+      "quant_score": 2.42
     },
     "META": {
       "symbol": "META",
@@ -2461,15 +2461,15 @@
       "sma50": 649.5582,
       "sma200": 628.875,
       "rsi14": 70.54,
-      "vol_ratio": 0.77,
+      "vol_ratio": 0.78,
       "avg_vol_20d": 15314910.0,
       "dist_52w_high": -6.13,
       "support_20d": 567.75,
       "resistance_20d": 735.88,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 24.91,
-      "rs_3m_vs_spy": 3.49,
-      "quant_score": 21.47
+      "rs_1m_vs_spy": 24.89,
+      "rs_3m_vs_spy": 3.47,
+      "quant_score": 21.46
     },
     "AMZN": {
       "symbol": "AMZN",
@@ -2485,15 +2485,15 @@
       "sma50": 257.0024,
       "sma200": 250.286,
       "rsi14": 60.09,
-      "vol_ratio": 0.84,
+      "vol_ratio": 0.91,
       "avg_vol_20d": 43762395.0,
       "dist_52w_high": -5.0,
       "support_20d": 235.96,
       "resistance_20d": 273.0,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 4.92,
-      "rs_3m_vs_spy": 14.56,
-      "quant_score": 14.48
+      "rs_1m_vs_spy": 4.9,
+      "rs_3m_vs_spy": 14.54,
+      "quant_score": 14.46
     },
     "GOOGL": {
       "symbol": "GOOGL",
@@ -2509,15 +2509,15 @@
       "sma50": 295.0054,
       "sma200": 334.0653,
       "rsi14": 48.62,
-      "vol_ratio": 0.58,
+      "vol_ratio": 0.59,
       "avg_vol_20d": 37422080.0,
       "dist_52w_high": -29.05,
       "support_20d": 259.0,
       "resistance_20d": 301.68,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 3.66,
-      "rs_3m_vs_spy": -9.07,
-      "quant_score": 2.01
+      "rs_1m_vs_spy": 3.64,
+      "rs_3m_vs_spy": -9.09,
+      "quant_score": 1.99
     },
     "AAPL": {
       "symbol": "AAPL",
@@ -2533,15 +2533,15 @@
       "sma50": 345.6112,
       "sma200": 311.4798,
       "rsi14": 41.69,
-      "vol_ratio": 0.68,
+      "vol_ratio": 0.69,
       "avg_vol_20d": 47380085.0,
       "dist_52w_high": -5.35,
       "support_20d": 323.2,
       "resistance_20d": 359.5,
       "trend": "Bearish",
-      "rs_1m_vs_spy": -5.92,
-      "rs_3m_vs_spy": 6.45,
-      "quant_score": -1.78
+      "rs_1m_vs_spy": -5.94,
+      "rs_3m_vs_spy": 6.43,
+      "quant_score": -1.8
     },
     "ORCL": {
       "symbol": "ORCL",
@@ -2557,15 +2557,15 @@
       "sma50": 117.57,
       "sma200": 148.4076,
       "rsi14": 61.4,
-      "vol_ratio": 0.56,
+      "vol_ratio": 0.65,
       "avg_vol_20d": 39792455.0,
       "dist_52w_high": -52.82,
       "support_20d": 92.27,
       "resistance_20d": 126.0,
       "trend": "Neutral",
-      "rs_1m_vs_spy": 11.05,
-      "rs_3m_vs_spy": -13.22,
-      "quant_score": 2.36
+      "rs_1m_vs_spy": 11.03,
+      "rs_3m_vs_spy": -13.24,
+      "quant_score": 2.35
     },
     "PLTR": {
       "symbol": "PLTR",
@@ -2581,15 +2581,15 @@
       "sma50": 180.452,
       "sma200": 158.3521,
       "rsi14": 67.64,
-      "vol_ratio": 0.83,
+      "vol_ratio": 0.87,
       "avg_vol_20d": 20554365.0,
       "dist_52w_high": -3.38,
       "support_20d": 151.51,
       "resistance_20d": 210.97,
       "trend": "Bullish",
-      "rs_1m_vs_spy": 37.77,
-      "rs_3m_vs_spy": 12.39,
-      "quant_score": 30.78
+      "rs_1m_vs_spy": 37.75,
+      "rs_3m_vs_spy": 12.37,
+      "quant_score": 30.77
     },
     "SMCI": {
       "symbol": "SMCI",
@@ -2605,15 +2605,15 @@
       "sma50": 27.7698,
       "sma200": 31.5347,
       "rsi14": 51.42,
-      "vol_ratio": 0.6,
+      "vol_ratio": 0.61,
       "avg_vol_20d": 34731335.0,
       "dist_52w_high": -49.46,
       "support_20d": 20.76,
       "resistance_20d": 26.77,
       "trend": "Rebound",
-      "rs_1m_vs_spy": 14.38,
-      "rs_3m_vs_spy": -32.2,
-      "quant_score": 4.88
+      "rs_1m_vs_spy": 14.36,
+      "rs_3m_vs_spy": -32.22,
+      "quant_score": 4.86
     }
   }
 }
