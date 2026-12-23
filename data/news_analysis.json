@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "market_regime": "Risk-On 多頭輪動 (VIX 16.5, SPY Rebound)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 16.3, SPY Rebound)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -155,9 +155,16 @@
     },
     {
       "source": "CNBC Tech",
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "pub_date": "Wed, 23 Dec 2026 17:10:38 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
       "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
       "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-      "pub_date": "Wed, 23 Dec 2026 15:46:24 GMT",
+      "pub_date": "Wed, 23 Dec 2026 16:40:33 GMT",
       "sentiment": 1
     },
     {
@@ -221,13 +228,6 @@
       "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
       "link": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
       "pub_date": "Tue, 22 Dec 2026 17:52:32 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-      "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-      "pub_date": "Tue, 22 Dec 2026 12:54:40 GMT",
       "sentiment": 0
     },
     {
