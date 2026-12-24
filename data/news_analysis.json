@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "market_regime": "Risk-On 多頭輪動 (VIX 15.5, SPY Rebound)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 15.4, SPY Rebound)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -71,6 +71,20 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
+      "link": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
+      "pub_date": "Thu, 24 Dec 2026 14:19:17 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down",
+      "link": "https://www.cnbc.com/2026/12/24/this-beauty-giant-is-back-on-the-best-stocks-list-josh-brown-breaks-it-down.html",
+      "pub_date": "Thu, 24 Dec 2026 14:04:31 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
       "title": "Why the S&P 500 and Nvidia could be headed for new lows",
       "link": "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html",
       "pub_date": "Wed, 23 Dec 2026 19:00:01 GMT",
@@ -137,20 +151,6 @@
       "title": "Baird’s favorite stocks for 2027 include chip and data center plays that could more than double",
       "link": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
       "pub_date": "Tue, 22 Dec 2026 16:46:18 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Piper Sandler says buy REITS in 2027 to ride out the bumpy economy. Here are three favorites",
-      "link": "https://www.cnbc.com/2026/12/22/piper-sandler-says-buy-reits-in-2027-to-ride-out-the-bumpy-economy.html",
-      "pub_date": "Tue, 22 Dec 2026 14:57:13 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
-      "link": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
-      "pub_date": "Tue, 22 Dec 2026 14:08:12 GMT",
       "sentiment": 0
     },
     {
