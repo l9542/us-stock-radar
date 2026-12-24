@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "market_regime": "Risk-On 多頭輪動 (VIX 15.4, SPY Rebound)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 15.2, SPY Neutral)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -69,6 +69,13 @@
     }
   ],
   "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
+      "link": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html",
+      "pub_date": "Thu, 24 Dec 2026 15:05:11 GMT",
+      "sentiment": 0
+    },
     {
       "source": "CNBC Markets",
       "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
@@ -144,13 +151,6 @@
       "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
       "link": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
       "pub_date": "Tue, 22 Dec 2026 18:06:17 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Baird’s favorite stocks for 2027 include chip and data center plays that could more than double",
-      "link": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
-      "pub_date": "Tue, 22 Dec 2026 16:46:18 GMT",
       "sentiment": 0
     },
     {
