@@ -87,7 +87,7 @@
       "source": "CNBC Markets",
       "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
       "link": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
-      "pub_date": "Thu, 24 Dec 2026 16:00:00 GMT",
+      "pub_date": "Thu, 24 Dec 2026 16:55:14 GMT",
       "sentiment": 0
     },
     {
@@ -155,6 +155,20 @@
     },
     {
       "source": "CNBC Tech",
+      "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "pub_date": "Thu, 24 Dec 2026 16:44:04 GMT",
+      "sentiment": 1
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "pub_date": "Thu, 24 Dec 2026 16:34:28 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
       "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
       "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
       "pub_date": "Thu, 24 Dec 2026 06:00:02 GMT",
@@ -214,20 +228,6 @@
       "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
       "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
       "pub_date": "Wed, 23 Dec 2026 17:10:38 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-      "pub_date": "Wed, 23 Dec 2026 16:40:33 GMT",
-      "sentiment": 1
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-      "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
-      "pub_date": "Wed, 23 Dec 2026 12:00:01 GMT",
       "sentiment": 0
     },
     {
