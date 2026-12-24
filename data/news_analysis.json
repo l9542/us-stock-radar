@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "market_regime": "Risk-On 多頭輪動 (VIX 15.2, SPY Neutral)",
+  "date": "2026-12-25",
+  "market_regime": "Risk-On 多頭輪動 (VIX 15.0, SPY Neutral)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -71,6 +71,13 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
+      "link": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
+      "pub_date": "Thu, 24 Dec 2026 16:05:04 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
       "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
       "link": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html",
       "pub_date": "Thu, 24 Dec 2026 15:05:11 GMT",
@@ -80,7 +87,7 @@
       "source": "CNBC Markets",
       "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
       "link": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
-      "pub_date": "Thu, 24 Dec 2026 14:19:17 GMT",
+      "pub_date": "Thu, 24 Dec 2026 16:00:00 GMT",
       "sentiment": 0
     },
     {
@@ -144,13 +151,6 @@
       "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
       "link": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
       "pub_date": "Tue, 22 Dec 2026 18:59:20 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
-      "link": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
-      "pub_date": "Tue, 22 Dec 2026 18:06:17 GMT",
       "sentiment": 0
     },
     {
