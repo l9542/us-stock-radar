@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-26T00:31:51+08:00",
+  "timestamp": "2026-12-26T01:28:04+08:00",
   "date": "2026-12-26",
-  "usdhkd": 7.8377,
+  "usdhkd": 7.8374,
   "macro": {
     "SPY": {
       "symbol": "SPY",
@@ -1539,7 +1539,7 @@
       "symbol": "USDHKD=X",
       "name": "USD/HKD",
       "currency": "HKD",
-      "price": 7.8377,
+      "price": 7.8374,
       "prev_close": 7.8361,
       "chg_1d_pct": 0.02,
       "ret_1w_pct": 0.04,
@@ -1548,10 +1548,10 @@
       "sma20": 7.8332,
       "sma50": 7.8394,
       "sma200": 7.8387,
-      "rsi14": 56.9,
+      "rsi14": 56.51,
       "vol_ratio": 1.0,
       "avg_vol_20d": 0.0,
-      "dist_52w_high": -0.14,
+      "dist_52w_high": -0.15,
       "support_20d": 7.83,
       "resistance_20d": 7.84,
       "trend": "Rebound",
