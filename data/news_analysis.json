@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "market_regime": "Risk-On 多頭輪動 (VIX 15.7, SPY Neutral)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 15.6, SPY Neutral)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -80,7 +80,7 @@
       "source": "CNBC Markets",
       "title": "Disney and General Motors rank among potential buyback winners heading into 2027, says Wolfe Research",
       "link": "https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html",
-      "pub_date": "Mon, 28 Dec 2026 18:46:23 GMT",
+      "pub_date": "Mon, 28 Dec 2026 20:19:04 GMT",
       "sentiment": 1
     },
     {
@@ -155,9 +155,16 @@
     },
     {
       "source": "CNBC Tech",
+      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+      "link": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "pub_date": "Mon, 28 Dec 2026 20:02:19 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
       "title": "We’re starting positions in what Jim Cramer calls two generational stocks",
       "link": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
-      "pub_date": "Mon, 28 Dec 2026 16:39:30 GMT",
+      "pub_date": "Mon, 28 Dec 2026 20:06:10 GMT",
       "sentiment": 0
     },
     {
@@ -228,13 +235,6 @@
       "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
       "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
       "pub_date": "Mon, 28 Dec 2026 03:51:54 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-      "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-      "pub_date": "Thu, 24 Dec 2026 13:43:10 GMT",
       "sentiment": 0
     },
     {
