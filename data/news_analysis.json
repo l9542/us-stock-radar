@@ -71,6 +71,13 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "I'm buying Ferrari stock for a competitive edge few companies can match",
+      "link": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html",
+      "pub_date": "Tue, 29 Dec 2026 17:58:57 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
       "title": "Cash, paper and landline phones. These stocks win as cyber risks mount in 2027",
       "link": "https://www.cnbc.com/2026/12/29/cash-paper-and-landline-phones-these-stocks-win-as-cyber-risks-mount-in-2027-.html",
       "pub_date": "Tue, 29 Dec 2026 17:01:54 GMT",
@@ -144,13 +151,6 @@
       "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
       "link": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
       "pub_date": "Thu, 24 Dec 2026 17:46:45 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
-      "link": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html",
-      "pub_date": "Thu, 24 Dec 2026 15:05:11 GMT",
       "sentiment": 0
     },
     {
@@ -246,6 +246,13 @@
     },
     {
       "source": "Google News US Stocks",
+      "title": "U.S. Stocks Close | On the Eve of the Fed Decision, the Three Major Indices V-Bottomed and Closed Higher; Cybersecurity Stocks Strengthen Again, with Fortinet Up 10% and CrowdStrike Gaining Nearly 5%; NVIDIA Posts Fifth Consecutive Decline; U.S. Trea - 富途牛牛",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUxuajVXbmRlSUdiLXZvTzRkemhHRUF3UHR1Rmh4WWJsQk51ZkNqSVloRjVIeFU5d0VuMEV5ZWItS25zdk94TTdlR2dSdVlvenBLZzRtM0lLMVhfUmVxQVd3VHJvNmJITG5vSk51dDZMS2NjMUpXSXhUaHJPbG9xd1VhSlVXamNGa2t3VUk5Q21ta0E?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 23:04:48 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
       "title": "SA Asks: What sort of sector rotations are we seeing right now in equities? (SPY:NYSEARCA) - Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0NqTGRNUEROMjEwZmZiZ05FajhWeDBFY1dxWUNOZTl4UXFUbjRoS3pyb0N2SHFVbThOMVRFUFdRS09sVWdsdmQzb1hBekJuQ1E2RmhPcmNOdXowN1NWbXd3ZF9YSERnTkNTcU9aZ1BOUUN4bVhqYzNyeVQ2N3U0SFFTekZveXg4Wno1UW9XYjJrMVFkMlVXbU5uYWpQRGNjbkRDU0JaQWw2QmR6M1B5TA?oc=5",
       "pub_date": "Sun, 25 Oct 2026 07:00:00 GMT",
@@ -271,13 +278,6 @@
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXBDdHdla3JIalEzQUllS3I1OHBWaGdHT0V0dC1fbVM4R1ZWWHdhM1FJZXBuWmsxbS14TzBUM1RYVWlpVUNsaUV5c1psZlNKTkJ5RkZMLVdrdnZCdjgzbUhVTHJQSEh1ZUllR3FaRUtIVWlnZXJ1R0loS3c5RXpUZ2FJdm5rVlNEZVM2ZWlTRkQ1b1l2ai03dHgzUGE3MFQ2NVJiNjhOVThPQUVnTjc0VmZtdUN2OEVESzVFejJR?oc=5",
       "pub_date": "Wed, 16 Dec 2026 03:46:56 GMT",
       "sentiment": -1
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "Three Major US Indexes Tumble as Wall Street Fears Fed May End Bull Market - TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHloZzN0bXIyR2QtNmtUcUI3RXlkSjRmUncwejRCbk1UNjk5R0F1QTU2cUNRMHppYkY0Mk5ydzJacHFjUzZNSlc1aTMwVDAxNnRmTzg1eDgtVENlcVFRMEdkN1NyejdrbUVWQ19MZjFRQVlTN2szMVlMRHRsS2t4ekZHbFdOQ2JPQjdkUkV6RDkwU0VYVGlPMUh4cjhxbU9NQkVtVDk4Y0tUNnRDR2c0bWlZQTZBUGdJb28ycllyaDdnSjRnQ0FPZmItS2w?oc=5",
-      "pub_date": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "sentiment": 0
     }
   ]
 }
