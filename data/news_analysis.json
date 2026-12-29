@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "market_regime": "Risk-On 多頭輪動 (VIX 15.4, SPY Neutral)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 15.8, SPY Neutral)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -71,6 +71,27 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
+      "link": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html",
+      "pub_date": "Tue, 29 Dec 2026 13:40:11 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
+      "link": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
+      "pub_date": "Tue, 29 Dec 2026 11:42:01 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
+      "link": "https://www.cnbc.com/2026/12/28/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "pub_date": "Mon, 28 Dec 2026 23:28:42 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
       "title": "Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027",
       "link": "https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html",
       "pub_date": "Mon, 28 Dec 2026 16:00:01 GMT",
@@ -133,25 +154,18 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Why the S&P 500 and Nvidia could be headed for new lows",
-      "link": "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html",
-      "pub_date": "Wed, 23 Dec 2026 19:00:01 GMT",
+      "source": "CNBC Tech",
+      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+      "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+      "pub_date": "Tue, 29 Dec 2026 04:42:42 GMT",
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
-      "link": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
-      "pub_date": "Wed, 23 Dec 2026 23:31:24 GMT",
+      "source": "CNBC Tech",
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "pub_date": "Tue, 29 Dec 2026 03:44:43 GMT",
       "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
-      "link": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
-      "pub_date": "Wed, 23 Dec 2026 17:38:57 GMT",
-      "sentiment": 1
     },
     {
       "source": "CNBC Tech",
@@ -224,20 +238,6 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Tech",
-      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-      "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-      "pub_date": "Thu, 24 Dec 2026 06:00:02 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "pub_date": "Mon, 28 Dec 2026 03:51:54 GMT",
-      "sentiment": 0
-    },
-    {
       "source": "Google News US Stocks",
       "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
@@ -267,17 +267,17 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "S&P500: Sector Rotation Holds as Warsh Reprices September Fed Forecast - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNmRtRzNuVkYxcDY1OEh4d2l5MGJOTWRzYjI5ZnJzUFBtODE5Yi10V1c1WXZVSDdjVVBxLWRPVk02aE5GYUNiMFlkbTRGLU01dXFPeGd3LVEzM1A3RG5mWHByRUFSYlhRQXpRM3htOTcyZ0g4OHpRQjJnWEZXSHN4VU95SjNOdkFSeHF5SnF2b0FDTjBoUTFYc3JDeHhnTzcxbFNVSUR4c09oWTlEdWQwSF9rUjRHdDFCSXlJ?oc=5",
-      "pub_date": "Mon, 31 Aug 2026 07:00:00 GMT",
-      "sentiment": 0
+      "title": "US stocks flat as Fed hike odds near 51% ahead of CPI report - scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXBDdHdla3JIalEzQUllS3I1OHBWaGdHT0V0dC1fbVM4R1ZWWHdhM1FJZXBuWmsxbS14TzBUM1RYVWlpVUNsaUV5c1psZlNKTkJ5RkZMLVdrdnZCdjgzbUhVTHJQSEh1ZUllR3FaRUtIVWlnZXJ1R0loS3c5RXpUZ2FJdm5rVlNEZVM2ZWlTRkQ1b1l2ai03dHgzUGE3MFQ2NVJiNjhOVThPQUVnTjc0VmZtdUN2OEVESzVFejJR?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 03:46:56 GMT",
+      "sentiment": -1
     },
     {
       "source": "Google News US Stocks",
-      "title": "TSX snaps losing streak as materials sector jumps the most in six years - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOFgyY21Bazg1OWozbnhhUklDWmRtbVVqcUhsWWtfYzhyUlFXMDlyQ21UYzRSUkZ5UXVhRnFkRkF0YU4zbHdVMlpBemNpbU9yR3lNVWhkMUZwY1BpLVowdFJHSGl5S1ZUbzM3ZmtmZ19oRjhaN2FzMjhxQlVXRDd3MFpZdnc0NFhRal90VUNtTWw4dFhqXzhlVmI1Wmx1WUFDejh5VFpLQjRGSFJXMlRQeXFBQ1VFeEhPSHc?oc=5",
-      "pub_date": "Wed, 19 Aug 2026 07:00:00 GMT",
-      "sentiment": 1
+      "title": "Three Major US Indexes Tumble as Wall Street Fears Fed May End Bull Market - TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHloZzN0bXIyR2QtNmtUcUI3RXlkSjRmUncwejRCbk1UNjk5R0F1QTU2cUNRMHppYkY0Mk5ydzJacHFjUzZNSlc1aTMwVDAxNnRmTzg1eDgtVENlcVFRMEdkN1NyejdrbUVWQ19MZjFRQVlTN2szMVlMRHRsS2t4ekZHbFdOQ2JPQjdkUkV6RDkwU0VYVGlPMUh4cjhxbU9NQkVtVDk4Y0tUNnRDR2c0bWlZQTZBUGdJb28ycllyaDdnSjRnQ0FPZmItS2w?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "sentiment": 0
     }
   ]
 }
