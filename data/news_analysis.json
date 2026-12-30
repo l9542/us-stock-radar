@@ -71,6 +71,13 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+      "link": "https://www.cnbc.com/2026/12/30/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "pub_date": "Wed, 30 Dec 2026 22:42:23 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
       "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
       "link": "https://www.cnbc.com/2026/12/30/the-market-is-shifting-away-from-growth-stocks-heres-what-to-watch-in-2027.html",
       "pub_date": "Wed, 30 Dec 2026 18:00:01 GMT",
@@ -147,13 +154,6 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
-      "link": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
-      "pub_date": "Sat, 26 Dec 2026 13:56:32 GMT",
-      "sentiment": 0
-    },
-    {
       "source": "CNBC Tech",
       "title": "Google says the Gemini hack was material. It hasn’t said why",
       "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
@@ -171,7 +171,7 @@
       "source": "CNBC Tech",
       "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
       "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-      "pub_date": "Wed, 30 Dec 2026 21:02:40 GMT",
+      "pub_date": "Wed, 30 Dec 2026 22:21:39 GMT",
       "sentiment": 0
     },
     {
