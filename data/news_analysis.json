@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "market_regime": "Risk-On 多頭輪動 (VIX 17.3, SPY Rebound)",
+  "market_regime": "Risk-On 多頭輪動 (VIX 17.4, SPY Rebound)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -69,6 +69,13 @@
     }
   ],
   "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026",
+      "link": "https://www.cnbc.com/2026/12/30/savita-subramanian-bank-of-america-sp-500-2026-forecast.html",
+      "pub_date": "Wed, 30 Dec 2026 20:26:14 GMT",
+      "sentiment": 0
+    },
     {
       "source": "CNBC Markets",
       "title": "I'm buying Ferrari stock for a competitive edge few companies can match",
@@ -147,13 +154,6 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
-      "link": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
-      "pub_date": "Thu, 24 Dec 2026 17:46:45 GMT",
-      "sentiment": 0
-    },
-    {
       "source": "CNBC Tech",
       "title": "Google says the Gemini hack was material. It hasn’t said why",
       "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
@@ -171,7 +171,7 @@
       "source": "CNBC Tech",
       "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
       "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-      "pub_date": "Wed, 30 Dec 2026 19:20:59 GMT",
+      "pub_date": "Wed, 30 Dec 2026 20:26:13 GMT",
       "sentiment": 0
     },
     {
@@ -239,23 +239,9 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "Daily: Why the rotation into health care may have room to run - UBS",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc0RYN1ljeEJtcmVFbjd2NVBlUW54TmxPdVRWTUFlQVJKNDJwYlRxZjdRX0pKMlh6ZjZSYTZaZkJEYzlsNHZsN3ZDTkUxOUU0X0xtRmFWR2xfUXlzdDdIQW0wTU4yeFhHemZ4anZvQzdEVFFGYnFLR245b21RYVJCRHQtLXFXcDZTdzF2cUwxV2dPNEdTQndLS25CVHI4SURUMG9hSnY3djRBR3U1UnRDMWZ6MGczZE5HeW1lYl9rMA?oc=5",
-      "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "SA Asks: What sort of sector rotations are we seeing right now in equities? (SPY:NYSEARCA) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0NqTGRNUEROMjEwZmZiZ05FajhWeDBFY1dxWUNOZTl4UXFUbjRoS3pyb0N2SHFVbThOMVRFUFdRS09sVWdsdmQzb1hBekJuQ1E2RmhPcmNOdXowN1NWbXd3ZF9YSERnTkNTcU9aZ1BOUUN4bVhqYzNyeVQ2N3U0SFFTekZveXg4Wno1UW9XYjJrMVFkMlVXbU5uYWpQRGNjbkRDU0JaQWw2QmR6M1B5TA?oc=5",
-      "pub_date": "Sun, 25 Oct 2026 07:00:00 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "Google News US Stocks",
-      "title": "U.S. Stock Market Mid-August Review and Late-Summer Sector Outlook - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOemRrbzc2WUl5VnYwMGZ6MjRJbUN3R3pJU1hVUFBNUDR1d0ZiTTBya1NQQWJfejRUcDY1WE1KRF8yZjN2bnU5NkZRWHYzdHI0U0V0R1dkb0RzOTkwZXZmZ2lXNjJGM1Vyejc0VDFiMTRPaVJJckREeWFFQy1NdEJUa045MHlBOHp2Yl93Y19ndk5FUU1NTnM0YmdOQW83aFZLUXV3YzB3?oc=5",
-      "pub_date": "Mon, 17 Aug 2026 07:00:00 GMT",
+      "title": "Wall Street turns defensive as further Fed rate hikes loom - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZzc0YTItYmE2bXV2dUk1ajA0SWMyOHB1UnQ3TWszQ1pqMkQ4NHItQzBQMzZ4ei14VnJxTzZjVjhVcHRydDhKNEpBcVBiQTY0TmFrbjJmalgtLXh4c0NKdnJJTDRaZFRFNTlHYWp1Z0w1bG1hSXY5ZzVLQXNSclc5OG9YcFItM2xlVExkampWWnM3dUxSTERyaTQzZFdxTVpOLVE?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 08:00:00 GMT",
       "sentiment": 0
     },
     {
@@ -267,6 +253,20 @@
     },
     {
       "source": "Google News US Stocks",
+      "title": "U.S. Stocks Close | On the Eve of the Fed Decision, the Three Major Indices V-Bottomed and Closed Higher; Cybersecurity Stocks Strengthen Again, with Fortinet Up 10% and CrowdStrike Gaining Nearly 5%; NVIDIA Posts Fifth Consecutive Decline; U.S. Trea - 富途牛牛",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUxuajVXbmRlSUdiLXZvTzRkemhHRUF3UHR1Rmh4WWJsQk51ZkNqSVloRjVIeFU5d0VuMEV5ZWItS25zdk94TTdlR2dSdVlvenBLZzRtM0lLMVhfUmVxQVd3VHJvNmJITG5vSk51dDZMS2NjMUpXSXhUaHJPbG9xd1VhSlVXamNGa2t3VUk5Q21ta0E?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 23:04:48 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
+      "title": "SA Asks: What sort of sector rotations are we seeing right now in equities? (SPY:NYSEARCA) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0NqTGRNUEROMjEwZmZiZ05FajhWeDBFY1dxWUNOZTl4UXFUbjRoS3pyb0N2SHFVbThOMVRFUFdRS09sVWdsdmQzb1hBekJuQ1E2RmhPcmNOdXowN1NWbXd3ZF9YSERnTkNTcU9aZ1BOUUN4bVhqYzNyeVQ2N3U0SFFTekZveXg4Wno1UW9XYjJrMVFkMlVXbU5uYWpQRGNjbkRDU0JaQWw2QmR6M1B5TA?oc=5",
+      "pub_date": "Sun, 25 Oct 2026 07:00:00 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "Google News US Stocks",
       "title": "Stock Market Today: Rotation Away From AI Stocks Increases as Money Flows to AI Landlords - 24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzcycnpyYk1uclpWNWtmU1hLY2x0OHBpOXVaQ0w4UVBpVTVYamdSZmhRcVhtRjlDZV9yUWZRZzFuZ2l0V2tQWFJMd1dkWnpuZG1ZR29fMTRoa0NNUjJEbFFTdzgtckpHX3dBdkZCYkMwWmFHbnV1UUVSMzRtYzM0cGxreHI2djd3ZGJfd1pwMFY2ZThyOE1jSXBOaTMzNHZ2VUhvX1dCaTRyQkRVSXh1Z29oTXFPQQ?oc=5",
       "pub_date": "Thu, 05 Nov 2026 08:00:00 GMT",
@@ -274,10 +274,10 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "5 Stocks to Buy Before the Next Market Rotation - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0NyaTN2NUo1YW1pUk8xeU1udVhvMmNhb2ttbWpUejVMVjRqUlRSQld1LWd0NV9jQkZ6dkV2ajV1Z3ZqZ3lGRTRMRDU0WjRNNy1za2RpNC12NVc2NHFOOEszV18tcF9KQUdDR0hVdlJ3T1lWaHVWYmRsQzdYajhJVTRqY0MtMGFIQWZNcA?oc=5",
-      "pub_date": "Thu, 11 Jun 2026 07:00:00 GMT",
-      "sentiment": 0
+      "title": "US stocks flat as Fed hike odds near 51% ahead of CPI report - scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXBDdHdla3JIalEzQUllS3I1OHBWaGdHT0V0dC1fbVM4R1ZWWHdhM1FJZXBuWmsxbS14TzBUM1RYVWlpVUNsaUV5c1psZlNKTkJ5RkZMLVdrdnZCdjgzbUhVTHJQSEh1ZUllR3FaRUtIVWlnZXJ1R0loS3c5RXpUZ2FJdm5rVlNEZVM2ZWlTRkQ1b1l2ai03dHgzUGE3MFQ2NVJiNjhOVThPQUVnTjc0VmZtdUN2OEVESzVFejJR?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 03:46:56 GMT",
+      "sentiment": -1
     }
   ]
 }
