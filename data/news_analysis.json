@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "market_regime": "Risk-Off 防禦輪動 (VIX 18.8, SPY Bearish)",
+  "market_regime": "Risk-Off 防禦輪動 (VIX 19.2, SPY Bearish)",
   "macro_bullets": [
     "Fed 12/9 會議一致通過升息 25 bps 至 4.00%–4.25%，點陣圖暗示 2027 年仍有緊縮空間，10Y 美債殖利率逼近 4.94%、美元指數 (DXY) 走強至 105.40。",
     "VIX 跳升逾 +10% 至 22.90，SPY (-4.71% 1M) 與 QQQ (-4.41% 1M) 均落入空頭排列，市場正進行「去 AI 硬體槓桿、轉進防禦與現金流資產」的大輪動。",
@@ -69,6 +69,13 @@
     }
   ],
   "live_headlines": [
+    {
+      "source": "CNBC Markets",
+      "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
+      "link": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
+      "pub_date": "Thu, 31 Dec 2026 17:56:19 GMT",
+      "sentiment": 0
+    },
     {
       "source": "CNBC Markets",
       "title": "Josh Brown says this 'toll booth' stock is breaking out right as 2026 wraps up",
@@ -147,13 +154,6 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Markets",
-      "title": "Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027",
-      "link": "https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html",
-      "pub_date": "Mon, 28 Dec 2026 16:00:01 GMT",
-      "sentiment": 0
-    },
-    {
       "source": "CNBC Tech",
       "title": "What to know before giving personal AI agents access to your data or money",
       "link": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
@@ -164,7 +164,7 @@
       "source": "CNBC Tech",
       "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
       "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-      "pub_date": "Thu, 31 Dec 2026 16:30:24 GMT",
+      "pub_date": "Thu, 31 Dec 2026 17:37:44 GMT",
       "sentiment": 0
     },
     {
