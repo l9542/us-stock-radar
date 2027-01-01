@@ -155,6 +155,20 @@
     },
     {
       "source": "CNBC Tech",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "pub_date": "Fri, 01 Jan 2027 11:00:01 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+      "pub_date": "Fri, 01 Jan 2027 05:01:01 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Tech",
       "title": "What to know before giving personal AI agents access to your data or money",
       "link": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
       "pub_date": "Thu, 31 Dec 2026 17:00:01 GMT",
@@ -224,20 +238,6 @@
       "sentiment": 0
     },
     {
-      "source": "CNBC Tech",
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-      "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-      "pub_date": "Wed, 30 Dec 2026 07:50:23 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-      "link": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
-      "pub_date": "Tue, 29 Dec 2026 16:16:00 GMT",
-      "sentiment": 0
-    },
-    {
       "source": "Google News US Stocks",
       "title": "Wall Street turns defensive as further Fed rate hikes loom - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZzc0YTItYmE2bXV2dUk1ajA0SWMyOHB1UnQ3TWszQ1pqMkQ4NHItQzBQMzZ4ei14VnJxTzZjVjhVcHRydDhKNEpBcVBiQTY0TmFrbjJmalgtLXh4c0NKdnJJTDRaZFRFNTlHYWp1Z0w1bG1hSXY5ZzVLQXNSclc5OG9YcFItM2xlVExkampWWnM3dUxSTERyaTQzZFdxTVpOLVE?oc=5",
@@ -253,16 +253,16 @@
     },
     {
       "source": "Google News US Stocks",
-      "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "title": "SA Asks: What sort of sector rotations are we seeing right now in equities? (SPY:NYSEARCA) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0NqTGRNUEROMjEwZmZiZ05FajhWeDBFY1dxWUNOZTl4UXFUbjRoS3pyb0N2SHFVbThOMVRFUFdRS09sVWdsdmQzb1hBekJuQ1E2RmhPcmNOdXowN1NWbXd3ZF9YSERnTkNTcU9aZ1BOUUN4bVhqYzNyeVQ2N3U0SFFTekZveXg4Wno1UW9XYjJrMVFkMlVXbU5uYWpQRGNjbkRDU0JaQWw2QmR6M1B5TA?oc=5",
+      "pub_date": "Sun, 25 Oct 2026 07:00:00 GMT",
       "sentiment": 0
     },
     {
       "source": "Google News US Stocks",
-      "title": "SA Asks: What sort of sector rotations are we seeing right now in equities? (SPY:NYSEARCA) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0NqTGRNUEROMjEwZmZiZ05FajhWeDBFY1dxWUNOZTl4UXFUbjRoS3pyb0N2SHFVbThOMVRFUFdRS09sVWdsdmQzb1hBekJuQ1E2RmhPcmNOdXowN1NWbXd3ZF9YSERnTkNTcU9aZ1BOUUN4bVhqYzNyeVQ2N3U0SFFTekZveXg4Wno1UW9XYjJrMVFkMlVXbU5uYWpQRGNjbkRDU0JaQWw2QmR6M1B5TA?oc=5",
-      "pub_date": "Sun, 25 Oct 2026 07:00:00 GMT",
+      "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
+      "pub_date": "Wed, 09 Dec 2026 08:00:00 GMT",
       "sentiment": 0
     },
     {
