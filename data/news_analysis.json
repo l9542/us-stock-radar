@@ -71,6 +71,13 @@
   "live_headlines": [
     {
       "source": "CNBC Markets",
+      "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+      "link": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+      "pub_date": "Fri, 01 Jan 2027 14:12:09 GMT",
+      "sentiment": 0
+    },
+    {
+      "source": "CNBC Markets",
       "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
       "link": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
       "pub_date": "Thu, 31 Dec 2026 17:56:19 GMT",
@@ -144,13 +151,6 @@
       "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
       "link": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
       "pub_date": "Tue, 29 Dec 2026 11:42:01 GMT",
-      "sentiment": 0
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
-      "link": "https://www.cnbc.com/2026/12/28/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-      "pub_date": "Mon, 28 Dec 2026 23:28:42 GMT",
       "sentiment": 0
     },
     {
